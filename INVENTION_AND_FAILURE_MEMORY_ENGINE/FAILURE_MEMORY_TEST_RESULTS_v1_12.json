@@ -1,0 +1,95 @@
+{
+ "schema": "cain42.failure_memory.tests.v1",
+ "tests": 12,
+ "passed": 12,
+ "failed": 0,
+ "results": [
+  {
+   "id": "FM-01",
+   "name": "proposal recorded",
+   "pass": true,
+   "detail": "proposed"
+  },
+  {
+   "id": "FM-02",
+   "name": "unverified memory is advisory only",
+   "pass": true,
+   "detail": [
+    {
+     "memory_id": "089fc8e9484b2a29",
+     "assumption": "window too small",
+     "intervention": "increase window",
+     "outcome": "solved",
+     "scope": "task_specific",
+     "status": "proposed",
+     "authoritative": false,
+     "advisory_only": true
+    }
+   ]
+  },
+  {
+   "id": "FM-03",
+   "name": "coordinate aliasing normalises to same key",
+   "pass": true,
+   "detail": "normalised signatures differ"
+  },
+  {
+   "id": "FM-04",
+   "name": "aliased proposal is not duplicated",
+   "pass": true,
+   "detail": "089fc8e9484b2a29 vs 089fc8e9484b2a29"
+  },
+  {
+   "id": "FM-05",
+   "name": "wrong evidence cannot verify",
+   "pass": true,
+   "detail": "verification evidence does not match the recorded evidence"
+  },
+  {
+   "id": "FM-06",
+   "name": "non-independent verifier cannot promote",
+   "pass": true,
+   "detail": "verifier is not independent"
+  },
+  {
+   "id": "FM-07",
+   "name": "independent verification promotes",
+   "pass": true,
+   "detail": "verified"
+  },
+  {
+   "id": "FM-08",
+   "name": "task-specific memory not applied to another family",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "id": "FM-09",
+   "name": "authoritative memories capped at 3 per family",
+   "pass": true,
+   "detail": 3
+  },
+  {
+   "id": "FM-10",
+   "name": "cost-only memory rejected",
+   "pass": true,
+   "detail": "memory increases cost without benefit"
+  },
+  {
+   "id": "FM-11",
+   "name": "refuted memory loses authority",
+   "pass": true,
+   "detail": [
+    "i0",
+    "i1",
+    "i2"
+   ]
+  },
+  {
+   "id": "FM-12",
+   "name": "family quarantine removes authority",
+   "pass": true,
+   "detail": 6
+  }
+ ]
+}

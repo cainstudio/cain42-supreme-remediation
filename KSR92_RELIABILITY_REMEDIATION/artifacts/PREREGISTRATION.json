@@ -1,0 +1,80 @@
+{
+ "schema": "cain42.ksr92r.reliability.preregistration.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "experiment_id": "KSR92R-REL-2026-12-11",
+ "frozen_at": "2026-12-11T19:02:10Z",
+ "question": "Can a stricter wrong-hypothesis survival target reduce the held-out false-identification rate below 1% on fresh seeds without unacceptable cost?",
+ "prior_record": "KSR-92 (20 seeds, false-ID 1.43% > 1% gate)",
+ "seeds": [
+  5000,
+  5001,
+  5002,
+  5003,
+  5004,
+  5005,
+  5006,
+  5007,
+  5008,
+  5009,
+  5010,
+  5011,
+  5012,
+  5013,
+  5014,
+  5015,
+  5016,
+  5017,
+  5018,
+  5019
+ ],
+ "generations": 10,
+ "arms": [
+  "FULL_BASELINE",
+  "FULL_CALIBRATED",
+  "TASK_SPECIFIC_FIT"
+ ],
+ "change": {
+  "field": "wrong-candidate survival target",
+  "baseline": 0.02,
+  "remediated": 0.005,
+  "reason": "4x stricter than the preregistered 0.02",
+  "not_tuned_on_old_benchmark": true
+ },
+ "primary": {
+  "id": "REL-1",
+  "test": "calibrated false-ID rate <= 0.01 AND <= baseline",
+  "metric": "held-out false identifications / held-out tasks"
+ },
+ "secondary": {
+  "id": "REL-2",
+  "test": "calibrated penalised cost <= baseline + SESOI",
+  "sesoi": 0.02
+ },
+ "metrics": [
+  "false_positive_rate",
+  "false_negative_table_rate",
+  "precision",
+  "recall",
+  "wilson95_false_id",
+  "v_used_distribution",
+  "calibration_by_v"
+ ],
+ "salt_source": {
+  "round": 6719490,
+  "randomness": "30c4a04c0d5361ef27edfad4b026be679c2c3f9cb2005a07645979a1c9d96cf6",
+  "signature": "8ccc7322f6eadabdaebed4feb7703de0f6c214671d2b3e31dab218d4436b271af63ad55b89785551831025a89b544c7601f6063f0e313101e2980a50b804cac4b38ea0ce481321902a9977db5ce686333db2efa955395fcb819ef4895ee95086",
+  "url": "https://api.drand.sh/public/latest"
+ },
+ "salt_commitment_sha256": "33293722e801dd53d3ad9cb49580c3e1a976394249bd347c52344481b9d6b888",
+ "engine_sha256": {
+  "cain/ksr92/engine.py": "aa8ffe8ccd5de3dfddbe847a9a919a7967f51f148f77766f49f70e6ec18d40c0",
+  "cain/ksr92/arms.py": "f1874e3515602d0164169d9b5eceb851628714235a9172fd4693e726659881f4",
+  "cain/ksr92/stats.py": "6b74849e419115f918f2d214f9886288c4511a19d574cb85655122837652c250",
+  "cain/ksr92/run.py": "250b6b1d6fb343446a2a2511011c07260d5d68c29afa5b44373f291436aa9637",
+  "cain/ksr82/core.py": "a03e877b8571bd6fc60c9e43555fedc82cbffb7c14019593c9ad0dbcaee87ce2"
+ },
+ "stopping_rule": "exactly one run; no optional stopping; no arm added after results",
+ "exclusions": "none",
+ "api_budget_usd": 0,
+ "model_calls": 0
+}

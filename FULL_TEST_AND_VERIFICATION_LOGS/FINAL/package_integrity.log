@@ -1,0 +1,5 @@
+merkle_root c701fdf1433c87331580af294428e7700319c1a4b5c1d88a18f6de2ca1d68904 match True
+seal_signature OK
+seal_root_match True
+sha256sums_bad 0
+OVERALL PASS

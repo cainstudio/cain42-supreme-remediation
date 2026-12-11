@@ -1,0 +1,17 @@
+PASS manifest_hashes [[]]
+PASS no_unlisted_files [[]]
+PASS merkle_root
+PASS prereg_hash_bound
+PASS salt_commitment
+PASS all_arms_all_seeds [{'NO_SHARING': 20, 'TASK_SPECIFIC_FIT': 20, 'HUMAN_SHARED_MODEL': 20, 'RANDOM_SHARED_MODEL': 20, 'SHUFFLED_TASKS': 20, 'SHUFFLED_ARGUMENTS': 20, 'NO_LATENT_MAPPING': 20, 'NO_SYMMETRY_SEARCH': 20, 'NO_INVARIANCE_LEARNING': 20, 'FROZEN_DISCOVERY': 20, 'RESET_DISCOVERY': 20, 'COMPUTE_MATCHED_NONRECURSI]
+PASS all_generations
+PASS paired_tests_recomputed [[]]
+PASS reliability_recomputed [(0.014285714285714285, 0.015714285714285715)]
+PASS orbit_analysis_recomputed [[]]
+PASS identity_verdict_follows
+PASS verdicts_follow_from_tests [[]]
+PASS external_pending
+PASS status_line
+PASS zero_model_calls
+
+15/15 checks passed

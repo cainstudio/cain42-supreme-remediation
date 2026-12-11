@@ -1,0 +1,7 @@
+{
+ "rule": "salt = 'drand:' + randomness of drand default-chain round R, where R is the first round whose time is at least 120 s after the RFC 3161 genTime of PREREGISTRATION.json",
+ "prereg_genTime": "2026-12-11T19:15:17Z",
+ "drand_round": 6719521,
+ "drand_round_time": "2026-12-11T19:17:30Z",
+ "note": "This file is written after the token; the rule itself is in this runner, whose hash is in the prereg."
+}

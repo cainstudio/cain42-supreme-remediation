@@ -1,0 +1,19 @@
+{
+ "schema": "cain42.timestamps.v2",
+ "tokens": [
+  {
+   "kind": "prereg",
+   "format": "rfc3161",
+   "time": "2026-12-11T19:02:13Z",
+   "token_file": "payload/prereg.tsr",
+   "experiment_id": "KSR92R-REL-2026-12-11"
+  },
+  {
+   "kind": "run",
+   "format": "rfc3161",
+   "time": "2026-12-11T19:13:20Z",
+   "token_file": "payload/run.tsr",
+   "experiment_id": "KSR92R-REL-2026-12-11"
+  }
+ ]
+}

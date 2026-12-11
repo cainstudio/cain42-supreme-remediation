@@ -1,0 +1,12 @@
+{
+ "raw_file": "payload/paired_scores.json",
+ "rows_key": "rows",
+ "group_field": "arm",
+ "group_a": "FROZEN_META_3X",
+ "group_b": "FULL_RECURSIVE_META",
+ "metric": "score",
+ "reported": 0.046667,
+ "tolerance": 1e-06,
+ "sesoi": 0.05,
+ "provenance": "post_run verification spec; the preregistered hypothesis and SESOI are unchanged"
+}

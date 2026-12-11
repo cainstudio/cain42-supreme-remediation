@@ -1,0 +1,383 @@
+{
+ "schema": "cain42.adversarial.v2",
+ "generated_at": "2026-12-11T00:00:00Z",
+ "verifier": "/root/cain-studio-platform/CAIN42_SUPREME_REMEDIATION_2026-12-11/FAIL_CLOSED_VERIFIER_V2/verify_v2.py",
+ "fixture": "synthetic TEST-EXP, TEST keys",
+ "results": [
+  {
+   "id": "C1",
+   "attack": "clean artifact bundle",
+   "mode": "artifact",
+   "expected": "ALLOW",
+   "observed": "ALLOW",
+   "exit_code": 0,
+   "pass": true,
+   "reasons": []
+  },
+  {
+   "id": "C2",
+   "attack": "clean provenance bundle",
+   "mode": "provenance",
+   "expected": "ALLOW",
+   "observed": "ALLOW",
+   "exit_code": 0,
+   "pass": true,
+   "reasons": []
+  },
+  {
+   "id": "C3",
+   "attack": "clean scientific bundle with independent replication",
+   "mode": "scientific",
+   "expected": "ALLOW",
+   "observed": "ALLOW",
+   "exit_code": 0,
+   "pass": true,
+   "reasons": []
+  },
+  {
+   "id": "C4",
+   "attack": "scientific mode refuses a publisher-only bundle",
+   "mode": "scientific",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "independent_replication_present: REPLICATION.json missing"
+   ]
+  },
+  {
+   "id": "A01",
+   "attack": "missing raw evidence",
+   "mode": "artifact",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "bundle_exists: /tmp/opencode/cain-v2-attack-6t_9pmd9/a01"
+   ]
+  },
+  {
+   "id": "A02",
+   "attack": "duplicate manifest entry",
+   "mode": "artifact",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "bundle_exists: /tmp/opencode/cain-v2-attack-6t_9pmd9/a02"
+   ]
+  },
+  {
+   "id": "A03",
+   "attack": "altered raw observations",
+   "mode": "artifact",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "bundle_exists: /tmp/opencode/cain-v2-attack-6t_9pmd9/a03"
+   ]
+  },
+  {
+   "id": "A04",
+   "attack": "altered statistics",
+   "mode": "artifact",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "bundle_exists: /tmp/opencode/cain-v2-attack-6t_9pmd9/a04"
+   ]
+  },
+  {
+   "id": "A05",
+   "attack": "rewritten Merkle root",
+   "mode": "artifact",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "bundle_exists: /tmp/opencode/cain-v2-attack-6t_9pmd9/a05"
+   ]
+  },
+  {
+   "id": "A06",
+   "attack": "malformed INDEX.json",
+   "mode": "artifact",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "bundle_exists: /tmp/opencode/cain-v2-attack-6t_9pmd9/a06"
+   ]
+  },
+  {
+   "id": "A07",
+   "attack": "unlisted payload file",
+   "mode": "artifact",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "bundle_exists: /tmp/opencode/cain-v2-attack-6t_9pmd9/a07"
+   ]
+  },
+  {
+   "id": "A08",
+   "attack": "fully self-consistent forgery, signature stale",
+   "mode": "artifact",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "bundle_exists: /tmp/opencode/cain-v2-attack-6t_9pmd9/a08"
+   ]
+  },
+  {
+   "id": "A09",
+   "attack": "replaced signer identity",
+   "mode": "artifact",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "bundle_exists: /tmp/opencode/cain-v2-attack-6t_9pmd9/a09"
+   ]
+  },
+  {
+   "id": "A10",
+   "attack": "signature substitution",
+   "mode": "artifact",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "bundle_exists: /tmp/opencode/cain-v2-attack-6t_9pmd9/a10"
+   ]
+  },
+  {
+   "id": "A11",
+   "attack": "revoked publisher key",
+   "mode": "artifact",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "key_usable:publisher: key status is revoked",
+    "publisher_signature: at least one valid publisher signature"
+   ]
+  },
+  {
+   "id": "A12",
+   "attack": "compromised publisher key",
+   "mode": "artifact",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "key_usable:publisher: key status is compromised",
+    "publisher_signature: at least one valid publisher signature"
+   ]
+  },
+  {
+   "id": "A13",
+   "attack": "expired publisher key",
+   "mode": "artifact",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "key_usable:publisher: key expired",
+    "publisher_signature: at least one valid publisher signature"
+   ]
+  },
+  {
+   "id": "A14",
+   "attack": "altered prereg timestamp",
+   "mode": "provenance",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "bundle_exists: /tmp/opencode/cain-v2-attack-6t_9pmd9/a14"
+   ]
+  },
+  {
+   "id": "A15",
+   "attack": "missing run timestamp",
+   "mode": "provenance",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "bundle_exists: /tmp/opencode/cain-v2-attack-6t_9pmd9/a15"
+   ]
+  },
+  {
+   "id": "A16",
+   "attack": "replayed/ordered timestamps reversed",
+   "mode": "provenance",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "bundle_exists: /tmp/opencode/cain-v2-attack-6t_9pmd9/a16"
+   ]
+  },
+  {
+   "id": "A17",
+   "attack": "scientific bundle downgraded to artifact mode",
+   "mode": "artifact",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "no_mode_downgrade: requested=artifact required=scientific"
+   ]
+  },
+  {
+   "id": "A18",
+   "attack": "trust root inside the bundle",
+   "mode": "artifact",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "trust_root: trust material inside the bundle: /tmp/opencode/cain-v2-attack-6t_9pmd9/a18/TRUST_ROOT.json"
+   ]
+  },
+  {
+   "id": "A19",
+   "attack": "unsigned trust root",
+   "mode": "artifact",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "trust_root: trust root is unsigned"
+   ]
+  },
+  {
+   "id": "A20",
+   "attack": "denied seal",
+   "mode": "artifact",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "bundle_exists: /tmp/opencode/cain-v2-attack-6t_9pmd9/a20"
+   ]
+  },
+  {
+   "id": "A21",
+   "attack": "forged seal signer",
+   "mode": "artifact",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "bundle_exists: /tmp/opencode/cain-v2-attack-6t_9pmd9/a21"
+   ]
+  },
+  {
+   "id": "A22",
+   "attack": "cross-project experiment id substitution",
+   "mode": "artifact",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "bundle_exists: /tmp/opencode/cain-v2-attack-6t_9pmd9/a22"
+   ]
+  },
+  {
+   "id": "A23",
+   "attack": "scientific bundle without replication",
+   "mode": "scientific",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "bundle_exists: /tmp/opencode/cain-v2-attack-6t_9pmd9/a23"
+   ]
+  },
+  {
+   "id": "A24",
+   "attack": "replication by unauthorised identity",
+   "mode": "scientific",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "bundle_exists: /tmp/opencode/cain-v2-attack-6t_9pmd9/a24"
+   ]
+  },
+  {
+   "id": "A25",
+   "attack": "publisher self-replication",
+   "mode": "scientific",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "bundle_exists: /tmp/opencode/cain-v2-attack-6t_9pmd9/a25"
+   ]
+  },
+  {
+   "id": "A26",
+   "attack": "altered independent report",
+   "mode": "scientific",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "bundle_exists: /tmp/opencode/cain-v2-attack-6t_9pmd9/a26"
+   ]
+  },
+  {
+   "id": "A27",
+   "attack": "declared statistic does not recompute",
+   "mode": "scientific",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "bundle_exists: /tmp/opencode/cain-v2-attack-6t_9pmd9/a27"
+   ]
+  }
+ ],
+ "summary": {
+  "tests": 31,
+  "passed": 31,
+  "failed": 0,
+  "unexpected_allows": []
+ }
+}

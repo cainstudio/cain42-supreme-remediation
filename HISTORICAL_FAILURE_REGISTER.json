@@ -1,0 +1,119 @@
+{
+ "schema": "cain42.historical_failure_register.v1",
+ "generated_at": "2026-12-11T19:30:00Z",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "entries": [
+  {
+   "id": "HF-01",
+   "record": "KSR-81R",
+   "failure": "P7/P8/P13 controls reset their library",
+   "status": "RESOLVED_BY_RECLASSIFICATION",
+   "evidence": "artifacts/ksr143r/KSR143R_PHASE2B_REPORT.json",
+   "effect": "No second-order gain at equal compute"
+  },
+  {
+   "id": "HF-02",
+   "record": "KSR-81R",
+   "failure": "40-seed Termux rerun unverified",
+   "status": "OPEN",
+   "evidence": "clawx-site/ksr81r-rerun.json",
+   "effect": "Cannot count as independent reproduction"
+  },
+  {
+   "id": "HF-03",
+   "record": "KSR-81R",
+   "failure": "claimed commit a33ac0a... missing",
+   "status": "MISSING/WITHDRAWN",
+   "evidence": "local git, remote fetch, GitHub API 422",
+   "effect": "Commit pin unverifiable"
+  },
+  {
+   "id": "HF-04",
+   "record": "KSR-81R",
+   "failure": "stale verification report (65/dce72f5c vs 66/b1b436f1)",
+   "status": "RESOLVED_BY_SUPERSEDING_REPORT",
+   "evidence": "KSR81R_SUPERSEDING_VERIFICATION_REPORT.json",
+   "effect": "Artifact identity reconciled"
+  },
+  {
+   "id": "HF-05",
+   "record": "KSR-83",
+   "failure": "H5 not-compute negative; H6 transfer negative; H7a compounding -0.225; H8 cost 1.143",
+   "status": "FAILED",
+   "evidence": "KSR83_STATISTICS.json",
+   "effect": "Second-order/transfer/compounding/cost not established"
+  },
+  {
+   "id": "HF-06",
+   "record": "KSR-92",
+   "failure": "false-ID 1.43% > 1% gate",
+   "status": "PARTIAL_REMEDIATION",
+   "evidence": "KSR92R_RELIABILITY_REMEDIATION/artifacts/RESULTS.json",
+   "effect": "Fresh baseline 0.93%, calibrated 0.64%; original failure not reproduced; increment not established"
+  },
+  {
+   "id": "HF-07",
+   "record": "KSR-89",
+   "failure": "report claims internal breakthrough; own verifier 15/17",
+   "status": "OPEN",
+   "evidence": "KSR92_PHASE0.json",
+   "effect": "Preserve as discrepant/failed"
+  },
+  {
+   "id": "HF-08",
+   "record": "KSR-90",
+   "failure": "oracle-projection/affine results not from re-executed script",
+   "status": "OPEN",
+   "evidence": "KSR92_PHASE0.json",
+   "effect": "Unverified"
+  },
+  {
+   "id": "HF-09",
+   "record": "KSR-91",
+   "failure": "Part B output lacks generating source",
+   "status": "OPEN",
+   "evidence": "KSR92_PHASE0.json",
+   "effect": "Part B unverified"
+  },
+  {
+   "id": "HF-10",
+   "record": "Security",
+   "failure": "T6 self-consistent forgery accepted 22/22",
+   "status": "PARTIAL_REMEDIATION",
+   "evidence": "ADVERSARIAL_FORGERY_TEST_SUITE",
+   "effect": "V2 rejects 31/31 attacks; not externally reviewed/deployed"
+  },
+  {
+   "id": "HF-11",
+   "record": "Second-order",
+   "failure": "new confirmatory mean +0.0467 < SESOI 0.05",
+   "status": "FAILED_PRESERVED",
+   "evidence": "SECOND_ORDER_RSI/artifacts/RESULTS.json",
+   "effect": "NO_SECOND_ORDER_GAIN"
+  },
+  {
+   "id": "HF-12",
+   "record": "Second-order",
+   "failure": "human meta beats recursive arm by -0.0867 (Holm p=0.0043)",
+   "status": "FAILED_PRESERVED",
+   "evidence": "SECOND_ORDER_RSI/artifacts/RESULTS.json",
+   "effect": "Human baseline stronger"
+  },
+  {
+   "id": "HF-13",
+   "record": "Second-order",
+   "failure": "NO_FAILURE_MEMORY_3X beats FULL by -0.065 (Holm p=0.0438)",
+   "status": "FAILED_PRESERVED",
+   "evidence": "SECOND_ORDER_RSI/artifacts/RESULTS.json",
+   "effect": "Failure memory harmful"
+  },
+  {
+   "id": "HF-14",
+   "record": "Cross-domain",
+   "failure": "causal-rule baseline 0.583 < random 0.667",
+   "status": "FAILED_BASELINE",
+   "evidence": "CROSS_DOMAIN_TRANSFER_BENCHMARK/BASELINE_RESULTS.json",
+   "effect": "Simple rule fails; CAIN not tested"
+  }
+ ]
+}

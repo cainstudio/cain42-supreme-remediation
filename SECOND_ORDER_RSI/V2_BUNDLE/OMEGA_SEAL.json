@@ -1,0 +1,9 @@
+{
+ "seal_label": "OMEGA-TEST-SO-2026-12-11",
+ "verdict": "ALLOWED",
+ "authorizes": true,
+ "bundle_merkle_root": "78b629b31f505a8dd01eefb52cb4eb71229ad0383ca426b29055f49621daa4e3",
+ "experiment_id": "KSR81R-SO-2026-12-11",
+ "signed_by": "seal/second-order",
+ "signature_b64": "fjIkxCXz6fAbIvLlUmQX1zzLzWY9dJvkm3PJeb3enWEvPz4Tk5rLq+HnqPjDToONYMug3CZVbLuFu7brIJ+/CA=="
+}

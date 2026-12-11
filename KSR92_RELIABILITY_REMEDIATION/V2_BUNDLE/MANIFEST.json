@@ -1,0 +1,41 @@
+{
+ "schema": "cain42.manifest.v2",
+ "experiment_id": "KSR92R-REL-2026-12-11",
+ "files": [
+  {
+   "name": "PREREGISTRATION.json",
+   "sha256": "18ffd86df75892d84c6fa4b4f5cbf1310985a1c13d782178f863759a40ce4abf",
+   "bytes": 2490
+  },
+  {
+   "name": "RUN_RECORD.json",
+   "sha256": "95ebd58848a3f1aed53f606fefa2bc5bcbf2718b29fa3f82bc9345a249fc949e",
+   "bytes": 775
+  },
+  {
+   "name": "payload/prereg.tsr",
+   "sha256": "7789c6f9d259e5d314da15c9434f247f5789d185aa6eb7255a7d327309f64b5c",
+   "bytes": 1478
+  },
+  {
+   "name": "payload/raw_lineages.json",
+   "sha256": "f6e32b913f2056d71564279beaa437a960257a5ead9b693f79fd292bc97f2dc1",
+   "bytes": 665113
+  },
+  {
+   "name": "payload/raw_results.json",
+   "sha256": "603aabda5b03b493aafdd938b0bc8a9bdaf765cc4aab14a515fb50034540d732",
+   "bytes": 553564
+  },
+  {
+   "name": "payload/run.tsr",
+   "sha256": "5d1e2c3cae24719c4cc03fd652bac589fb215bccb5104f68502695ebd3a492a0",
+   "bytes": 6636
+  },
+  {
+   "name": "payload/statistics.json",
+   "sha256": "c44deee092fd55ed46d85cc1bed9424baffca0a32ca48df55a4fbbfdb8df0194",
+   "bytes": 4455
+  }
+ ]
+}

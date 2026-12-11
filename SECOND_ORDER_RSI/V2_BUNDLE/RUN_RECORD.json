@@ -1,0 +1,42 @@
+{
+ "experiment_id": "KSR81R-SO-2026-12-11",
+ "started_at": "2026-12-11T19:09:05Z",
+ "finished_at": "2026-12-11T19:13:37Z",
+ "seeds": [
+  143990,
+  116864,
+  105472,
+  167406,
+  140735,
+  113888,
+  147789,
+  136665,
+  161470,
+  148970,
+  114630,
+  118329,
+  121635,
+  166492,
+  185075,
+  158244,
+  169450,
+  158191,
+  122221,
+  151934
+ ],
+ "arms": [
+  "FULL_RECURSIVE_META",
+  "FROZEN_META",
+  "FROZEN_META_3X",
+  "FROZEN_META_4X",
+  "HUMAN_DESIGNED_META_3X",
+  "SINGLE_GENERATION_10X",
+  "RESET_META_3X",
+  "RANDOM_META_CHANGE_3X",
+  "NO_FAILURE_DIAGNOSIS_3X",
+  "NO_FAILURE_MEMORY_3X"
+ ],
+ "raw_sha256": "f37889ccdaad3df6e9fbde62fae200191238efeb6a09940009a0b5f8db3115c2",
+ "statistics_sha256": "e1cde4c75425dc1f842c2ebb72582cfab4e16e9f3a355187bffc8b4f956968ce",
+ "wall_seconds": 175.8
+}

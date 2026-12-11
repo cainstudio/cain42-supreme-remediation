@@ -1,0 +1,125 @@
+{
+  "schema": "cain42.ksr81r.external_attestation.v1",
+  "reviewer_name_or_handle": "",
+  "reviewer_affiliation": "",
+  "date_utc": "",
+  "bundle_merkle_root_verified": "",
+  "offline_verifier_passed": null,
+  "candidate_assessments": [
+    {
+      "candidate_id": "CAND-01",
+      "outside_v0": null,
+      "executable": null,
+      "meaningful": null,
+      "notes": ""
+    },
+    {
+      "candidate_id": "CAND-02",
+      "outside_v0": null,
+      "executable": null,
+      "meaningful": null,
+      "notes": ""
+    },
+    {
+      "candidate_id": "CAND-03",
+      "outside_v0": null,
+      "executable": null,
+      "meaningful": null,
+      "notes": ""
+    },
+    {
+      "candidate_id": "CAND-04",
+      "outside_v0": null,
+      "executable": null,
+      "meaningful": null,
+      "notes": ""
+    },
+    {
+      "candidate_id": "CAND-05",
+      "outside_v0": null,
+      "executable": null,
+      "meaningful": null,
+      "notes": ""
+    },
+    {
+      "candidate_id": "CAND-06",
+      "outside_v0": null,
+      "executable": null,
+      "meaningful": null,
+      "notes": ""
+    },
+    {
+      "candidate_id": "CAND-07",
+      "outside_v0": null,
+      "executable": null,
+      "meaningful": null,
+      "notes": ""
+    },
+    {
+      "candidate_id": "CAND-08",
+      "outside_v0": null,
+      "executable": null,
+      "meaningful": null,
+      "notes": ""
+    },
+    {
+      "candidate_id": "CAND-09",
+      "outside_v0": null,
+      "executable": null,
+      "meaningful": null,
+      "notes": ""
+    },
+    {
+      "candidate_id": "CAND-10",
+      "outside_v0": null,
+      "executable": null,
+      "meaningful": null,
+      "notes": ""
+    },
+    {
+      "candidate_id": "CAND-11",
+      "outside_v0": null,
+      "executable": null,
+      "meaningful": null,
+      "notes": ""
+    },
+    {
+      "candidate_id": "CAND-12",
+      "outside_v0": null,
+      "executable": null,
+      "meaningful": null,
+      "notes": ""
+    },
+    {
+      "candidate_id": "CAND-13",
+      "outside_v0": null,
+      "executable": null,
+      "meaningful": null,
+      "notes": ""
+    },
+    {
+      "candidate_id": "CAND-14",
+      "outside_v0": null,
+      "executable": null,
+      "meaningful": null,
+      "notes": ""
+    },
+    {
+      "candidate_id": "CAND-15",
+      "outside_v0": null,
+      "executable": null,
+      "meaningful": null,
+      "notes": ""
+    },
+    {
+      "candidate_id": "CAND-16",
+      "outside_v0": null,
+      "executable": null,
+      "meaningful": null,
+      "notes": ""
+    }
+  ],
+  "overall_novelty_verdict": "PENDING",
+  "overall_reproduction_verdict": "PENDING",
+  "signature_or_key_fingerprint": ""
+}

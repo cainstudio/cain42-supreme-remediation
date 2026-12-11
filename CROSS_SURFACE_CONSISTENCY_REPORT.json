@@ -1,0 +1,232 @@
+{
+ "schema": "cain42.cross_surface_consistency.v1",
+ "generated_at": "2026-12-11T19:20:00Z",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "overall": "PASS",
+ "checks": [
+  {
+   "id": "CS-01",
+   "what": "canonical registry exists",
+   "ok": true,
+   "detail": "16 experiments, 14 conflicts",
+   "severity": "MEDIUM"
+  },
+  {
+   "id": "CS-02",
+   "what": "canonical registry audit commit matches HEAD",
+   "ok": true,
+   "detail": "b57386324fdc53c9ba4dd97b93dd19f743ac7aee",
+   "severity": "HIGH"
+  },
+  {
+   "id": "CS-03",
+   "what": "missing KSR-81R commit is classified",
+   "ok": true,
+   "detail": "{'reference': 'a33ac0a48b125eaa810ad86d9411a6718c3bc6f0', 'status': 'MISSING/WITHDRAWN', 'checked': ['local git cat-file', 'git fetch github', 'GitHub API commit endpoint']}",
+   "severity": "HIGH"
+  },
+  {
+   "id": "CS-04",
+   "what": "old KSR-81R report is stale (65 / dce72f5c)",
+   "ok": true,
+   "detail": "preserved unchanged",
+   "severity": "MEDIUM"
+  },
+  {
+   "id": "CS-05",
+   "what": "superseding KSR-81R report exists",
+   "ok": true,
+   "detail": "KSR81R_SUPERSEDING_VERIFICATION_REPORT.json",
+   "severity": "HIGH"
+  },
+  {
+   "id": "CS-06",
+   "what": "superseding report records 66 / b1b436f1",
+   "ok": true,
+   "detail": "66 / b1b436f131f69e78fafd4a556874eaa44e98ef1324db8d9b88436e6a8dcde0c5",
+   "severity": "HIGH"
+  },
+  {
+   "id": "CS-07",
+   "what": "15 RSI squares present",
+   "ok": true,
+   "detail": "15",
+   "severity": "MEDIUM"
+  },
+  {
+   "id": "CS-08",
+   "what": "RSI squares do not claim independent replication",
+   "ok": true,
+   "detail": "0 squares use the word VERIFIED; reinterpret as artifact verification",
+   "severity": "HIGH"
+  },
+  {
+   "id": "CS-09",
+   "what": "RSI squares record 0 external reproductions",
+   "ok": true,
+   "detail": "15/15 have 0",
+   "severity": "MEDIUM"
+  },
+  {
+   "id": "CS-10-cainstudio",
+   "what": "cainstudio disclosure page exists locally",
+   "ok": true,
+   "detail": "cainstudio-homepage/public-disclosure-2026-12-11.html",
+   "severity": "HIGH"
+  },
+  {
+   "id": "CS-11-cainstudio",
+   "what": "cainstudio local disclosure carries status line",
+   "ok": true,
+   "detail": "status line",
+   "severity": "MEDIUM"
+  },
+  {
+   "id": "CS-12-cainstudio",
+   "what": "cainstudio disclosure page live",
+   "ok": true,
+   "detail": "HTTP 200",
+   "severity": "HIGH"
+  },
+  {
+   "id": "CS-13-cainstudio",
+   "what": "cainstudio live disclosure carries status line",
+   "ok": true,
+   "detail": "status line",
+   "severity": "HIGH"
+  },
+  {
+   "id": "CS-10-mcpgate",
+   "what": "mcpgate disclosure page exists locally",
+   "ok": true,
+   "detail": "platform-gateway/frontend/public-disclosure-2026-12-11.html",
+   "severity": "HIGH"
+  },
+  {
+   "id": "CS-11-mcpgate",
+   "what": "mcpgate local disclosure carries status line",
+   "ok": true,
+   "detail": "status line",
+   "severity": "MEDIUM"
+  },
+  {
+   "id": "CS-12-mcpgate",
+   "what": "mcpgate disclosure page live",
+   "ok": true,
+   "detail": "HTTP 200",
+   "severity": "HIGH"
+  },
+  {
+   "id": "CS-13-mcpgate",
+   "what": "mcpgate live disclosure carries status line",
+   "ok": true,
+   "detail": "status line",
+   "severity": "HIGH"
+  },
+  {
+   "id": "CS-10-clawx",
+   "what": "clawx disclosure page exists locally",
+   "ok": true,
+   "detail": "clawx-site/public-disclosure-2026-12-11.html",
+   "severity": "HIGH"
+  },
+  {
+   "id": "CS-11-clawx",
+   "what": "clawx local disclosure carries status line",
+   "ok": true,
+   "detail": "status line",
+   "severity": "MEDIUM"
+  },
+  {
+   "id": "CS-12-clawx",
+   "what": "clawx disclosure page live",
+   "ok": true,
+   "detail": "HTTP 200",
+   "severity": "HIGH"
+  },
+  {
+   "id": "CS-13-clawx",
+   "what": "clawx live disclosure carries status line",
+   "ok": true,
+   "detail": "status line",
+   "severity": "HIGH"
+  },
+  {
+   "id": "CS-14-observatory",
+   "what": "observatory live banner",
+   "ok": true,
+   "detail": "HTTP 200",
+   "severity": "MEDIUM"
+  },
+  {
+   "id": "CS-14-cockpit",
+   "what": "cockpit live banner",
+   "ok": true,
+   "detail": "HTTP 200",
+   "severity": "MEDIUM"
+  },
+  {
+   "id": "CS-15",
+   "what": "public GitHub disclosure repo reachable",
+   "ok": true,
+   "detail": "HTTP 200",
+   "severity": "HIGH"
+  },
+  {
+   "id": "CS-16",
+   "what": "Hugging Face disclosure mirror reachable",
+   "ok": true,
+   "detail": "HTTP 200",
+   "severity": "HIGH"
+  },
+  {
+   "id": "CS-17",
+   "what": "KSR-92 reliability remediation result exists",
+   "ok": true,
+   "detail": "/root/cain-studio-platform/CAIN42_SUPREME_REMEDIATION_2026-12-11/KSR92_RELIABILITY_REMEDIATION/artifacts/RESULTS.json",
+   "severity": "HIGH"
+  },
+  {
+   "id": "CS-18",
+   "what": "KSR-92 original 1.43% failure documented",
+   "ok": true,
+   "detail": "1.43% > 1% in the original record",
+   "severity": "HIGH"
+  },
+  {
+   "id": "CS-19",
+   "what": "fresh-seed baseline and calibrated both <=1%",
+   "ok": true,
+   "detail": "0.9286% / 0.6429%",
+   "severity": "HIGH"
+  },
+  {
+   "id": "CS-20",
+   "what": "calibration increment is not overclaimed",
+   "ok": true,
+   "detail": "McNemar p=0.125; not established",
+   "severity": "HIGH"
+  },
+  {
+   "id": "CS-21",
+   "what": "second-order confirmatory result exists",
+   "ok": true,
+   "detail": "/root/cain-studio-platform/CAIN42_SUPREME_REMEDIATION_2026-12-11/SECOND_ORDER_RSI/artifacts/RESULTS.json",
+   "severity": "HIGH"
+  },
+  {
+   "id": "CS-22",
+   "what": "second-order result uses fair compute rule",
+   "ok": true,
+   "detail": "{'rule': 'primary control must have mean total eval_ops within 0.90x-1.10x of FULL; all controls receive at least the same per-task budget as FULL; actual ops are reported', 'ratio': 1.0112, 'matched': True}",
+   "severity": "HIGH"
+  }
+ ],
+ "summary": {
+  "checks": 31,
+  "passed": 31,
+  "failed": 0,
+  "high_severity_failures": 0
+ },
+ "note": "A PASS means the local and public surfaces agree with the canonical registry. It is not scientific validation. FAIL means at least one high-severity surface is stale, missing or contradictory."
+}

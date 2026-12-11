@@ -1,0 +1,251 @@
+{
+ "schema": "cain42.ksr92r.reliability.results.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "experiment_id": "KSR92R-REL-2026-12-11",
+ "seeds": [
+  5000,
+  5001,
+  5002,
+  5003,
+  5004,
+  5005,
+  5006,
+  5007,
+  5008,
+  5009,
+  5010,
+  5011,
+  5012,
+  5013,
+  5014,
+  5015,
+  5016,
+  5017,
+  5018,
+  5019
+ ],
+ "drand": {
+  "round": 6719490,
+  "randomness": "30c4a04c0d5361ef27edfad4b026be679c2c3f9cb2005a07645979a1c9d96cf6",
+  "signature": "8ccc7322f6eadabdaebed4feb7703de0f6c214671d2b3e31dab218d4436b271af63ad55b89785551831025a89b544c7601f6063f0e313101e2980a50b804cac4b38ea0ce481321902a9977db5ce686333db2efa955395fcb819ef4895ee95086",
+  "url": "https://api.drand.sh/public/latest"
+ },
+ "arms": {
+  "FULL_BASELINE": {
+   "n": 1400,
+   "false_ids": 13,
+   "false_id_rate": 0.009286,
+   "wilson95_false_id": [
+    0.005435,
+    0.015822
+   ],
+   "table_fallbacks": 0,
+   "false_negative_table_rate": 0.0,
+   "mechanism_declarations": 1400,
+   "precision": 0.990714,
+   "recall": 0.990714,
+   "penalised_cost": 0.153681
+  },
+  "FULL_CALIBRATED": {
+   "n": 1400,
+   "false_ids": 9,
+   "false_id_rate": 0.006429,
+   "wilson95_false_id": [
+    0.003386,
+    0.012173
+   ],
+   "table_fallbacks": 0,
+   "false_negative_table_rate": 0.0,
+   "mechanism_declarations": 1400,
+   "precision": 0.993571,
+   "recall": 0.993571,
+   "penalised_cost": 0.158418
+  },
+  "TASK_SPECIFIC_FIT": {
+   "n": 1400,
+   "false_ids": 18,
+   "false_id_rate": 0.012857,
+   "wilson95_false_id": [
+    0.008148,
+    0.020232
+   ],
+   "table_fallbacks": 0,
+   "false_negative_table_rate": 0.0,
+   "mechanism_declarations": 1400,
+   "precision": 0.987143,
+   "recall": 0.987143,
+   "penalised_cost": 0.154325
+  }
+ },
+ "paired_cost_calibrated_minus_baseline": {
+  "n": 20,
+  "mean": 0.004737,
+  "sd": 0.007972,
+  "ci95": [
+   0.001006,
+   0.008468
+  ],
+  "p": 0.01555387,
+  "mde80": 0.004994,
+  "sesoi": 0.02,
+  "n_required_80": 2
+ },
+ "paired_false_id_mcnemar": {
+  "baseline_false_calibrated_correct": 4,
+  "baseline_correct_calibrated_false": 0,
+  "exact_two_sided_p": 0.125
+ },
+ "decision": {
+  "reliability_gate_calibrated": "PASS",
+  "reliability_gate_baseline_on_fresh": "PASS",
+  "original_failure_reproduced_on_fresh_seeds": false,
+  "calibration_increment_established": false,
+  "cost_non_inferiority": "PASS",
+  "overall": "CALIBRATED_PASSES_GATE_AND_BASELINE_ALSO_PASSES",
+  "sesoi_cost": 0.02,
+  "not_a_threshold_relaxation": true,
+  "honest_note": "Both arms pass the fresh-seed <=1% gate; the original 1.43% failure is not reproduced on these seeds. The calibrated arm has fewer false IDs, but the increment is only established if the paired McNemar test is significant."
+ },
+ "calibration_by_v_calibrated": {
+  "3": {
+   "n": 553,
+   "false_ids": 4,
+   "rate": 0.007233
+  },
+  "2": {
+   "n": 66,
+   "false_ids": 0,
+   "rate": 0.0
+  },
+  "5": {
+   "n": 170,
+   "false_ids": 1,
+   "rate": 0.005882
+  },
+  "4": {
+   "n": 421,
+   "false_ids": 3,
+   "rate": 0.007126
+  },
+  "8": {
+   "n": 20,
+   "false_ids": 0,
+   "rate": 0.0
+  },
+  "7": {
+   "n": 43,
+   "false_ids": 0,
+   "rate": 0.0
+  },
+  "6": {
+   "n": 45,
+   "false_ids": 1,
+   "rate": 0.022222
+  },
+  "10": {
+   "n": 7,
+   "false_ids": 0,
+   "rate": 0.0
+  },
+  "11": {
+   "n": 12,
+   "false_ids": 0,
+   "rate": 0.0
+  },
+  "12": {
+   "n": 7,
+   "false_ids": 0,
+   "rate": 0.0
+  },
+  "18": {
+   "n": 4,
+   "false_ids": 0,
+   "rate": 0.0
+  },
+  "21": {
+   "n": 3,
+   "false_ids": 0,
+   "rate": 0.0
+  },
+  "13": {
+   "n": 1,
+   "false_ids": 0,
+   "rate": 0.0
+  },
+  "26": {
+   "n": 2,
+   "false_ids": 0,
+   "rate": 0.0
+  },
+  "23": {
+   "n": 2,
+   "false_ids": 0,
+   "rate": 0.0
+  },
+  "22": {
+   "n": 2,
+   "false_ids": 0,
+   "rate": 0.0
+  },
+  "17": {
+   "n": 6,
+   "false_ids": 0,
+   "rate": 0.0
+  },
+  "9": {
+   "n": 13,
+   "false_ids": 0,
+   "rate": 0.0
+  },
+  "30": {
+   "n": 2,
+   "false_ids": 0,
+   "rate": 0.0
+  },
+  "14": {
+   "n": 6,
+   "false_ids": 0,
+   "rate": 0.0
+  },
+  "15": {
+   "n": 3,
+   "false_ids": 0,
+   "rate": 0.0
+  },
+  "20": {
+   "n": 4,
+   "false_ids": 0,
+   "rate": 0.0
+  },
+  "19": {
+   "n": 1,
+   "false_ids": 0,
+   "rate": 0.0
+  },
+  "16": {
+   "n": 1,
+   "false_ids": 0,
+   "rate": 0.0
+  },
+  "104": {
+   "n": 3,
+   "false_ids": 0,
+   "rate": 0.0
+  },
+  "40": {
+   "n": 1,
+   "false_ids": 0,
+   "rate": 0.0
+  },
+  "33": {
+   "n": 1,
+   "false_ids": 0,
+   "rate": 0.0
+  },
+  "24": {
+   "n": 1,
+   "false_ids": 0,
+   "rate": 0.0
+  }
+ }
+}

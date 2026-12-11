@@ -1,0 +1,1116 @@
+{
+  "schema": "cain42.ksr81r.primitive_registry.v1",
+  "frozen_v0_manifest": {
+    "domains": {
+      "algebraic": [
+        "v0_alg_abs",
+        "v0_alg_add_p",
+        "v0_alg_diff1",
+        "v0_alg_first",
+        "v0_alg_last",
+        "v0_alg_mod_p",
+        "v0_alg_mul_p"
+      ],
+      "dynamic": [
+        "v0_dyn_clip",
+        "v0_dyn_delta1",
+        "v0_dyn_lag1",
+        "v0_dyn_last",
+        "v0_dyn_scale",
+        "v0_dyn_thresh"
+      ],
+      "graph": [
+        "v0_grp_deg",
+        "v0_grp_is_src",
+        "v0_grp_nbr_max1",
+        "v0_grp_nbr_min1",
+        "v0_grp_nbr_sum1",
+        "v0_grp_self_val",
+        "v0_grp_src_val"
+      ],
+      "sequential": [
+        "v0_seq_clamp_k",
+        "v0_seq_diff1",
+        "v0_seq_gt_k",
+        "v0_seq_last",
+        "v0_seq_local_max2",
+        "v0_seq_parity",
+        "v0_seq_shift_r1"
+      ]
+    },
+    "total_v0_ops": 27,
+    "v0_sha256": "6627ea6d1ee2e41f390d1625650758d2854c5bbdf3adf0cc2046f79ae6779247"
+  },
+  "full_arm_total_admissions": 700,
+  "full_arm_novel_and_test_verified": 700,
+  "unique_behavioral_primitives_count": 27,
+  "unique_primitives": [
+    {
+      "behavioral_sig": "495c0ae4ce46f0ab19bf60af",
+      "sample_id": "prim_alg_g9_017_d5b1d7",
+      "domain": "algebraic",
+      "out_type": "list",
+      "first_seen_seed": 1000,
+      "first_seen_gen": 9,
+      "diagnosed_cause": "algebraic_recurrence_or_polynomial_fold_missing",
+      "program": {
+        "kind": "SEQ_SCAN",
+        "init": "const_0",
+        "step_ast": {
+          "op": "mod",
+          "args": [
+            {
+              "op": "add",
+              "args": [
+                {
+                  "op": "mul",
+                  "args": [
+                    "acc",
+                    "p"
+                  ]
+                },
+                "x"
+              ]
+            },
+            997
+          ]
+        },
+        "emit": "vec",
+        "family_tag": "poly",
+        "step_tag": "horner_997"
+      },
+      "program_hash": "d5b1d754573320ed",
+      "ast_size": 16,
+      "seeds_rediscovered": 39
+    },
+    {
+      "behavioral_sig": "3d1114770fb77cf538b0b20c",
+      "sample_id": "prim_gra_g8_016_3d1330",
+      "domain": "graph",
+      "out_type": "list",
+      "first_seen_seed": 1000,
+      "first_seen_gen": 8,
+      "diagnosed_cause": "graph_multihop_fixpoint_propagation_missing",
+      "program": {
+        "kind": "FIXPOINT_ITER",
+        "init": "node_val",
+        "agg": "nbr_max",
+        "relax": "max_self_agg",
+        "emit": "vec"
+      },
+      "program_hash": "3d13302475961534",
+      "ast_size": 6,
+      "seeds_rediscovered": 38
+    },
+    {
+      "behavioral_sig": "8426c0393b23f27cd4f3e11a",
+      "sample_id": "prim_seq_g1_001_ccd292",
+      "domain": "sequential",
+      "out_type": "int",
+      "first_seen_seed": 1000,
+      "first_seen_gen": 1,
+      "diagnosed_cause": "conditional_run_or_event_counter_missing",
+      "program": {
+        "kind": "SEQ_SCAN",
+        "init": "const_0",
+        "step_ast": {
+          "op": "if_pos_idx",
+          "args": [
+            {
+              "op": "if_ge",
+              "args": [
+                "x",
+                "prev_x",
+                {
+                  "op": "add",
+                  "args": [
+                    "acc",
+                    1
+                  ]
+                },
+                1
+              ]
+            },
+            1
+          ]
+        },
+        "emit": "max_vec",
+        "family_tag": "cond_run",
+        "step_tag": "nondec_run"
+      },
+      "program_hash": "ccd292f06ea7bf86",
+      "ast_size": 18,
+      "seeds_rediscovered": 37
+    },
+    {
+      "behavioral_sig": "027b9d6d2769059ed64be322",
+      "sample_id": "prim_alg_g3_005_2f9085",
+      "domain": "algebraic",
+      "out_type": "int",
+      "first_seen_seed": 1000,
+      "first_seen_gen": 3,
+      "diagnosed_cause": "algebraic_recurrence_or_polynomial_fold_missing",
+      "program": {
+        "kind": "SEQ_SCAN",
+        "init": "const_0",
+        "step_ast": {
+          "op": "add",
+          "args": [
+            "acc",
+            {
+              "op": "mul",
+              "args": [
+                {
+                  "op": "add",
+                  "args": [
+                    "idx",
+                    1
+                  ]
+                },
+                "x"
+              ]
+            }
+          ]
+        },
+        "emit": "last",
+        "family_tag": "poly",
+        "step_tag": "weighted_idx"
+      },
+      "program_hash": "2f90851ae39dfca5",
+      "ast_size": 16,
+      "seeds_rediscovered": 35
+    },
+    {
+      "behavioral_sig": "4b2fce07ab8ce1d07868ab7f",
+      "sample_id": "prim_seq_g10_019_626625",
+      "domain": "sequential",
+      "out_type": "int",
+      "first_seen_seed": 1000,
+      "first_seen_gen": 10,
+      "diagnosed_cause": "conditional_run_or_event_counter_missing",
+      "program": {
+        "kind": "SEQ_SCAN",
+        "init": "const_1",
+        "step_ast": {
+          "op": "if_pos_idx",
+          "args": [
+            {
+              "op": "if_cross_up",
+              "args": [
+                "prev_x",
+                "x",
+                "p",
+                {
+                  "op": "add",
+                  "args": [
+                    "acc",
+                    1
+                  ]
+                },
+                "acc"
+              ]
+            },
+            0
+          ]
+        },
+        "emit": "max_vec",
+        "family_tag": "cond_run",
+        "step_tag": "cross_up_p"
+      },
+      "program_hash": "6266256bd237259e",
+      "ast_size": 19,
+      "seeds_rediscovered": 35
+    },
+    {
+      "behavioral_sig": "39cd2369bb4fb78f7f5466bf",
+      "sample_id": "prim_gra_g3_006_5deaea",
+      "domain": "graph",
+      "out_type": "list",
+      "first_seen_seed": 1000,
+      "first_seen_gen": 3,
+      "diagnosed_cause": "graph_multihop_fixpoint_propagation_missing",
+      "program": {
+        "kind": "FIXPOINT_ITER",
+        "init": "node_idx",
+        "agg": "nbr_min",
+        "relax": "min_self_agg",
+        "emit": "vec"
+      },
+      "program_hash": "5deaeac4557ade75",
+      "ast_size": 6,
+      "seeds_rediscovered": 33
+    },
+    {
+      "behavioral_sig": "6ce4be145f302b17b4db5732",
+      "sample_id": "prim_seq_g2_003_945fbb",
+      "domain": "sequential",
+      "out_type": "list",
+      "first_seen_seed": 1000,
+      "first_seen_gen": 2,
+      "diagnosed_cause": "monotonic_stateful_scan_missing",
+      "program": {
+        "kind": "SEQ_SCAN",
+        "init": "first_x",
+        "step_ast": {
+          "op": "max",
+          "args": [
+            "acc",
+            "x"
+          ]
+        },
+        "emit": "vec",
+        "family_tag": "accum",
+        "step_tag": "max"
+      },
+      "program_hash": "945fbbb2f3767015",
+      "ast_size": 10,
+      "seeds_rediscovered": 33
+    },
+    {
+      "behavioral_sig": "a4b27242f56284ac98250490",
+      "sample_id": "prim_alg_g4_009_6bf010",
+      "domain": "algebraic",
+      "out_type": "int",
+      "first_seen_seed": 1001,
+      "first_seen_gen": 4,
+      "diagnosed_cause": "algebraic_recurrence_or_polynomial_fold_missing",
+      "program": {
+        "kind": "SEQ_SCAN",
+        "init": "const_0",
+        "step_ast": {
+          "op": "if_pos_idx",
+          "args": [
+            {
+              "op": "add",
+              "args": [
+                "acc",
+                {
+                  "op": "mul",
+                  "args": [
+                    {
+                      "op": "sub",
+                      "args": [
+                        "x",
+                        "prev_x"
+                      ]
+                    },
+                    {
+                      "op": "sub",
+                      "args": [
+                        "x",
+                        "prev_x"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            "acc"
+          ]
+        },
+        "emit": "last",
+        "family_tag": "poly",
+        "step_tag": "sq_diff_sum"
+      },
+      "program_hash": "6bf010f64b5ee340",
+      "ast_size": 22,
+      "seeds_rediscovered": 32
+    },
+    {
+      "behavioral_sig": "e97a295bf372fa885594a925",
+      "sample_id": "prim_seq_g1_002_f1c3e3",
+      "domain": "sequential",
+      "out_type": "list",
+      "first_seen_seed": 1000,
+      "first_seen_gen": 1,
+      "diagnosed_cause": "sequential_scan_or_variable_window_missing",
+      "program": {
+        "kind": "SEQ_SCAN",
+        "init": "const_0",
+        "step_ast": {
+          "op": "xor",
+          "args": [
+            "acc",
+            "x"
+          ]
+        },
+        "emit": "vec",
+        "family_tag": "accum",
+        "step_tag": "xor"
+      },
+      "program_hash": "f1c3e3e429cdde86",
+      "ast_size": 10,
+      "seeds_rediscovered": 32
+    },
+    {
+      "behavioral_sig": "9c7101c4d37b5115ef9f0b61",
+      "sample_id": "prim_seq_g6_013_f58056",
+      "domain": "sequential",
+      "out_type": "list",
+      "first_seen_seed": 1000,
+      "first_seen_gen": 6,
+      "diagnosed_cause": "sequential_scan_or_variable_window_missing",
+      "program": {
+        "kind": "SEQ_SCAN",
+        "init": "const_0",
+        "step_ast": {
+          "op": "add",
+          "args": [
+            "acc",
+            "x"
+          ]
+        },
+        "emit": "vec",
+        "family_tag": "accum",
+        "step_tag": "add"
+      },
+      "program_hash": "f580563dfa3b06ee",
+      "ast_size": 10,
+      "seeds_rediscovered": 32
+    },
+    {
+      "behavioral_sig": "64c4611bda3445466278c535",
+      "sample_id": "prim_gra_g6_012_83ed9e",
+      "domain": "graph",
+      "out_type": "int",
+      "first_seen_seed": 1000,
+      "first_seen_gen": 6,
+      "diagnosed_cause": "graph_fixpoint_or_masked_reduction_missing",
+      "program": {
+        "kind": "FIXPOINT_ITER",
+        "init": "src_1_else_0",
+        "agg": "nbr_sum",
+        "relax": "max_self_agg",
+        "emit": "count_pos"
+      },
+      "program_hash": "83ed9e0cc3b60f5a",
+      "ast_size": 6,
+      "seeds_rediscovered": 31
+    },
+    {
+      "behavioral_sig": "51dbe12d6937876662bb2a0c",
+      "sample_id": "prim_seq_g5_011_257ccb",
+      "domain": "sequential",
+      "out_type": "int",
+      "first_seen_seed": 1000,
+      "first_seen_gen": 5,
+      "diagnosed_cause": "sequential_scan_or_variable_window_missing",
+      "program": {
+        "kind": "SEQ_SCAN",
+        "init": "const_0",
+        "step_ast": {
+          "op": "max",
+          "args": [
+            0,
+            {
+              "op": "add",
+              "args": [
+                "acc",
+                "x"
+              ]
+            }
+          ]
+        },
+        "emit": "max_vec",
+        "family_tag": "cond_run",
+        "step_tag": "kadane"
+      },
+      "program_hash": "257ccb8fbea1d4ca",
+      "ast_size": 13,
+      "seeds_rediscovered": 31
+    },
+    {
+      "behavioral_sig": "008be613b5008ca5b1a3ec24",
+      "sample_id": "prim_alg_g5_009_d04073",
+      "domain": "algebraic",
+      "out_type": "int",
+      "first_seen_seed": 1000,
+      "first_seen_gen": 5,
+      "diagnosed_cause": "algebraic_recurrence_or_polynomial_fold_missing",
+      "program": {
+        "kind": "SEQ_SCAN",
+        "init": "const_1",
+        "step_ast": {
+          "op": "mod",
+          "args": [
+            {
+              "op": "mul",
+              "args": [
+                "acc",
+                {
+                  "op": "add",
+                  "args": [
+                    "x",
+                    "p"
+                  ]
+                }
+              ]
+            },
+            97
+          ]
+        },
+        "emit": "last",
+        "family_tag": "poly",
+        "step_tag": "mod_prod_97"
+      },
+      "program_hash": "d040734ab86b63f8",
+      "ast_size": 16,
+      "seeds_rediscovered": 28
+    },
+    {
+      "behavioral_sig": "51484149143d5926ee808f18",
+      "sample_id": "prim_gra_g1_000_08d328",
+      "domain": "graph",
+      "out_type": "list",
+      "first_seen_seed": 1000,
+      "first_seen_gen": 1,
+      "diagnosed_cause": "graph_multihop_fixpoint_propagation_missing",
+      "program": {
+        "kind": "FIXPOINT_ITER",
+        "init": "src_1_else_0",
+        "agg": "nbr_max",
+        "relax": "max_self_agg",
+        "emit": "vec"
+      },
+      "program_hash": "08d3287991ab69f0",
+      "ast_size": 6,
+      "seeds_rediscovered": 28
+    },
+    {
+      "behavioral_sig": "6b60308ea132cbf2b47e672d",
+      "sample_id": "prim_alg_g6_015_b66a0e",
+      "domain": "algebraic",
+      "out_type": "int",
+      "first_seen_seed": 1001,
+      "first_seen_gen": 6,
+      "diagnosed_cause": "algebraic_global_reduction_missing",
+      "program": {
+        "kind": "SEQ_SCAN",
+        "init": "const_0",
+        "step_ast": {
+          "op": "add",
+          "args": [
+            "acc",
+            {
+              "op": "sub",
+              "args": [
+                "x",
+                "p"
+              ]
+            }
+          ]
+        },
+        "emit": "max_vec",
+        "family_tag": "accum",
+        "step_tag": "add_p"
+      },
+      "program_hash": "b66a0e3dbe66d583",
+      "ast_size": 13,
+      "seeds_rediscovered": 26
+    },
+    {
+      "behavioral_sig": "36cff753f204780b8b5d7001",
+      "sample_id": "prim_gra_g7_014_ed3e9a",
+      "domain": "graph",
+      "out_type": "int",
+      "first_seen_seed": 1000,
+      "first_seen_gen": 7,
+      "diagnosed_cause": "graph_fixpoint_or_masked_reduction_missing",
+      "program": {
+        "kind": "FIXPOINT_ITER",
+        "init": "src_0_else_99",
+        "agg": "nbr_min",
+        "relax": "min_self_agg_plus1",
+        "emit": "max_finite"
+      },
+      "program_hash": "ed3e9a6aa628dae3",
+      "ast_size": 6,
+      "seeds_rediscovered": 26
+    },
+    {
+      "behavioral_sig": "ca8dd887725f6f83f6b96f32",
+      "sample_id": "prim_gra_g10_018_9dd2aa",
+      "domain": "graph",
+      "out_type": "int",
+      "first_seen_seed": 1000,
+      "first_seen_gen": 10,
+      "diagnosed_cause": "graph_fixpoint_or_masked_reduction_missing",
+      "program": {
+        "kind": "TWO_STAGE_COMP",
+        "stage1": {
+          "kind": "FIXPOINT_ITER",
+          "init": "src_1_else_0",
+          "agg": "nbr_max",
+          "relax": "max_self_agg",
+          "emit": "vec"
+        },
+        "combiner": "emit_mask_sum_vals"
+      },
+      "program_hash": "9dd2aaafa2c983d0",
+      "ast_size": 9,
+      "seeds_rediscovered": 25
+    },
+    {
+      "behavioral_sig": "22c228400f07b85cec8fba8d",
+      "sample_id": "prim_alg_g3_004_306c4a",
+      "domain": "algebraic",
+      "out_type": "int",
+      "first_seen_seed": 1000,
+      "first_seen_gen": 3,
+      "diagnosed_cause": "algebraic_recurrence_or_polynomial_fold_missing",
+      "program": {
+        "kind": "SEQ_SCAN",
+        "init": "const_0",
+        "step_ast": {
+          "op": "mod",
+          "args": [
+            {
+              "op": "add",
+              "args": [
+                {
+                  "op": "mul",
+                  "args": [
+                    "acc",
+                    "p"
+                  ]
+                },
+                "x"
+              ]
+            },
+            997
+          ]
+        },
+        "emit": "last",
+        "family_tag": "poly",
+        "step_tag": "horner_997"
+      },
+      "program_hash": "306c4a5e99688734",
+      "ast_size": 16,
+      "seeds_rediscovered": 24
+    },
+    {
+      "behavioral_sig": "7e938903865d84f8c337b6e9",
+      "sample_id": "prim_alg_g5_008_839074",
+      "domain": "algebraic",
+      "out_type": "int",
+      "first_seen_seed": 1000,
+      "first_seen_gen": 5,
+      "diagnosed_cause": "algebraic_global_reduction_missing",
+      "program": {
+        "kind": "SEQ_SCAN",
+        "init": "const_0",
+        "step_ast": {
+          "op": "if_even_idx",
+          "args": [
+            {
+              "op": "add",
+              "args": [
+                "acc",
+                "x"
+              ]
+            },
+            {
+              "op": "sub",
+              "args": [
+                "acc",
+                "x"
+              ]
+            }
+          ]
+        },
+        "emit": "last",
+        "family_tag": "poly",
+        "step_tag": "alt_sum"
+      },
+      "program_hash": "839074ebfcb12c75",
+      "ast_size": 16,
+      "seeds_rediscovered": 22
+    },
+    {
+      "behavioral_sig": "b8791dba6cfa78bc5e1ae656",
+      "sample_id": "prim_gra_g4_007_7148b1",
+      "domain": "graph",
+      "out_type": "list",
+      "first_seen_seed": 1000,
+      "first_seen_gen": 4,
+      "diagnosed_cause": "graph_multihop_fixpoint_propagation_missing",
+      "program": {
+        "kind": "FIXPOINT_ITER",
+        "init": "src_0_else_99",
+        "agg": "nbr_min",
+        "relax": "min_self_agg_plus1",
+        "emit": "vec"
+      },
+      "program_hash": "7148b102262da190",
+      "ast_size": 6,
+      "seeds_rediscovered": 22
+    },
+    {
+      "behavioral_sig": "d769d06ce6f135ed86ce3d83",
+      "sample_id": "prim_gra_g5_010_2f7f33",
+      "domain": "graph",
+      "out_type": "int",
+      "first_seen_seed": 1000,
+      "first_seen_gen": 5,
+      "diagnosed_cause": "graph_fixpoint_or_masked_reduction_missing",
+      "program": {
+        "kind": "TWO_STAGE_COMP",
+        "stage1": {
+          "kind": "FIXPOINT_ITER",
+          "init": "src_0_else_99",
+          "agg": "nbr_min",
+          "relax": "min_self_agg_plus1",
+          "emit": "vec"
+        },
+        "combiner": "emit_weighted_vals"
+      },
+      "program_hash": "2f7f33e60c1db385",
+      "ast_size": 9,
+      "seeds_rediscovered": 20
+    },
+    {
+      "behavioral_sig": "214d79fa2bdde58582717fac",
+      "sample_id": "prim_alg_g5_013_9bb32e",
+      "domain": "algebraic",
+      "out_type": "int",
+      "first_seen_seed": 1001,
+      "first_seen_gen": 5,
+      "diagnosed_cause": "algebraic_global_reduction_missing",
+      "program": {
+        "kind": "SEQ_SCAN",
+        "init": "const_0",
+        "step_ast": {
+          "op": "add",
+          "args": [
+            "acc",
+            "x"
+          ]
+        },
+        "emit": "last",
+        "family_tag": "accum",
+        "step_tag": "add"
+      },
+      "program_hash": "9bb32e094575f9ae",
+      "ast_size": 10,
+      "seeds_rediscovered": 19
+    },
+    {
+      "behavioral_sig": "ee8ac12abc2217085c75f0c8",
+      "sample_id": "prim_gra_g8_015_8dcfed",
+      "domain": "graph",
+      "out_type": "int",
+      "first_seen_seed": 1000,
+      "first_seen_gen": 8,
+      "diagnosed_cause": "graph_multistage_distance_filter_missing",
+      "program": {
+        "kind": "TWO_STAGE_COMP",
+        "stage1": {
+          "kind": "FIXPOINT_ITER",
+          "init": "src_0_else_99",
+          "agg": "nbr_min",
+          "relax": "min_self_agg_plus1",
+          "emit": "vec"
+        },
+        "combiner": "emit_ge3_max_vals"
+      },
+      "program_hash": "8dcfed99df1cfa87",
+      "ast_size": 9,
+      "seeds_rediscovered": 19
+    },
+    {
+      "behavioral_sig": "ca6bb7818104ef9443051c1f",
+      "sample_id": "prim_seq_g8_013_ce3753",
+      "domain": "sequential",
+      "out_type": "int",
+      "first_seen_seed": 1002,
+      "first_seen_gen": 8,
+      "diagnosed_cause": "sequential_scan_or_variable_window_missing",
+      "program": {
+        "kind": "WINDOW_REDUCE",
+        "win_mode": "param_k",
+        "agg": "sum",
+        "emit": "max_vec"
+      },
+      "program_hash": "ce375304f49c4960",
+      "ast_size": 5,
+      "seeds_rediscovered": 18
+    },
+    {
+      "behavioral_sig": "1a6d48521646652d94d012d1",
+      "sample_id": "prim_alg_g7_016_37da0f",
+      "domain": "algebraic",
+      "out_type": "int",
+      "first_seen_seed": 1011,
+      "first_seen_gen": 7,
+      "diagnosed_cause": "conditional_run_or_event_counter_missing",
+      "program": {
+        "kind": "SEQ_SCAN",
+        "init": "const_0",
+        "step_ast": {
+          "op": "max",
+          "args": [
+            0,
+            {
+              "op": "sub",
+              "args": [
+                {
+                  "op": "add",
+                  "args": [
+                    "acc",
+                    "x"
+                  ]
+                },
+                "p"
+              ]
+            }
+          ]
+        },
+        "emit": "sum_vec",
+        "family_tag": "cond_run",
+        "step_tag": "cusum_p"
+      },
+      "program_hash": "37da0ff4066ec4b9",
+      "ast_size": 16,
+      "seeds_rediscovered": 10
+    },
+    {
+      "behavioral_sig": "0ce25197abd8135a2576fe20",
+      "sample_id": "prim_seq_g9_018_722c09",
+      "domain": "sequential",
+      "out_type": "int",
+      "first_seen_seed": 1015,
+      "first_seen_gen": 9,
+      "diagnosed_cause": "sequential_scan_or_variable_window_missing",
+      "program": {
+        "kind": "TWO_STAGE_COMP",
+        "stage1": {
+          "kind": "SEQ_SCAN",
+          "init": "first_x",
+          "step_ast": {
+            "op": "max",
+            "args": [
+              "acc",
+              "x"
+            ]
+          },
+          "emit": "vec",
+          "family_tag": "accum",
+          "step_tag": "max"
+        },
+        "combiner": "emit_max_z_minus_x"
+      },
+      "program_hash": "722c0949f609b02b",
+      "ast_size": 13,
+      "seeds_rediscovered": 4
+    },
+    {
+      "behavioral_sig": "c505521319074563499d78f7",
+      "sample_id": "prim_seq_g10_016_69b177",
+      "domain": "sequential",
+      "out_type": "int",
+      "first_seen_seed": 1039,
+      "first_seen_gen": 10,
+      "diagnosed_cause": "conditional_run_or_event_counter_missing",
+      "program": {
+        "kind": "TWO_STAGE_COMP",
+        "stage1": {
+          "kind": "SEQ_SCAN",
+          "init": "first_x",
+          "step_ast": {
+            "op": "max",
+            "args": [
+              "acc",
+              "x"
+            ]
+          },
+          "emit": "vec",
+          "family_tag": "accum",
+          "step_tag": "max"
+        },
+        "combiner": "pipe_above_half_z",
+        "stage2": {
+          "kind": "SEQ_SCAN",
+          "init": "const_0",
+          "step_ast": {
+            "op": "if_gt",
+            "args": [
+              "x",
+              "p",
+              {
+                "op": "add",
+                "args": [
+                  "acc",
+                  1
+                ]
+              },
+              0
+            ]
+          },
+          "emit": "max_vec",
+          "family_tag": "cond_run",
+          "step_tag": "debounce_gt_p"
+        }
+      },
+      "program_hash": "69b17796b474d9f4",
+      "ast_size": 28,
+      "seeds_rediscovered": 1
+    }
+  ],
+  "rejected_candidate_counts": {
+    "failed_val_or_adv_counterexample": 58
+  },
+  "rejected_candidate_samples": [
+    {
+      "gen": 3,
+      "task_id": "alg_alt_sum",
+      "reason": "failed_val_or_adv_counterexample",
+      "kind": "SEQ_SCAN",
+      "hash": "3c3612701597900e"
+    },
+    {
+      "gen": 2,
+      "task_id": "seq_kadane_max",
+      "reason": "failed_val_or_adv_counterexample",
+      "kind": "SEQ_SCAN",
+      "hash": "5e626fb25cd8f1a8"
+    },
+    {
+      "gen": 2,
+      "task_id": "seq_kadane_max",
+      "reason": "failed_val_or_adv_counterexample",
+      "kind": "SEQ_SCAN",
+      "hash": "13826c26ca98d2f7"
+    },
+    {
+      "gen": 1,
+      "task_id": "seq_longest_nondec",
+      "reason": "failed_val_or_adv_counterexample",
+      "kind": "SEQ_SCAN",
+      "hash": "95c1bd79abf190bd"
+    },
+    {
+      "gen": 2,
+      "task_id": "grp_cc_min_id",
+      "reason": "failed_val_or_adv_counterexample",
+      "kind": "FIXPOINT_ITER",
+      "hash": "f393160e4d23935e"
+    },
+    {
+      "gen": 1,
+      "task_id": "seq_running_max",
+      "reason": "failed_val_or_adv_counterexample",
+      "kind": "SEQ_SCAN",
+      "hash": "a90b86927ac52ed2"
+    },
+    {
+      "gen": 1,
+      "task_id": "seq_running_max",
+      "reason": "failed_val_or_adv_counterexample",
+      "kind": "SEQ_SCAN",
+      "hash": "273aa88e125febb6"
+    },
+    {
+      "gen": 8,
+      "task_id": "seq_longest_above_half_rmax",
+      "reason": "failed_val_or_adv_counterexample",
+      "kind": "SEQ_SCAN",
+      "hash": "e35a3d24ae9f5557"
+    },
+    {
+      "gen": 8,
+      "task_id": "seq_longest_above_half_rmax",
+      "reason": "failed_val_or_adv_counterexample",
+      "kind": "SEQ_SCAN",
+      "hash": "b2f952ec3ad0e90e"
+    },
+    {
+      "gen": 3,
+      "task_id": "alg_weighted_sum",
+      "reason": "failed_val_or_adv_counterexample",
+      "kind": "SEQ_SCAN",
+      "hash": "7a9c608f675e6cb1"
+    },
+    {
+      "gen": 2,
+      "task_id": "seq_kadane_max",
+      "reason": "failed_val_or_adv_counterexample",
+      "kind": "SEQ_SCAN",
+      "hash": "d24e740969971d22"
+    },
+    {
+      "gen": 4,
+      "task_id": "seq_longest_nondec",
+      "reason": "failed_val_or_adv_counterexample",
+      "kind": "SEQ_SCAN",
+      "hash": "806a3c199020299a"
+    },
+    {
+      "gen": 9,
+      "task_id": "seq_longest_above_half_rmax",
+      "reason": "failed_val_or_adv_counterexample",
+      "kind": "SEQ_SCAN",
+      "hash": "b2f952ec3ad0e90e"
+    },
+    {
+      "gen": 8,
+      "task_id": "seq_longest_above_half_rmax",
+      "reason": "failed_val_or_adv_counterexample",
+      "kind": "SEQ_SCAN",
+      "hash": "e35a3d24ae9f5557"
+    },
+    {
+      "gen": 8,
+      "task_id": "seq_longest_above_half_rmax",
+      "reason": "failed_val_or_adv_counterexample",
+      "kind": "SEQ_SCAN",
+      "hash": "b2f952ec3ad0e90e"
+    },
+    {
+      "gen": 1,
+      "task_id": "seq_longest_nondec",
+      "reason": "failed_val_or_adv_counterexample",
+      "kind": "SEQ_SCAN",
+      "hash": "806a3c199020299a"
+    },
+    {
+      "gen": 8,
+      "task_id": "seq_longest_nondec",
+      "reason": "failed_val_or_adv_counterexample",
+      "kind": "SEQ_SCAN",
+      "hash": "806a3c199020299a"
+    },
+    {
+      "gen": 8,
+      "task_id": "seq_longest_nondec",
+      "reason": "failed_val_or_adv_counterexample",
+      "kind": "SEQ_SCAN",
+      "hash": "ead26b32639b7966"
+    },
+    {
+      "gen": 2,
+      "task_id": "seq_longest_nondec",
+      "reason": "failed_val_or_adv_counterexample",
+      "kind": "SEQ_SCAN",
+      "hash": "806a3c199020299a"
+    },
+    {
+      "gen": 7,
+      "task_id": "seq_longest_above_half_rmax",
+      "reason": "failed_val_or_adv_counterexample",
+      "kind": "SEQ_SCAN",
+      "hash": "7faaf24115aa74ba"
+    },
+    {
+      "gen": 10,
+      "task_id": "grp_reachable_count",
+      "reason": "failed_val_or_adv_counterexample",
+      "kind": "FIXPOINT_ITER",
+      "hash": "13eb805608a7214e"
+    },
+    {
+      "gen": 3,
+      "task_id": "grp_cc_min_id",
+      "reason": "failed_val_or_adv_counterexample",
+      "kind": "FIXPOINT_ITER",
+      "hash": "7fd7250097492fb1"
+    },
+    {
+      "gen": 3,
+      "task_id": "grp_cc_min_id",
+      "reason": "failed_val_or_adv_counterexample",
+      "kind": "FIXPOINT_ITER",
+      "hash": "07c5f3acbb34cc49"
+    },
+    {
+      "gen": 2,
+      "task_id": "seq_running_max",
+      "reason": "failed_val_or_adv_counterexample",
+      "kind": "SEQ_SCAN",
+      "hash": "273aa88e125febb6"
+    },
+    {
+      "gen": 2,
+      "task_id": "seq_running_max",
+      "reason": "failed_val_or_adv_counterexample",
+      "kind": "SEQ_SCAN",
+      "hash": "a90b86927ac52ed2"
+    },
+    {
+      "gen": 2,
+      "task_id": "seq_kadane_max",
+      "reason": "failed_val_or_adv_counterexample",
+      "kind": "SEQ_SCAN",
+      "hash": "13826c26ca98d2f7"
+    },
+    {
+      "gen": 8,
+      "task_id": "seq_longest_above_half_rmax",
+      "reason": "failed_val_or_adv_counterexample",
+      "kind": "SEQ_SCAN",
+      "hash": "b2f952ec3ad0e90e"
+    },
+    {
+      "gen": 1,
+      "task_id": "grp_cc_min_id",
+      "reason": "failed_val_or_adv_counterexample",
+      "kind": "FIXPOINT_ITER",
+      "hash": "238815f200992750"
+    },
+    {
+      "gen": 1,
+      "task_id": "grp_cc_min_id",
+      "reason": "failed_val_or_adv_counterexample",
+      "kind": "FIXPOINT_ITER",
+      "hash": "07c5f3acbb34cc49"
+    },
+    {
+      "gen": 1,
+      "task_id": "grp_reachable_count",
+      "reason": "failed_val_or_adv_counterexample",
+      "kind": "FIXPOINT_ITER",
+      "hash": "13eb805608a7214e"
+    },
+    {
+      "gen": 1,
+      "task_id": "grp_reachable_count",
+      "reason": "failed_val_or_adv_counterexample",
+      "kind": "FIXPOINT_ITER",
+      "hash": "06259816e27affa8"
+    },
+    {
+      "gen": 2,
+      "task_id": "seq_count_cross_k",
+      "reason": "failed_val_or_adv_counterexample",
+      "kind": "SEQ_SCAN",
+      "hash": "fd0710946d31daeb"
+    },
+    {
+      "gen": 1,
+      "task_id": "grp_cc_min_id",
+      "reason": "failed_val_or_adv_counterexample",
+      "kind": "FIXPOINT_ITER",
+      "hash": "ed7f95e5cfcc6d7c"
+    },
+    {
+      "gen": 1,
+      "task_id": "grp_cc_min_id",
+      "reason": "failed_val_or_adv_counterexample",
+      "kind": "FIXPOINT_ITER",
+      "hash": "07c5f3acbb34cc49"
+    },
+    {
+      "gen": 2,
+      "task_id": "seq_count_cross_k",
+      "reason": "failed_val_or_adv_counterexample",
+      "kind": "SEQ_SCAN",
+      "hash": "de7ba5a266ff084d"
+    },
+    {
+      "gen": 3,
+      "task_id": "seq_running_max",
+      "reason": "failed_val_or_adv_counterexample",
+      "kind": "SEQ_SCAN",
+      "hash": "a90b86927ac52ed2"
+    }
+  ]
+}

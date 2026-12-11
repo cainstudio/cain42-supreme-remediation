@@ -1,0 +1,9 @@
+{
+ "seal_label": "V2-PROVENANCE-SEAL-KSR92R-REL",
+ "verdict": "ALLOWED",
+ "authorizes": true,
+ "bundle_merkle_root": "bdf97b4d4878079c8fd877ee185b4bac2fe1a803f12f3bc81c0cfce0793d7083",
+ "experiment_id": "KSR92R-REL-2026-12-11",
+ "signed_by": "cain42/seal-signer/2026-12",
+ "signature_b64": "8kHM2H9mK1KYKUY8mHXcwfpiUcMCBdRLzvfrLHaksjjoGTFRvcmYqvq4PRMRwwEtg0LnBXaTSihgVfmKeZxeAw=="
+}

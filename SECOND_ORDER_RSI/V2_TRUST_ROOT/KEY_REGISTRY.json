@@ -1,0 +1,34 @@
+{
+ "generated_at": "2026-12-11T19:20:00Z",
+ "keys": {
+  "publisher/second-order": {
+   "independent": false,
+   "key_id": "publisher/second-order",
+   "org": "FIRME-AI-CORPORATION",
+   "public_key_b64": "Y7DKZ/C2peU0FByrEmkW2tS84gGnjMmUjDJY96NA4vY=",
+   "role": "publisher",
+   "roles": [
+    "publisher"
+   ],
+   "scope": [
+    "KSR81R-SO-2026-12-11"
+   ],
+   "status": "active"
+  },
+  "seal/second-order": {
+   "independent": false,
+   "key_id": "seal/second-order",
+   "org": "FIRME-AI-CORPORATION",
+   "public_key_b64": "mwJgTZe3taLyaPW6HjCaYHuntG8aqa/Ws9Kbe7arqIk=",
+   "role": "seal_signer",
+   "roles": [
+    "seal_signer"
+   ],
+   "scope": [
+    "KSR81R-SO-2026-12-11"
+   ],
+   "status": "active"
+  }
+ },
+ "schema": "cain42.key_registry.v2"
+}

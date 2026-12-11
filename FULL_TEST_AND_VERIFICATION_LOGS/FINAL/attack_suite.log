@@ -1,0 +1,37 @@
+{
+ "tests": 31,
+ "passed": 31,
+ "failed": 0,
+ "unexpected_allows": []
+}
+  C1     ALLOW expected ALLOW OK  clean artifact bundle
+  C2     ALLOW expected ALLOW OK  clean provenance bundle
+  C3     ALLOW expected ALLOW OK  clean scientific bundle with independent replication
+  C4      DENY expected DENY OK  scientific mode refuses a publisher-only bundle
+ A01      DENY expected DENY OK  missing raw evidence
+ A02      DENY expected DENY OK  duplicate manifest entry
+ A03      DENY expected DENY OK  altered raw observations
+ A04      DENY expected DENY OK  altered statistics
+ A05      DENY expected DENY OK  rewritten Merkle root
+ A06      DENY expected DENY OK  malformed INDEX.json
+ A07      DENY expected DENY OK  unlisted payload file
+ A08      DENY expected DENY OK  fully self-consistent forgery, signature stale
+ A09      DENY expected DENY OK  replaced signer identity
+ A10      DENY expected DENY OK  signature substitution
+ A11      DENY expected DENY OK  revoked publisher key
+ A12      DENY expected DENY OK  compromised publisher key
+ A13      DENY expected DENY OK  expired publisher key
+ A14      DENY expected DENY OK  altered prereg timestamp
+ A15      DENY expected DENY OK  missing run timestamp
+ A16      DENY expected DENY OK  replayed/ordered timestamps reversed
+ A17      DENY expected DENY OK  scientific bundle downgraded to artifact mode
+ A18      DENY expected DENY OK  trust root inside the bundle
+ A19      DENY expected DENY OK  unsigned trust root
+ A20      DENY expected DENY OK  denied seal
+ A21      DENY expected DENY OK  forged seal signer
+ A22      DENY expected DENY OK  cross-project experiment id substitution
+ A23      DENY expected DENY OK  scientific bundle without replication
+ A24      DENY expected DENY OK  replication by unauthorised identity
+ A25      DENY expected DENY OK  publisher self-replication
+ A26      DENY expected DENY OK  altered independent report
+ A27      DENY expected DENY OK  declared statistic does not recompute

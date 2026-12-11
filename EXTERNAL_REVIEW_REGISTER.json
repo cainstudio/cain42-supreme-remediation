@@ -1,0 +1,65 @@
+{
+ "schema": "cain42.external_review_register.v1",
+ "generated_at": "2026-12-11T19:30:00Z",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "counts": {
+  "signed_external_attestations": 1,
+  "reviewer_independence_verified": 0,
+  "paid_reviews": 1,
+  "independent_offline_reanalysis": 0,
+  "independent_live_engine_reproductions": 0,
+  "independent_scientific_replications": 0,
+  "institutional_certifications": 0
+ },
+ "reviews": [
+  {
+   "reviewer": "Amanda (1amanda-ctrl)",
+   "date": "2026-12-07T18:21:15Z",
+   "scope": "2 repositories; 47 deterministic offline checks",
+   "signature": "Ed25519 yzmWfO1a...",
+   "independence_verified": false,
+   "paid_usd": 500,
+   "checks": {
+    "packaging": "3/3",
+    "offline_verifiers": "34/34",
+    "tamper": "10/12",
+    "ksr84r": "10/10",
+    "arms_bit_identical": "15/16",
+    "seeds": "1000-1007"
+   },
+   "limitations": [
+    "signer-reported",
+    "environment not reproduced",
+    "3 private scripts unverified",
+    "not a live-engine reproduction"
+   ]
+  },
+  {
+   "reviewer": "Amanda (1amanda-ctrl)",
+   "date": "2026-12-08T03:31:00Z",
+   "scope": "100 repositories; 165 offline verifiers",
+   "signature_valid": true,
+   "independence_verified": false,
+   "paid_usd": 500,
+   "checks": {
+    "repositories": 100,
+    "verifiers": 165,
+    "presence_only": 91,
+    "private_scripts_unverified": 3,
+    "commit_pins_present": false
+   },
+   "limitations": [
+    "91/165 are file-presence checks with 0 manifest hashes",
+    "no commit pins; exact replay impossible",
+    "packaging verifier accepts manifest deletion/truncation",
+    "seeded 25-repo sample of uncovered repos contains failures"
+   ]
+  }
+ ],
+ "current_experiments": {
+  "second_order": "KSR81R-SO-2026-12-11",
+  "reliability": "KSR92R-REL-2026-12-11"
+ },
+ "external_replication": "BLOCKED \u2014 no unaffiliated team has executed the frozen experiment",
+ "note": "A paid, scoped, signed offline artifact review is not independent scientific replication. The register stays at 0 independent replications."
+}

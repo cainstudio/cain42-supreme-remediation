@@ -1,0 +1,21 @@
+{
+ "schema": "cain42.signatures.v2",
+ "signatures": [
+  {
+   "key_id": "publisher/second-order",
+   "role": "publisher",
+   "payload": {
+    "domain": "cain42.evidence.v2",
+    "experiment_id": "KSR81R-SO-2026-12-11",
+    "merkle_root": "78b629b31f505a8dd01eefb52cb4eb71229ad0383ca426b29055f49621daa4e3",
+    "index_sha256": "a99937cac29c004dfd21b42b43f04cf3975543f3094c3a79b0dfd6e345fc3278",
+    "prereg_sha256": "a55e5a77aadba89def65d2fc1e8fc873452817ddcade5e087e64499a8ec77a5d",
+    "raw_sha256": "f37889ccdaad3df6e9fbde62fae200191238efeb6a09940009a0b5f8db3115c2",
+    "statistics_sha256": "e1cde4c75425dc1f842c2ebb72582cfab4e16e9f3a355187bffc8b4f956968ce",
+    "run_record_sha256": "3ae25ad328ec5a16f73cfe3112085f4ac8003bbfc89562d22173202ff25a194a",
+    "required_mode": "provenance"
+   },
+   "signature_b64": "zG86HZHvTFJB0lFK3947e0F0BTnmLhNufZ35Fj/ySAqf3mRfKXG0d/1fg+dlnoSX1kgwxSCFvUNwaRc/BJaKDQ=="
+  }
+ ]
+}

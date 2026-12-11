@@ -1,0 +1,18 @@
+{
+ "schema": "cain42.index.v2",
+ "experiment_id": "KSR92R-REL-2026-12-11",
+ "merkle_root": "bdf97b4d4878079c8fd877ee185b4bac2fe1a803f12f3bc81c0cfce0793d7083",
+ "manifest_sha256": "17adc5d04d2036c8f9aa0aa6c44407885a59f1f92c7d45f8113b6f3989d8b47e",
+ "raw_sha256": "603aabda5b03b493aafdd938b0bc8a9bdaf765cc4aab14a515fb50034540d732",
+ "statistics_sha256": "c44deee092fd55ed46d85cc1bed9424baffca0a32ca48df55a4fbbfdb8df0194",
+ "required_mode": "provenance",
+ "files": [
+  "PREREGISTRATION.json",
+  "RUN_RECORD.json",
+  "payload/prereg.tsr",
+  "payload/raw_lineages.json",
+  "payload/raw_results.json",
+  "payload/run.tsr",
+  "payload/statistics.json"
+ ]
+}

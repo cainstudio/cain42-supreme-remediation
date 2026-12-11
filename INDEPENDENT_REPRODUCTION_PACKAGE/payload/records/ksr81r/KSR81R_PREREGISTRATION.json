@@ -1,0 +1,353 @@
+{
+  "design": {
+    "alpha": 0.05,
+    "api_budget_ceiling_usd": 5.0,
+    "arms": [
+      "FULL_RECURSIVE_META",
+      "FROZEN_META",
+      "FIRST_ORDER_ONLY",
+      "NO_META",
+      "RESET_META",
+      "RANDOM_META_CHANGE",
+      "HUMAN_DESIGNED_META",
+      "COMPUTE_MATCHED_NONRECURSIVE",
+      "LARGER_BUDGET_NONRECURSIVE",
+      "NO_FAILURE_DIAGNOSIS",
+      "RANDOM_DIAGNOSIS",
+      "SHUFFLED_FAILURE_MEMORY",
+      "NO_FAILURE_MEMORY",
+      "OBJECT_KNOWLEDGE_ONLY",
+      "STRATEGY_KNOWLEDGE_ONLY",
+      "FROZEN_V0_BASELINE"
+    ],
+    "base_eval_budget_ops": 260,
+    "compute_matched_multiplier": 2,
+    "confirmatory_seeds": [
+      1000,
+      1001,
+      1002,
+      1003,
+      1004,
+      1005,
+      1006,
+      1007,
+      1008,
+      1009,
+      1010,
+      1011,
+      1012,
+      1013,
+      1014,
+      1015,
+      1016,
+      1017,
+      1018,
+      1019,
+      1020,
+      1021,
+      1022,
+      1023,
+      1024,
+      1025,
+      1026,
+      1027,
+      1028,
+      1029,
+      1030,
+      1031,
+      1032,
+      1033,
+      1034,
+      1035,
+      1036,
+      1037,
+      1038,
+      1039
+    ],
+    "expected_api_calls": 0,
+    "generations": 10,
+    "held_out_transfer_domain": "dynamic",
+    "larger_budget_multiplier": 3,
+    "meta_step_schedule": [
+      2,
+      4,
+      6,
+      8
+    ],
+    "multiple_testing": "Holm-Bonferroni across all 14 primary contrasts",
+    "n_arms": 16,
+    "n_seeds": 40,
+    "pilot_seeds_excluded": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "sesoi_efficiency_ops": 100.0,
+    "sesoi_rate": 0.05,
+    "shared_task_draws_per_seed_gen": true,
+    "target_power": 0.8,
+    "test_statistic": "two-sided paired Student-t across 40 seeds (df=39)",
+    "train_domains": [
+      "algebraic",
+      "graph",
+      "sequential"
+    ]
+  },
+  "external_gates": {
+    "12_independent_scientific_validation": "PENDING until an independent blinded external judge evaluates KSR81R_EXTERNAL_REVIEW_PACKAGE",
+    "13_external_reproduction": "PENDING until an independent external party runs verify_ksr81r_offline.py and reproduces from raw code/seeds"
+  },
+  "frozen_at_utc": "2026-12-06T11:52:43Z",
+  "frozen_v0_manifest": {
+    "domains": {
+      "algebraic": [
+        "v0_alg_abs",
+        "v0_alg_add_p",
+        "v0_alg_diff1",
+        "v0_alg_first",
+        "v0_alg_last",
+        "v0_alg_mod_p",
+        "v0_alg_mul_p"
+      ],
+      "dynamic": [
+        "v0_dyn_clip",
+        "v0_dyn_delta1",
+        "v0_dyn_lag1",
+        "v0_dyn_last",
+        "v0_dyn_scale",
+        "v0_dyn_thresh"
+      ],
+      "graph": [
+        "v0_grp_deg",
+        "v0_grp_is_src",
+        "v0_grp_nbr_max1",
+        "v0_grp_nbr_min1",
+        "v0_grp_nbr_sum1",
+        "v0_grp_self_val",
+        "v0_grp_src_val"
+      ],
+      "sequential": [
+        "v0_seq_clamp_k",
+        "v0_seq_diff1",
+        "v0_seq_gt_k",
+        "v0_seq_last",
+        "v0_seq_local_max2",
+        "v0_seq_parity",
+        "v0_seq_shift_r1"
+      ]
+    },
+    "total_v0_ops": 27,
+    "v0_sha256": "6627ea6d1ee2e41f390d1625650758d2854c5bbdf3adf0cc2046f79ae6779247"
+  },
+  "pilot_profile_sha256": "59d14aaa84b8683f1a5ccc0e78bb7d53446de6f82dca0daf7476a2583ab9f1e0",
+  "primary_contrasts": [
+    {
+      "a": "FULL_RECURSIVE_META",
+      "b": "FROZEN_META",
+      "direction": "a>b",
+      "id": "P1_meta_vs_frozen_all",
+      "metric": "final_all_solve_rate",
+      "sesoi": 0.05
+    },
+    {
+      "a": "FULL_RECURSIVE_META",
+      "b": "FROZEN_META",
+      "direction": "a>b",
+      "id": "P2_meta_vs_frozen_inventor",
+      "metric": "inventor_only_solve_rate",
+      "sesoi": 0.05
+    },
+    {
+      "a": "FULL_RECURSIVE_META",
+      "b": "FROZEN_META",
+      "direction": "a>b",
+      "id": "P3_meta_vs_frozen_transfer",
+      "metric": "transfer_dynamic_rate",
+      "sesoi": 0.05
+    },
+    {
+      "a": "FULL_RECURSIVE_META",
+      "b": "FIRST_ORDER_ONLY",
+      "direction": "a>b",
+      "id": "P4_meta_vs_first_order_all",
+      "metric": "final_all_solve_rate",
+      "sesoi": 0.05
+    },
+    {
+      "a": "FULL_RECURSIVE_META",
+      "b": "RESET_META",
+      "direction": "a>b",
+      "id": "P5_meta_vs_reset_meta_all",
+      "metric": "final_all_solve_rate",
+      "sesoi": 0.05
+    },
+    {
+      "a": "FULL_RECURSIVE_META",
+      "b": "RANDOM_META_CHANGE",
+      "direction": "a>b",
+      "id": "P6_meta_vs_random_meta_all",
+      "metric": "final_all_solve_rate",
+      "sesoi": 0.05
+    },
+    {
+      "a": "FULL_RECURSIVE_META",
+      "b": "COMPUTE_MATCHED_NONRECURSIVE",
+      "direction": "a>b",
+      "id": "P7_full_vs_compute_matched_all",
+      "metric": "final_all_solve_rate",
+      "sesoi": 0.05
+    },
+    {
+      "a": "FULL_RECURSIVE_META",
+      "b": "LARGER_BUDGET_NONRECURSIVE",
+      "direction": "a>b",
+      "id": "P8_full_vs_larger_budget_all",
+      "metric": "final_all_solve_rate",
+      "sesoi": 0.05
+    },
+    {
+      "a": "FULL_RECURSIVE_META",
+      "b": "NO_FAILURE_DIAGNOSIS",
+      "direction": "a>b",
+      "id": "P9_diag_vs_no_diag_all",
+      "metric": "final_all_solve_rate",
+      "sesoi": 0.05
+    },
+    {
+      "a": "FULL_RECURSIVE_META",
+      "b": "RANDOM_DIAGNOSIS",
+      "direction": "a>b",
+      "id": "P10_diag_vs_rand_diag_all",
+      "metric": "final_all_solve_rate",
+      "sesoi": 0.05
+    },
+    {
+      "a": "FULL_RECURSIVE_META",
+      "b": "OBJECT_KNOWLEDGE_ONLY",
+      "direction": "a>b",
+      "id": "P11_transfer_full_vs_obj_only",
+      "metric": "transfer_dynamic_rate",
+      "sesoi": 0.05
+    },
+    {
+      "a": "STRATEGY_KNOWLEDGE_ONLY",
+      "b": "FROZEN_META",
+      "direction": "a>b",
+      "id": "P12_transfer_strat_only_vs_frozen",
+      "metric": "transfer_dynamic_rate",
+      "sesoi": 0.05
+    },
+    {
+      "a": "FULL_RECURSIVE_META",
+      "b": "COMPUTE_MATCHED_NONRECURSIVE",
+      "direction": "a>b",
+      "id": "P13_compounding_vs_nonrec",
+      "metric": "compounding_delta",
+      "sesoi": 0.05
+    },
+    {
+      "a": "FROZEN_META",
+      "b": "FULL_RECURSIVE_META",
+      "direction": "a>b",
+      "id": "P14_efficiency_ops_per_inv_vs_frozen",
+      "metric": "ops_per_invention",
+      "sesoi": 100.0
+    }
+  ],
+  "schema": "cain42.ksr81r.preregistration.v1",
+  "secondary_contrasts": [
+    {
+      "a": "FULL_RECURSIVE_META",
+      "b": "HUMAN_DESIGNED_META",
+      "id": "S1_full_vs_human_meta_all",
+      "metric": "final_all_solve_rate"
+    },
+    {
+      "a": "FULL_RECURSIVE_META",
+      "b": "HUMAN_DESIGNED_META",
+      "id": "S2_full_vs_human_meta_transfer",
+      "metric": "transfer_dynamic_rate"
+    },
+    {
+      "a": "FULL_RECURSIVE_META",
+      "b": "SHUFFLED_FAILURE_MEMORY",
+      "id": "S3_full_vs_shuffled_mem_all",
+      "metric": "final_all_solve_rate"
+    },
+    {
+      "a": "FULL_RECURSIVE_META",
+      "b": "NO_FAILURE_MEMORY",
+      "id": "S4_full_vs_no_mem_all",
+      "metric": "final_all_solve_rate"
+    },
+    {
+      "a": "FULL_RECURSIVE_META",
+      "b": "STRATEGY_KNOWLEDGE_ONLY",
+      "id": "S5_full_vs_strat_only_tier34",
+      "metric": "final_tier34_solve_rate"
+    },
+    {
+      "a": "FULL_RECURSIVE_META",
+      "b": "NO_META",
+      "id": "S6_full_vs_no_meta_all",
+      "metric": "final_all_solve_rate"
+    },
+    {
+      "a": "FULL_RECURSIVE_META",
+      "b": "FROZEN_V0_BASELINE",
+      "id": "S7_full_vs_v0_all",
+      "metric": "final_all_solve_rate"
+    },
+    {
+      "a": "FULL_RECURSIVE_META",
+      "b": "NO_FAILURE_DIAGNOSIS",
+      "id": "S8_full_vs_no_diag_inventor",
+      "metric": "inventor_only_solve_rate"
+    },
+    {
+      "a": "FULL_RECURSIVE_META",
+      "b": "RANDOM_DIAGNOSIS",
+      "id": "S9_full_vs_rand_diag_inventor",
+      "metric": "inventor_only_solve_rate"
+    },
+    {
+      "a": "FULL_RECURSIVE_META",
+      "b": "FULL_RECURSIVE_META",
+      "id": "S10_full_late_vs_early_fresh",
+      "metric": "late_vs_early_fresh"
+    },
+    {
+      "a": "FULL_RECURSIVE_META",
+      "b": "FROZEN_META",
+      "id": "S11_full_vs_frozen_tier34",
+      "metric": "final_tier34_solve_rate"
+    },
+    {
+      "a": "FULL_RECURSIVE_META",
+      "b": "FIRST_ORDER_ONLY",
+      "id": "S12_full_vs_first_order_transfer",
+      "metric": "transfer_dynamic_rate"
+    }
+  ],
+  "source_sha256": {
+    "__init__.py": "d0ee5c4bcdcb3aea4166bb9ad51b6f70e45801e2e38ae35030a9c2820708c858",
+    "diagnosis.py": "5062323edd20850a1ce50f4162ac4b8e0a77da5d4416f6fc65ecbb8686477179",
+    "domains.py": "043b0ac2ff78c022bb8c986414aa1d4ec28503b56e84a4f5d4cb88abe8f71d35",
+    "engine.py": "662e47251bbc8988cb04d7056ba22ec414633a2c00fac4874d532efd5a6c3113",
+    "meta.py": "a4c2b4ef3b64c07977ed68863ad66526555f256a3c66c4839eeb5499af644522",
+    "micro_ir.py": "f370e65275bd5c8516fc0c433ef584a4ed846ed2954c132857c8fecdc2e3efa0",
+    "run_confirm.py": "6368d1b91bb44ac35725af9873020874fd0b0c5fa66bd4c692c26c122778f31c"
+  },
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "study": "KSR-81R",
+  "supersedes_preserved_record": "KSR-81 (OMEGA-000002015, preserved untouched)",
+  "v0_boundary_verification": {
+    "boundary_verified": true,
+    "solvable_pairs": [],
+    "total_tasks": 40,
+    "v0_or_cl2_solvable_count": 0
+  }
+}

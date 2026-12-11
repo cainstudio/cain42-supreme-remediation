@@ -1,0 +1,37 @@
+{
+ "schema": "cain42.fail_closed_verifier.v2.result",
+ "domain": "cain42.evidence.v2",
+ "mode": "artifact",
+ "verdict": "DENY",
+ "stages": {
+  "trust_root_loaded": {
+   "ok": true,
+   "detail": "2 keys",
+   "required": true
+  },
+  "no_symlinks": {
+   "ok": true,
+   "detail": "[]",
+   "required": true
+  },
+  "required:MANIFEST.json": {
+   "ok": true,
+   "detail": "MANIFEST.json",
+   "required": true
+  },
+  "required:MERKLE_ROOT.txt": {
+   "ok": true,
+   "detail": "MERKLE_ROOT.txt",
+   "required": true
+  },
+  "required:INDEX.json": {
+   "ok": false,
+   "detail": "INDEX.json",
+   "required": true
+  }
+ },
+ "reasons": [
+  "required:INDEX.json: INDEX.json"
+ ],
+ "notice": "ALLOW means the requested evidence class passed under the supplied external trust root. It is not scientific truth, and a scientific ALLOW additionally requires an independent replicator."
+}

@@ -1,0 +1,19 @@
+{
+ "schema": "cain42.index.v2",
+ "experiment_id": "KSR81R-SO-2026-12-11",
+ "merkle_root": "78b629b31f505a8dd01eefb52cb4eb71229ad0383ca426b29055f49621daa4e3",
+ "manifest_sha256": "6371e95036106e4f068e6051dad6ec551d7c871668c43f729f7c979009c01a38",
+ "raw_sha256": "f37889ccdaad3df6e9fbde62fae200191238efeb6a09940009a0b5f8db3115c2",
+ "statistics_sha256": "e1cde4c75425dc1f842c2ebb72582cfab4e16e9f3a355187bffc8b4f956968ce",
+ "required_mode": "provenance",
+ "files": [
+  "PREREGISTRATION.json",
+  "RECOMPUTE.json",
+  "RUN_RECORD.json",
+  "payload/paired_scores.json",
+  "payload/statistics.json",
+  "payload/timestamps/prereg.tsr",
+  "payload/timestamps/run.tsr"
+ ],
+ "note": "The preregistration is the original file, externally timestamped before the run. Scientific mode still requires an independent replicator."
+}

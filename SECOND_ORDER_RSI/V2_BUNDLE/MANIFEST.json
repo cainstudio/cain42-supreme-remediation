@@ -1,0 +1,41 @@
+{
+ "schema": "cain42.manifest.v2",
+ "experiment_id": "KSR81R-SO-2026-12-11",
+ "files": [
+  {
+   "name": "PREREGISTRATION.json",
+   "sha256": "a55e5a77aadba89def65d2fc1e8fc873452817ddcade5e087e64499a8ec77a5d",
+   "bytes": 5185
+  },
+  {
+   "name": "RECOMPUTE.json",
+   "sha256": "d0229b37207b1d8d9e3e76f9d1a11f256a11ca490dd550f22cfc32c397fe8d6a",
+   "bytes": 334
+  },
+  {
+   "name": "RUN_RECORD.json",
+   "sha256": "3ae25ad328ec5a16f73cfe3112085f4ac8003bbfc89562d22173202ff25a194a",
+   "bytes": 788
+  },
+  {
+   "name": "payload/paired_scores.json",
+   "sha256": "f37889ccdaad3df6e9fbde62fae200191238efeb6a09940009a0b5f8db3115c2",
+   "bytes": 3373
+  },
+  {
+   "name": "payload/statistics.json",
+   "sha256": "e1cde4c75425dc1f842c2ebb72582cfab4e16e9f3a355187bffc8b4f956968ce",
+   "bytes": 97
+  },
+  {
+   "name": "payload/timestamps/prereg.tsr",
+   "sha256": "4ba0df20920fcc1a378f6d16bbc3fa598d76a2cf909f099b0cee42195ddcf542",
+   "bytes": 6637
+  },
+  {
+   "name": "payload/timestamps/run.tsr",
+   "sha256": "67fc5abba1b443556229320b19b8d6965ab87f11a600492d47fb8e86b31a013b",
+   "bytes": 6635
+  }
+ ]
+}

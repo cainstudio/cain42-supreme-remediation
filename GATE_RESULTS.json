@@ -1,0 +1,75 @@
+{
+ "schema": "cain42.gate_results.v1",
+ "generated_at": "2026-12-11T19:35:00Z",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "gates": [
+  {
+   "gate": "A",
+   "name": "Historical evidence preserved",
+   "status": "PASS",
+   "evidence": "FORENSIC_BASELINE signed; no historical evidence modified; KSR-83/92/81R verifiers still pass"
+  },
+  {
+   "gate": "B",
+   "name": "Evidence discrepancies reconciled",
+   "status": "PARTIAL",
+   "evidence": "14 conflicts classified; missing commit, unverified rerun, KSR-89/90/91 remain open/unverified"
+  },
+  {
+   "gate": "C",
+   "name": "Forgery vulnerability rejected",
+   "status": "PARTIAL",
+   "evidence": "V2 31/31 attacks and 720 fuzz mutations; no external security review; not deployed"
+  },
+  {
+   "gate": "D",
+   "name": "Reliability improved and verified",
+   "status": "PARTIAL",
+   "evidence": "fresh baseline 0.93%, calibrated 0.64%, both <=1%; original 1.43% not reproduced; increment p=0.125"
+  },
+  {
+   "gate": "E",
+   "name": "Fair experimental controls",
+   "status": "PASS",
+   "evidence": "library kept; compute ratio 1.0112; all arms and actual ops reported"
+  },
+  {
+   "gate": "F",
+   "name": "Second-order RSI demonstrated",
+   "status": "FAIL",
+   "evidence": "+0.0467 < 0.05 SESOI; human and no-memory ablations beat FULL"
+  },
+  {
+   "gate": "G",
+   "name": "Cross-domain transfer demonstrated",
+   "status": "FAIL",
+   "evidence": "no significant transfer; causal baseline 0.583 < random 0.667; CAIN not tested"
+  },
+  {
+   "gate": "H",
+   "name": "Independent replication completed",
+   "status": "BLOCKED",
+   "evidence": "no unaffiliated team; independent replications 0"
+  },
+  {
+   "gate": "I",
+   "name": "Public surfaces synchronized",
+   "status": "PASS",
+   "evidence": "31/31 consistency checks at snapshot; generator source patched"
+  },
+  {
+   "gate": "J",
+   "name": "Governed execution preserved",
+   "status": "PARTIAL",
+   "evidence": "fail-closed policy tested; not deployed under independent authorization"
+  }
+ ],
+ "summary": {
+  "PASS": 3,
+  "PARTIAL": 4,
+  "FAIL": 2,
+  "BLOCKED": 1,
+  "NOT TESTED": 0
+ },
+ "note": "No gate is upgraded. A PARTIAL is not a PASS. Gate F is a failed scientific claim, not an engineering failure."
+}

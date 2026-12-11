@@ -1,0 +1,19 @@
+{
+ "schema": "cain42.ksr81r.verification_report.superseding.v1",
+ "generated_at": "2026-12-11T19:03:09Z",
+ "supersedes": "clawx-site/evidence/ksr81r-autonomous-invention-meta-improvement-2026-12-06/KSR81R_VERIFICATION_REPORT.md (65 entries, Merkle dce72f5c...; preserved unchanged)",
+ "bundle_manifest_entries": 66,
+ "bundle_merkle_root": "b1b436f131f69e78fafd4a556874eaa44e98ef1324db8d9b88436e6a8dcde0c5",
+ "verifier": "clawx-site/evidence/ksr81r-autonomous-invention-meta-improvement-2026-12-06/verify_ksr81r_offline.py",
+ "verifier_sha256": "de89aca850cdb158905f560304ae9cf4883dd21222972da3de65c91d79492ef6",
+ "method": "bundle copied to a fresh temp dir, python3 -I verify_ksr81r_offline.py",
+ "result": "15/15 checks passed (bundle's own verifier)",
+ "log": "FULL_TEST_AND_VERIFICATION_LOGS/ksr81r_clean_copy_verify.log",
+ "what_this_is": "ARTIFACT_INTEGRITY + STATISTICAL_RECOMPUTATION by the same team",
+ "what_this_is_not": [
+  "independent replication",
+  "re-execution of the 40-seed experiment",
+  "proof of the missing commit a33ac0a (MISSING/WITHDRAWN)"
+ ],
+ "conflict_resolved": "CONF-02"
+}

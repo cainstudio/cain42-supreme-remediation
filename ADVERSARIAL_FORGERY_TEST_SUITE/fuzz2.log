@@ -1,0 +1,12 @@
+{
+ "random_mutations": 480,
+ "seed": 777,
+ "unexpected_allows": 0,
+ "rfc3161_cases": 9,
+ "rfc3161_passed": 9,
+ "rfc3161_blocked": false,
+ "residual_risk_scientific_mode": "DENY",
+ "strip_timestamps_all_denied": true,
+ "residual_risk_artifact_mode": "ALLOW",
+ "ok": true
+}

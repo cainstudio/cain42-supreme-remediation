@@ -1,0 +1,1047 @@
+{
+ "schema": "cain42.canonical_evidence_registry.v1",
+ "generated_at": "2026-12-11T19:40:00Z",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "audit_commit": "b57386324fdc53c9ba4dd97b93dd19f743ac7aee",
+ "method": "Local bundles read-only; hashes recomputed; verdicts curated only where the bundle itself states them. No record modified.",
+ "experiments": [
+  {
+   "id": "KSR-81",
+   "path": "clawx-site/evidence/ksr81-autonomous-invention-meta-improvement-2026-12-06",
+   "exists": true,
+   "hypothesis": "Autonomous primitive invention and recursive meta-improvement (predecessor).",
+   "scientific_verdict": "SUPERSEDED_BY_KSR81R",
+   "classification": "VERIFIED ARTIFACT INTEGRITY",
+   "limitations": [
+    "predecessor record; KSR-81R is the confirmatory rerun"
+   ],
+   "supersedes": [],
+   "file_count": 47,
+   "total_bytes": 21616262,
+   "artifacts": {
+    "prereg": {
+     "path": "clawx-site/evidence/ksr81-autonomous-invention-meta-improvement-2026-12-06/KSR81_PREREGISTRATION.json",
+     "sha256": "c2445f75589f79cb3c2d60125439b3e629c540a0f8c65c2e1411f3fa5503e9b1"
+    },
+    "raw": null,
+    "statistics": {
+     "path": "clawx-site/evidence/ksr81-autonomous-invention-meta-improvement-2026-12-06/KSR81_STATISTICS.json",
+     "sha256": "7c03079c1f0428dafc182763b0ee86624b6caca7a984ab3f3162ead3276b6291"
+    },
+    "final_report": {
+     "path": "clawx-site/evidence/ksr81-autonomous-invention-meta-improvement-2026-12-06/KSR81_FINAL_REPORT.json",
+     "sha256": "b41a7e48c8057b670141cce3db49d286cf503049202d45fb061f6e854289d3dc"
+    },
+    "seal": null,
+    "verifier": {
+     "path": "clawx-site/evidence/ksr81-autonomous-invention-meta-improvement-2026-12-06/verify_ksr81_offline.py",
+     "sha256": "94fe47dbea0a9a4b9b06015885c9f23b7f85d9974a990303614f7ed82676ce89"
+    }
+   },
+   "preregistration": {
+    "frozen_at": null,
+    "sha256": "c2445f75589f79cb3c2d60125439b3e629c540a0f8c65c2e1411f3fa5503e9b1"
+   },
+   "omega_seal": null,
+   "last_commit": "8f4c047d73baf9aeb8fd51704e13dfce8823598b 2026-12-06 12:38:26 +0000 KSR-83: certified invention, meta-improvement null, live RSI portal (16x10, verifier 22/22, tamper 7/7)",
+   "independent_verification": {
+    "status": "NOT ESTABLISHED",
+    "independent_replications": 0,
+    "note": "No unaffiliated execution of this experiment is on record."
+   }
+  },
+  {
+   "id": "KSR-81R",
+   "path": "clawx-site/evidence/ksr81r-autonomous-invention-meta-improvement-2026-12-06",
+   "exists": true,
+   "hypothesis": "Autonomous micro-IR primitive invention and second-order meta-improvement beyond frozen V0.",
+   "scientific_verdict": "FIRST_ORDER_SUPPORTED_SECOND_ORDER_NOT_ESTABLISHED_AT_EQUAL_COMPUTE",
+   "classification": "VERIFIED ARTIFACT INTEGRITY",
+   "limitations": [
+    "stale verification report: 65 entries/dce72f5c vs bundle 66/b1b436f1",
+    "claimed commit a33ac0a... missing",
+    "40-seed rerun unverified",
+    "P7/P8/P13 controls reset library",
+    "SINGLE-GENERATION cell missing"
+   ],
+   "supersedes": [
+    "KSR-81"
+   ],
+   "file_count": 69,
+   "total_bytes": 8351154,
+   "artifacts": {
+    "prereg": {
+     "path": "clawx-site/evidence/ksr81r-autonomous-invention-meta-improvement-2026-12-06/KSR81R_PREREGISTRATION.json",
+     "sha256": "55475a35a52827d309a64272b4419c26573bb3ee3d4d28068a5ee24b7e1e345f"
+    },
+    "raw": null,
+    "statistics": {
+     "path": "clawx-site/evidence/ksr81r-autonomous-invention-meta-improvement-2026-12-06/KSR81R_STATISTICS.json",
+     "sha256": "ad53cbe71878e832b7c5b1464bdde85d34b0ab1048117f2edaa4eca1946b68be"
+    },
+    "final_report": {
+     "path": "clawx-site/evidence/ksr81r-autonomous-invention-meta-improvement-2026-12-06/KSR81R_FINAL_REPORT.json",
+     "sha256": "3aafe760c5c104115d0086469b5ba6c749ebe49c708adc8212a5fde0ce6c8653"
+    },
+    "seal": null,
+    "verifier": {
+     "path": "clawx-site/evidence/ksr81r-autonomous-invention-meta-improvement-2026-12-06/verify_ksr81r_offline.py",
+     "sha256": "de89aca850cdb158905f560304ae9cf4883dd21222972da3de65c91d79492ef6"
+    }
+   },
+   "preregistration": {
+    "frozen_at": null,
+    "sha256": "55475a35a52827d309a64272b4419c26573bb3ee3d4d28068a5ee24b7e1e345f"
+   },
+   "omega_seal": null,
+   "last_commit": "",
+   "independent_verification": {
+    "status": "NOT ESTABLISHED",
+    "independent_replications": 0,
+    "note": "No unaffiliated execution of this experiment is on record."
+   }
+  },
+  {
+   "id": "KSR-83",
+   "path": "clawx-site/evidence/ksr83-recursive-intelligence-breakthrough-2026-12-06",
+   "exists": true,
+   "hypothesis": "Certified out-of-closure invention and measured limits of recursive meta-improvement.",
+   "scientific_verdict": "INVENTION_AND_INHERITANCE_PASS_SECOND_ORDER_BLOCKED_TRANSFER_COMPOUNDING_FAIL",
+   "classification": "VERIFIED ARTIFACT INTEGRITY",
+   "limitations": [
+    "review seal 2051 DENIED; canonical 2072 ALLOWED after packaging fix",
+    "engine withheld",
+    "no blinded novelty judge",
+    "second-order preregistered blocked (headroom 0.0069<0.10)"
+   ],
+   "supersedes": [],
+   "file_count": 33,
+   "total_bytes": 741608,
+   "artifacts": {
+    "prereg": {
+     "path": "clawx-site/evidence/ksr83-recursive-intelligence-breakthrough-2026-12-06/KSR83_PREREGISTRATION.json",
+     "sha256": "b2ccb0947786b2fb44d052fb7cc66f92612ae9ec0e67cc2d903e4a48981775e6"
+    },
+    "raw": null,
+    "statistics": {
+     "path": "clawx-site/evidence/ksr83-recursive-intelligence-breakthrough-2026-12-06/KSR83_STATISTICS.json",
+     "sha256": "8305582411ee3b51130e2db1e7e0331ca81668ab64b78d8558152185b6c19275"
+    },
+    "final_report": {
+     "path": "clawx-site/evidence/ksr83-recursive-intelligence-breakthrough-2026-12-06/KSR83_FINAL_REPORT.json",
+     "sha256": "6ab507bf382c3fa1599850152267f6bebc1c07147c2d01fa75ed1854574eb723"
+    },
+    "seal": {
+     "path": "clawx-site/evidence/ksr83-recursive-intelligence-breakthrough-2026-12-06/KSR83_OMEGA_SEAL.json",
+     "sha256": "7dc4cb4e1bdca010e1dc7445a0296849e3c69c09b348ec28b4ec1880292e5bde"
+    },
+    "verifier": {
+     "path": "clawx-site/evidence/ksr83-recursive-intelligence-breakthrough-2026-12-06/verify_ksr83_offline.py",
+     "sha256": "031517a26e0f81a071953fa35b85a26fb317e904e34235fb5c9630027830d433"
+    }
+   },
+   "preregistration": {
+    "frozen_at": "2026-12-06T12:03:29.251015+00:00",
+    "sha256": "b2ccb0947786b2fb44d052fb7cc66f92612ae9ec0e67cc2d903e4a48981775e6"
+   },
+   "omega_seal": {
+    "label": "OMEGA-000002072",
+    "verdict": "ALLOWED",
+    "authorizes": true,
+    "bundle_merkle_root": "cc41d9ade667815be9f0c7e748bcf6ab8054562a56cbc99d8bd82cbd8f36c040"
+   },
+   "last_commit": "3ed72e5f4eca14d767011d8923d54d054ccce53b 2026-12-07 11:32:25 +0000 checkpoint: final stabilized public state for KSR-93 audit",
+   "independent_verification": {
+    "status": "NOT ESTABLISHED",
+    "independent_replications": 0,
+    "note": "No unaffiliated execution of this experiment is on record."
+   }
+  },
+  {
+   "id": "KSR-84",
+   "path": "clawx-site/evidence/ksr84-recursive-intelligence-frontier-2026-12-06",
+   "exists": true,
+   "hypothesis": "Recursive intelligence frontier extension.",
+   "scientific_verdict": "SEE_BUNDLE",
+   "classification": "VERIFIED ARTIFACT INTEGRITY",
+   "limitations": [
+    "see bundle final report"
+   ],
+   "supersedes": [],
+   "file_count": 24,
+   "total_bytes": 785196,
+   "artifacts": {
+    "prereg": {
+     "path": "clawx-site/evidence/ksr84-recursive-intelligence-frontier-2026-12-06/KSR84_PREREGISTRATION.json",
+     "sha256": "29e49ce9186555b4700bb1d04e95ea7bf9f2c9fe0f6bdb89b4615cddbd106c7a"
+    },
+    "raw": null,
+    "statistics": {
+     "path": "clawx-site/evidence/ksr84-recursive-intelligence-frontier-2026-12-06/KSR84_STATISTICS.json",
+     "sha256": "a375a91c4d6014aa0afccabf6a9815b73a538d5b873032f20334b626b0e3c782"
+    },
+    "final_report": {
+     "path": "clawx-site/evidence/ksr84-recursive-intelligence-frontier-2026-12-06/KSR84_FINAL_REPORT.json",
+     "sha256": "ea380b171230bc23677165627bfde84790a4f9a77888163344f6f15fdbf7e175"
+    },
+    "seal": {
+     "path": "clawx-site/evidence/ksr84-recursive-intelligence-frontier-2026-12-06/KSR84_OMEGA_SEAL.json",
+     "sha256": "1143cd76b9cde3903efe405cf41125f1a1e6a5b949aac2139dab87980bbd19a6"
+    },
+    "verifier": {
+     "path": "clawx-site/evidence/ksr84-recursive-intelligence-frontier-2026-12-06/verify_ksr84_offline.py",
+     "sha256": "6d9b2acc8038c6e1ec4b78e4315c7ec73cf4f3b1ae4175fa4c5e07577621b5da"
+    }
+   },
+   "preregistration": {
+    "frozen_at": "2026-12-06T13:03:02.190926+00:00",
+    "sha256": "29e49ce9186555b4700bb1d04e95ea7bf9f2c9fe0f6bdb89b4615cddbd106c7a"
+   },
+   "omega_seal": {
+    "label": "OMEGA-000002052",
+    "verdict": "ALLOWED",
+    "authorizes": null,
+    "bundle_merkle_root": "e336fd597d9ca709339c30d4ab2f8a84a66bdce98fb9d0d6c4064f2a3d8e85ac"
+   },
+   "last_commit": "86c5a5194996c0786e6669685530c3c653debf43 2026-12-06 23:19:33 +0000 SEAL CORRECTION: real OMEGA seals for KSR-84/84R/85/86/88; KSR-83 seal denied",
+   "independent_verification": {
+    "status": "NOT ESTABLISHED",
+    "independent_replications": 0,
+    "note": "No unaffiliated execution of this experiment is on record."
+   }
+  },
+  {
+   "id": "KSR-84R",
+   "path": "clawx-site/evidence/ksr84r-engine-replay-2026-12-06",
+   "exists": true,
+   "hypothesis": "Engine replay of KSR-81R on seeds 1000-1007.",
+   "scientific_verdict": "15_OF_16_ARMS_BIT_IDENTICAL_HASH_SEED_NULL_CONTROL_DEVIATES",
+   "classification": "SUCCESSFUL FRESH REPRODUCTION",
+   "limitations": [
+    "same team/same source; not independent",
+    "SHUFFLED_FAILURE_MEMORY hash-seed dependent"
+   ],
+   "supersedes": [],
+   "file_count": 10,
+   "total_bytes": 19296,
+   "artifacts": {
+    "prereg": null,
+    "raw": {
+     "path": "clawx-site/evidence/ksr84r-engine-replay-2026-12-06/SOURCE_WITHDRAWN.json",
+     "sha256": "0e97a6e9c514f82ef8a0a6854497af4d6e4a678e863af0d4df00bbd398d8e2be"
+    },
+    "statistics": null,
+    "final_report": null,
+    "seal": {
+     "path": "clawx-site/evidence/ksr84r-engine-replay-2026-12-06/KSR84R_OMEGA_SEAL.json",
+     "sha256": "93293a35c6e607da6650f8aabe58d7a86330558b656498a16f3215dde1327bca"
+    },
+    "verifier": {
+     "path": "clawx-site/evidence/ksr84r-engine-replay-2026-12-06/verify_ksr84r_offline.py",
+     "sha256": "21250edba8dc11b2f053bb19de5174c9b5b857408fdbb2056ad7901794a5125f"
+    }
+   },
+   "omega_seal": {
+    "label": "OMEGA-000002057",
+    "verdict": "ALLOWED",
+    "authorizes": null,
+    "bundle_merkle_root": "2f10d5d8aa85b5ad40475eac20b8bbed36d1c5466aaa416f0b4a57f529f89f22"
+   },
+   "last_commit": "86c5a5194996c0786e6669685530c3c653debf43 2026-12-06 23:19:33 +0000 SEAL CORRECTION: real OMEGA seals for KSR-84/84R/85/86/88; KSR-83 seal denied",
+   "independent_verification": {
+    "status": "NOT ESTABLISHED",
+    "independent_replications": 0,
+    "note": "No unaffiliated execution of this experiment is on record."
+   }
+  },
+  {
+   "id": "KSR-85",
+   "path": "clawx-site/evidence/ksr85-synthesizing-missing-operator-2026-12-06",
+   "exists": true,
+   "hypothesis": "Synthesize a missing operator.",
+   "scientific_verdict": "SEE_BUNDLE",
+   "classification": "VERIFIED ARTIFACT INTEGRITY",
+   "limitations": [
+    "see bundle final report"
+   ],
+   "supersedes": [],
+   "file_count": 24,
+   "total_bytes": 314106,
+   "artifacts": {
+    "prereg": {
+     "path": "clawx-site/evidence/ksr85-synthesizing-missing-operator-2026-12-06/KSR85_PREREGISTRATION.json",
+     "sha256": "10eea4ce3a97d6da9dbe58477bdaedd2f8b930aac8d16ba9d539bf9b69950006"
+    },
+    "raw": null,
+    "statistics": {
+     "path": "clawx-site/evidence/ksr85-synthesizing-missing-operator-2026-12-06/KSR85_STATISTICS.json",
+     "sha256": "780ba916150df67815f99827f13c88d4eeb66005caacdbde58207ed5c0c1d7a6"
+    },
+    "final_report": {
+     "path": "clawx-site/evidence/ksr85-synthesizing-missing-operator-2026-12-06/KSR85_FINAL_REPORT.json",
+     "sha256": "8546f8a48323aab3515703b9b6bf15d2c13bd93e72de466d027f5245128c6d2e"
+    },
+    "seal": {
+     "path": "clawx-site/evidence/ksr85-synthesizing-missing-operator-2026-12-06/KSR85_OMEGA_SEAL.json",
+     "sha256": "9c11939299a9538692f0f51d5e7c790084c0477e919eb06763416c26f8db8931"
+    },
+    "verifier": {
+     "path": "clawx-site/evidence/ksr85-synthesizing-missing-operator-2026-12-06/verify_ksr85_offline.py",
+     "sha256": "82ede6905da4f471ec00ad8dc8394f426437a6be299c9e6f0babbeee52007435"
+    }
+   },
+   "preregistration": {
+    "frozen_at": "2026-12-06T13:47:05.407083+00:00",
+    "sha256": "10eea4ce3a97d6da9dbe58477bdaedd2f8b930aac8d16ba9d539bf9b69950006"
+   },
+   "omega_seal": {
+    "label": "OMEGA-000002054",
+    "verdict": "ALLOWED",
+    "authorizes": null,
+    "bundle_merkle_root": "c28ea944986f859a2865c894cac1472d939c59b0f2adbfdc14e67be4611a2559"
+   },
+   "last_commit": "86c5a5194996c0786e6669685530c3c653debf43 2026-12-06 23:19:33 +0000 SEAL CORRECTION: real OMEGA seals for KSR-84/84R/85/86/88; KSR-83 seal denied",
+   "independent_verification": {
+    "status": "NOT ESTABLISHED",
+    "independent_replications": 0,
+    "note": "No unaffiliated execution of this experiment is on record."
+   }
+  },
+  {
+   "id": "KSR-86",
+   "path": "clawx-site/evidence/ksr86-repair-ceiling-2026-12-06",
+   "exists": true,
+   "hypothesis": "Repair ceiling.",
+   "scientific_verdict": "SEE_BUNDLE",
+   "classification": "VERIFIED ARTIFACT INTEGRITY",
+   "limitations": [
+    "see bundle final report"
+   ],
+   "supersedes": [],
+   "file_count": 24,
+   "total_bytes": 301874,
+   "artifacts": {
+    "prereg": {
+     "path": "clawx-site/evidence/ksr86-repair-ceiling-2026-12-06/KSR86_PREREGISTRATION.json",
+     "sha256": "041cdc008476cd47d86b0284d0acd48253cd5976dbf892d6698599312ccc072a"
+    },
+    "raw": null,
+    "statistics": {
+     "path": "clawx-site/evidence/ksr86-repair-ceiling-2026-12-06/KSR86_STATISTICS.json",
+     "sha256": "47146eb4dc3952b199682074d9b7fef2af9098cbc286bd807b4c6e4bd72d42cf"
+    },
+    "final_report": {
+     "path": "clawx-site/evidence/ksr86-repair-ceiling-2026-12-06/KSR86_FINAL_REPORT.json",
+     "sha256": "20b2ecfbe1a7b0656218ce32511a4c612724545e15587cf07fa0b8ad75925df5"
+    },
+    "seal": {
+     "path": "clawx-site/evidence/ksr86-repair-ceiling-2026-12-06/KSR86_OMEGA_SEAL.json",
+     "sha256": "e8b8833db1a1a0451832e2b3c0dd336ae48be20034c0317445580f5c6d973da4"
+    },
+    "verifier": {
+     "path": "clawx-site/evidence/ksr86-repair-ceiling-2026-12-06/verify_ksr86_offline.py",
+     "sha256": "db2f0b8ecb7e1def8a5962849938b73063c5c34fcf4fc2d8cc091c7547374ee9"
+    }
+   },
+   "preregistration": {
+    "frozen_at": "2026-12-06T14:40:37.908123+00:00",
+    "sha256": "041cdc008476cd47d86b0284d0acd48253cd5976dbf892d6698599312ccc072a"
+   },
+   "omega_seal": {
+    "label": "OMEGA-000002055",
+    "verdict": "ALLOWED",
+    "authorizes": null,
+    "bundle_merkle_root": "b7853becb96e4bb65574caf12e33eee96de99fd0e8bb9b1ce8e63b2b271af4b2"
+   },
+   "last_commit": "86c5a5194996c0786e6669685530c3c653debf43 2026-12-06 23:19:33 +0000 SEAL CORRECTION: real OMEGA seals for KSR-84/84R/85/86/88; KSR-83 seal denied",
+   "independent_verification": {
+    "status": "NOT ESTABLISHED",
+    "independent_replications": 0,
+    "note": "No unaffiliated execution of this experiment is on record."
+   }
+  },
+  {
+   "id": "KSR-87",
+   "path": "clawx-site/evidence/ksr87-latent-factor-action-synthesis-2026-12-06",
+   "exists": true,
+   "hypothesis": "Latent-factor action synthesis.",
+   "scientific_verdict": "SEE_BUNDLE",
+   "classification": "VERIFIED ARTIFACT INTEGRITY",
+   "limitations": [
+    "see bundle final report"
+   ],
+   "supersedes": [],
+   "file_count": 35,
+   "total_bytes": 467193,
+   "artifacts": {
+    "prereg": {
+     "path": "clawx-site/evidence/ksr87-latent-factor-action-synthesis-2026-12-06/KSR87_PREREGISTRATION.json",
+     "sha256": "49f51e4733105863fd9d4f1844339e0197ddb6fde682b51083c1796edbb8afab"
+    },
+    "raw": null,
+    "statistics": {
+     "path": "clawx-site/evidence/ksr87-latent-factor-action-synthesis-2026-12-06/KSR87_STATISTICS.json",
+     "sha256": "5fc5f6acbe9c2e9069f521e80b15f426f9de84865a1ced3053423f11f2a60489"
+    },
+    "final_report": {
+     "path": "clawx-site/evidence/ksr87-latent-factor-action-synthesis-2026-12-06/KSR87_FINAL_REPORT.json",
+     "sha256": "32fce873f989d0712d20ef29f9961d78f15b33fbbf36c5fa4149e7420d8d736c"
+    },
+    "seal": {
+     "path": "clawx-site/evidence/ksr87-latent-factor-action-synthesis-2026-12-06/KSR87_OMEGA_SEAL.json",
+     "sha256": "6c1b882bce128c8da0c5c80dcc674d861667e7f809913844b713371968ee0d75"
+    },
+    "verifier": {
+     "path": "clawx-site/evidence/ksr87-latent-factor-action-synthesis-2026-12-06/verify_ksr87_offline.py",
+     "sha256": "844359bdc241fc66b95e02946c343287a4de966402ecd74585d0f892c850b6e3"
+    }
+   },
+   "preregistration": {
+    "frozen_at": null,
+    "sha256": "49f51e4733105863fd9d4f1844339e0197ddb6fde682b51083c1796edbb8afab"
+   },
+   "omega_seal": {
+    "label": "OMEGA-000002042",
+    "verdict": "ALLOWED (integrity only)",
+    "authorizes": null,
+    "bundle_merkle_root": "ec13d1d5565cb97b4b0651911c22d7625bef478e8874f5270642a71759cea599"
+   },
+   "last_commit": "",
+   "independent_verification": {
+    "status": "NOT ESTABLISHED",
+    "independent_replications": 0,
+    "note": "No unaffiliated execution of this experiment is on record."
+   }
+  },
+  {
+   "id": "KSR-88",
+   "path": "clawx-site/evidence/ksr88-compact-polynomial-recovery-2026-12-06",
+   "exists": true,
+   "hypothesis": "Compact polynomial recovery.",
+   "scientific_verdict": "13_OF_13_EXACT_REPAIR",
+   "classification": "VERIFIED ARTIFACT INTEGRITY",
+   "limitations": [
+    "record-level; engine context limited"
+   ],
+   "supersedes": [],
+   "file_count": 13,
+   "total_bytes": 30999,
+   "artifacts": {
+    "prereg": null,
+    "raw": null,
+    "statistics": null,
+    "final_report": {
+     "path": "clawx-site/evidence/ksr88-compact-polynomial-recovery-2026-12-06/KSR88_FINAL_REPORT.json",
+     "sha256": "c64b4054739cc29494bf079eae5f66bddb0ba8a1d22fbea0c7d39ca0fcae1cc3"
+    },
+    "seal": {
+     "path": "clawx-site/evidence/ksr88-compact-polynomial-recovery-2026-12-06/KSR88_OMEGA_SEAL.json",
+     "sha256": "28a764f0e42351ff24369f3cc259532a539065b5c1f53e18030dbcdad4795cbf"
+    },
+    "verifier": {
+     "path": "clawx-site/evidence/ksr88-compact-polynomial-recovery-2026-12-06/verify_ksr88_offline.py",
+     "sha256": "aae1100c8203c8fe8db7c4bd5f0f409b764bba9a1caad5b968ba55309f21fb0e"
+    }
+   },
+   "omega_seal": {
+    "label": "OMEGA-000002056",
+    "verdict": "ALLOWED",
+    "authorizes": null,
+    "bundle_merkle_root": "e449a7070de69115d2db1c5707319749b9a0f696826cbed9e1799727c9fe3f78"
+   },
+   "last_commit": "86c5a5194996c0786e6669685530c3c653debf43 2026-12-06 23:19:33 +0000 SEAL CORRECTION: real OMEGA seals for KSR-84/84R/85/86/88; KSR-83 seal denied",
+   "independent_verification": {
+    "status": "NOT ESTABLISHED",
+    "independent_replications": 0,
+    "note": "No unaffiliated execution of this experiment is on record."
+   }
+  },
+  {
+   "id": "KSR-89",
+   "path": "artifacts/ksr89",
+   "exists": true,
+   "hypothesis": "Internal breakthrough claim.",
+   "scientific_verdict": "DISCREPANT_OWN_VERIFIER_15_OF_17",
+   "classification": "FAILED",
+   "limitations": [
+    "manifest omits raw results and preregistration",
+    "report claims 10/10 Holm but identity record shows 0/3 shared and held-late < held-early"
+   ],
+   "supersedes": [],
+   "file_count": 41,
+   "total_bytes": 565398,
+   "artifacts": {
+    "prereg": {
+     "path": "artifacts/ksr89/KSR89_PREREGISTRATION.json",
+     "sha256": "e55aef84a69fc566fdd7c947772b3f40db4eb9cf6a9819db039586db4d690390"
+    },
+    "raw": null,
+    "statistics": {
+     "path": "artifacts/ksr89/KSR89_STATISTICS.json",
+     "sha256": "d0982feab35b46384cd014b29f0780175770f5359aade104e18794029a926889"
+    },
+    "final_report": {
+     "path": "artifacts/ksr89/KSR89_FINAL_REPORT.json",
+     "sha256": "8d928c224ebb804836cb9e90acbef4756b1724c4e9b899ea20ff855d0ed4007d"
+    },
+    "seal": null,
+    "verifier": null
+   },
+   "preregistration": {
+    "frozen_at": null,
+    "sha256": "e55aef84a69fc566fdd7c947772b3f40db4eb9cf6a9819db039586db4d690390"
+   },
+   "omega_seal": null,
+   "last_commit": "",
+   "independent_verification": {
+    "status": "NOT ESTABLISHED",
+    "independent_replications": 0,
+    "note": "No unaffiliated execution of this experiment is on record."
+   }
+  },
+  {
+   "id": "KSR-90",
+   "path": "artifacts/ksr90",
+   "exists": true,
+   "hypothesis": "Joint factorisation.",
+   "scientific_verdict": "PARTIAL_1_OF_8_TASKS_EXPLAINED",
+   "classification": "FAILED",
+   "limitations": [
+    "oracle-projection/affine results not produced by re-executed script"
+   ],
+   "supersedes": [],
+   "file_count": 7,
+   "total_bytes": 5014,
+   "artifacts": {
+    "prereg": null,
+    "raw": null,
+    "statistics": null,
+    "final_report": {
+     "path": "artifacts/ksr90/KSR90_FINAL_REPORT.json",
+     "sha256": "46e8143e020f5d0c2e7c4c7aab1447f10bad05a51ae5a4faaad454a0fbae4fa0"
+    },
+    "seal": null,
+    "verifier": null
+   },
+   "omega_seal": null,
+   "last_commit": "d53c360fc48c0511c1cae8f3cf4554252d6275e1 2026-12-06 16:08:00 +0000 KSR-90: joint factorisation null, structural correction; front pinned to KSR-90",
+   "independent_verification": {
+    "status": "NOT ESTABLISHED",
+    "independent_replications": 0,
+    "note": "No unaffiliated execution of this experiment is on record."
+   }
+  },
+  {
+   "id": "KSR-91",
+   "path": "artifacts/ksr91",
+   "exists": true,
+   "hypothesis": "Structural decomposition of four operators.",
+   "scientific_verdict": "PARTIAL_4_OF_8_DECOMPOSE_TWO_ARE_SAME_OPERATOR",
+   "classification": "SUPPORTED PRELIMINARY FINDING",
+   "limitations": [
+    "Part B output lacks generating code",
+    "not on public front"
+   ],
+   "supersedes": [],
+   "file_count": 6,
+   "total_bytes": 5415,
+   "artifacts": {
+    "prereg": null,
+    "raw": null,
+    "statistics": null,
+    "final_report": {
+     "path": "artifacts/ksr91/KSR91_FINAL_REPORT.json",
+     "sha256": "20c025b15f11af41b9b9fee41e48177e067ab8ce9e540948b3984e9546c5b343"
+    },
+    "seal": null,
+    "verifier": null
+   },
+   "omega_seal": null,
+   "last_commit": "",
+   "independent_verification": {
+    "status": "NOT ESTABLISHED",
+    "independent_replications": 0,
+    "note": "No unaffiliated execution of this experiment is on record."
+   }
+  },
+  {
+   "id": "KSR-92",
+   "path": "clawx-site/evidence/ksr92-shared-mechanism-discovery-2026-12-07",
+   "exists": true,
+   "hypothesis": "Shared mechanism discovery, reuse, transfer and second-order improvement.",
+   "scientific_verdict": "REUSE_AND_INVARIANCE_CONFIRMED_SECOND_ORDER_COMPOUNDING_TRANSFER_FAIL_RELIABILITY_FAIL",
+   "classification": "VERIFIED ARTIFACT INTEGRITY",
+   "limitations": [
+    "false-ID 1.43% > 1% gate",
+    "second-order H8 informative null",
+    "compounding/cross-domain null/underpowered",
+    "engine withheld",
+    "zero-model-call scoped to run"
+   ],
+   "supersedes": [],
+   "file_count": 19,
+   "total_bytes": 3076405,
+   "artifacts": {
+    "prereg": {
+     "path": "clawx-site/evidence/ksr92-shared-mechanism-discovery-2026-12-07/KSR92_PREREGISTRATION.json",
+     "sha256": "1ab7cba021a58df07c8db1047c219e03965b226c2e75bc5bcca39aba848b1ca0"
+    },
+    "raw": {
+     "path": "clawx-site/evidence/ksr92-shared-mechanism-discovery-2026-12-07/KSR92_RAW_RESULTS.json",
+     "sha256": "8c838da228e2c38c9f3accdf70a285b837a192b9b987a289f29c5aaec4cec8ab"
+    },
+    "statistics": {
+     "path": "clawx-site/evidence/ksr92-shared-mechanism-discovery-2026-12-07/KSR92_STATISTICS.json",
+     "sha256": "74c48f3d281fe002f0de7683029b309652a46f4570cdc806387d4b61453a5ac4"
+    },
+    "final_report": {
+     "path": "clawx-site/evidence/ksr92-shared-mechanism-discovery-2026-12-07/KSR92_FINAL_REPORT.json",
+     "sha256": "45fe5857d5c60c60edcf0e4c58bfea980b66882df06317112bcef52e10a2802c"
+    },
+    "seal": {
+     "path": "clawx-site/evidence/ksr92-shared-mechanism-discovery-2026-12-07/KSR92_OMEGA_SEAL.json",
+     "sha256": "8dc818a825778bfe88c5e0ed76eb16c3440f07f02fb5fa2133829b2a057e7fa5"
+    },
+    "verifier": {
+     "path": "clawx-site/evidence/ksr92-shared-mechanism-discovery-2026-12-07/verify_ksr92_offline.py",
+     "sha256": "92b0ade184283cecf0b0506967ebe62beb6d0b6092acc3628d5eec1f66af5886"
+    }
+   },
+   "preregistration": {
+    "frozen_at": "2026-12-07T05:53:48Z",
+    "sha256": "1ab7cba021a58df07c8db1047c219e03965b226c2e75bc5bcca39aba848b1ca0"
+   },
+   "omega_seal": {
+    "label": "OMEGA-000002065",
+    "verdict": "ALLOWED",
+    "authorizes": null,
+    "bundle_merkle_root": "dfc7ff708cbb7c65efcbd3172d713f484df5a070508a5edcf09b8f71aa815eaa"
+   },
+   "last_commit": "4747f6aef4e4a52c69c6c1eb2d6361fefb667cde 2026-12-07 06:22:12 +0000 KSR-92: shared mechanism discovery \u2014 no shared operator, class reuse confirmed, no second-order gain (OMEGA-000002065)",
+   "independent_verification": {
+    "status": "NOT ESTABLISHED",
+    "independent_replications": 0,
+    "note": "No unaffiliated execution of this experiment is on record."
+   }
+  },
+  {
+   "id": "KSR-113-116K",
+   "path": "clawx-site/evidence/ksr113-116k-recursive-improvement-2026-12-08",
+   "exists": true,
+   "hypothesis": "Recursive improvement and knowledge correction.",
+   "scientific_verdict": "FIRST_ORDER_SUPPORTED_SECOND_ORDER_NEGATIVE",
+   "classification": "VERIFIED ARTIFACT INTEGRITY",
+   "limitations": [
+    "IP source withdrawn",
+    "pyc packaging defect (384/385 on clone)",
+    "every improve-the-improver contrast negative"
+   ],
+   "supersedes": [],
+   "file_count": 52,
+   "total_bytes": 8058506,
+   "artifacts": {
+    "prereg": null,
+    "raw": {
+     "path": "clawx-site/evidence/ksr113-116k-recursive-improvement-2026-12-08/SOURCE_WITHDRAWN.json",
+     "sha256": "0eebfc5598b6557bd9e1ce60e674835b35258addac3e32608ec67a92895a1bc1"
+    },
+    "statistics": null,
+    "final_report": null,
+    "seal": null,
+    "verifier": {
+     "path": "clawx-site/evidence/ksr113-116k-recursive-improvement-2026-12-08/verify.py",
+     "sha256": "ccea1fdf517f56acfde8e8d93b31df3ce8acca0b6fd6240335192a5b5c8a4b1b"
+    }
+   },
+   "omega_seal": null,
+   "last_commit": "e1dd4d6a38dc7a1b913ba670de6e54d609e34cd2 2026-12-08 19:41:51 +0000 RSI-KIT-4 resealed OMEGA-000002118 (2116/2117 superseded: verifier walked .git; stray bytecode copied); drop a stray .pyc from the KSR-113 bundle that its manifest never listed",
+   "independent_verification": {
+    "status": "NOT ESTABLISHED",
+    "independent_replications": 0,
+    "note": "No unaffiliated execution of this experiment is on record."
+   }
+  },
+  {
+   "id": "KSR92R-REL-2026-12-11",
+   "path": "KSR92_RELIABILITY_REMEDIATION",
+   "exists": true,
+   "hypothesis": "A 4x stricter wrong-candidate survival target reduces held-out false identifications below 1% on fresh seeds without unacceptable cost.",
+   "scientific_verdict": "CALIBRATED_PASSES_GATE_AND_BASELINE_ALSO_PASSES",
+   "classification": "SUPPORTED PRELIMINARY FINDING",
+   "limitations": [
+    "same-team fresh-seed evaluation",
+    "original 1.43% failure not reproduced",
+    "calibration increment not established (McNemar p=0.125)",
+    "cost +0.0047 within 0.02 SESOI",
+    "not independent replication"
+   ],
+   "supersedes": [],
+   "artifacts": {
+    "prereg": {
+     "path": "KSR92_RELIABILITY_REMEDIATION/artifacts/PREREGISTRATION.json",
+     "sha256": "18ffd86df75892d84c6fa4b4f5cbf1310985a1c13d782178f863759a40ce4abf"
+    },
+    "raw": {
+     "path": "KSR92_RELIABILITY_REMEDIATION/artifacts/RAW_RESULTS.json",
+     "sha256": "f6e32b913f2056d71564279beaa437a960257a5ead9b693f79fd292bc97f2dc1"
+    },
+    "statistics": {
+     "path": "KSR92_RELIABILITY_REMEDIATION/artifacts/RESULTS.json",
+     "sha256": "c44deee092fd55ed46d85cc1bed9424baffca0a32ca48df55a4fbbfdb8df0194"
+    },
+    "verifier": {
+     "path": "KSR92_RELIABILITY_REMEDIATION/run_reliability.py",
+     "sha256": "54f06433a7c3c05179c07a2b4a64763be93a8e5930525e5ad065a8a78a4626e8"
+    }
+   },
+   "preregistration": {
+    "frozen_at": "2026-12-11T19:02:10Z",
+    "sha256": "18ffd86df75892d84c6fa4b4f5cbf1310985a1c13d782178f863759a40ce4abf"
+   },
+   "omega_seal": null,
+   "independent_verification": {
+    "status": "NOT ESTABLISHED",
+    "independent_replications": 0,
+    "note": "same-team fresh-seed evaluation"
+   }
+  },
+  {
+   "id": "KSR81R-SO-2026-12-11",
+   "path": "SECOND_ORDER_RSI",
+   "exists": true,
+   "hypothesis": "FULL_RECURSIVE_META beats a compute-matched frozen improver with its library kept by at least 0.05 on fresh seeds.",
+   "scientific_verdict": "NO_SECOND_ORDER_GAIN",
+   "classification": "FAILED",
+   "limitations": [
+    "primary mean +0.0467 < 0.05 SESOI",
+    "human baseline -0.0867 (Holm p=0.0043)",
+    "failure-memory ablation -0.065 (Holm p=0.0438)",
+    "4x control ties",
+    "same-team, not independent"
+   ],
+   "supersedes": [],
+   "artifacts": {
+    "prereg": {
+     "path": "SECOND_ORDER_RSI/artifacts/PREREGISTRATION.json",
+     "sha256": "a55e5a77aadba89def65d2fc1e8fc873452817ddcade5e087e64499a8ec77a5d"
+    },
+    "raw": {
+     "path": "SECOND_ORDER_RSI/artifacts/RAW_RESULTS.json",
+     "sha256": "f4995872d822738c7147c0f006ed756bfc0072557c529d53a3e0303f8c79fdf4"
+    },
+    "statistics": {
+     "path": "SECOND_ORDER_RSI/artifacts/RESULTS.json",
+     "sha256": "0857309fcef4d45ac19b862d71a63664879007bae77295914258afe4ca93a6e5"
+    },
+    "verifier": {
+     "path": "SECOND_ORDER_RSI/run_second_order.py",
+     "sha256": "3e83daaf4dbea68586899fcb0c9b29bc9703d86943f6e7c43372eca9a1cef8a7"
+    }
+   },
+   "preregistration": {
+    "frozen_at": "2026-12-11T19:08:59Z",
+    "sha256": "a55e5a77aadba89def65d2fc1e8fc873452817ddcade5e087e64499a8ec77a5d"
+   },
+   "omega_seal": null,
+   "independent_verification": {
+    "status": "NOT ESTABLISHED",
+    "independent_replications": 0,
+    "note": "same-team confirmatory experiment; V2 provenance ALLOW, scientific DENY"
+   }
+  }
+ ],
+ "conflicts": [
+  {
+   "id": "CONF-01",
+   "what": "KSR-81R claimed commit a33ac0a...",
+   "status": "MISSING",
+   "resolution": "Permanently classify as MISSING/WITHDRAWN; cannot be verified locally, on remote, or via GitHub API (HTTP 422).",
+   "severity": "HIGH"
+  },
+  {
+   "id": "CONF-02",
+   "what": "KSR-81R verification report vs current bundle",
+   "status": "RESOLVED",
+   "resolution": "Report records 65 manifest entries and Merkle dce72f5c...; current bundle has 66 and b1b436f1.... New verification report must be regenerated and published as a superseding record; do not overwrite the old report. DONE: superseding report KSR81R_SUPERSEDING_VERIFICATION_REPORT.json (66 entries, b1b436f1..., 15/15 clean copy); old report preserved.",
+   "severity": "MEDIUM"
+  },
+  {
+   "id": "CONF-03",
+   "what": "KSR-81R 40-seed Termux rerun",
+   "status": "UNVERIFIED",
+   "resolution": "Raw logs, signed reviewer report and runner identity not held. Keep UNVERIFIED; vendor-supplied terminal log is not independent.",
+   "severity": "HIGH"
+  },
+  {
+   "id": "CONF-04",
+   "what": "KSR-81R P7/P8/P13 compute controls",
+   "status": "RESOLVED",
+   "resolution": "Controls reset their library; KSR-143R equal-compute control gives +0.0433 (<0.05 SESOI) and 4x tie. Reclassify as no second-order gain at equal compute.",
+   "severity": "HIGH"
+  },
+  {
+   "id": "CONF-05",
+   "what": "KSR-83 seal 2051 DENIED vs 2072 ALLOWED",
+   "status": "RESOLVED",
+   "resolution": "Both preserved. 2051 is review-time packaging denial; 2072 is post-fix ALLOWED. Scientific record files unchanged.",
+   "severity": "LOW"
+  },
+  {
+   "id": "CONF-06",
+   "what": "KSR-89 report claims internal breakthrough",
+   "status": "OPEN",
+   "resolution": "Own verifier 15/17; identity record shows 0/3 shared and held-late < held-early. Preserve as FAILED/DISCREPANT; do not promote.",
+   "severity": "HIGH"
+  },
+  {
+   "id": "CONF-07",
+   "what": "KSR-91 Part B output lacks generating source",
+   "status": "OPEN",
+   "resolution": "Classify Part B as UNVERIFIED; only Part A re-execution is supported.",
+   "severity": "MEDIUM"
+  },
+  {
+   "id": "CONF-08",
+   "what": "KSR-90 oracle-projection/affine results not from re-executed script",
+   "status": "OPEN",
+   "resolution": "Classify those results as UNVERIFIED; only the 1/8 joint result is re-executed.",
+   "severity": "MEDIUM"
+  },
+  {
+   "id": "CONF-09",
+   "what": "KSR-92 false-ID 1.43% vs <=1% gate",
+   "status": "OPEN",
+   "resolution": "Reliability FAIL. Remediation experiment required on fresh seeds; do not lower the threshold.",
+   "severity": "HIGH"
+  },
+  {
+   "id": "CONF-10",
+   "what": "KSR-92 second-order H8 +0.0091 p=0.071 Holm 0.710",
+   "status": "RESOLVED",
+   "resolution": "Classify INFORMATIVE_NULL; do not call it success. Bootstrap interval caveat disclosed but preregistered method is t test.",
+   "severity": "MEDIUM"
+  },
+  {
+   "id": "CONF-11",
+   "what": "KSR-113-116K pyc packaging defect",
+   "status": "RESOLVED",
+   "resolution": "Disclosed; kit force-adds pyc so bundle verifies 385/385. Not an evidence-bearing file.",
+   "severity": "LOW"
+  },
+  {
+   "id": "CONF-12",
+   "what": "RSI squares say replication VERIFIED",
+   "status": "OPEN",
+   "resolution": "Reinterpret as package/artifact verification only. Independent replications remain 0; add canonical claim IDs and corrected wording on all surfaces.",
+   "severity": "HIGH"
+  },
+  {
+   "id": "CONF-13",
+   "what": "SINGLE-GENERATION factorial cell missing",
+   "status": "OPEN",
+   "resolution": "Requirement for a new preregistered experiment; do not invent a result.",
+   "severity": "MEDIUM"
+  },
+  {
+   "id": "CONF-14",
+   "what": "KSR-83 review bundle (DENIED) vs canonical bundle (ALLOWED) Merkle roots differ",
+   "status": "RESOLVED",
+   "resolution": "Packaging-only change; both bundles preserved with distinct Merkle roots. Review package intentionally shows review-time state.",
+   "severity": "LOW"
+  }
+ ],
+ "claims_from_rsi_squares": [
+  {
+   "claim_id": "SQ01",
+   "experiment_id": "ksr13-true-bounded-rsi-2026-12-01",
+   "title": "SQ01 \u00b7 two gains, then a plateau",
+   "public_metric": "KSR-13 0.720 vs 2\u00d7 0.400",
+   "public_replication_word": "VERIFIED",
+   "corrected_interpretation": "ARTIFACT_VERIFICATION_ONLY",
+   "evidence_url": "https://clawx.click/evidence/ksr13-true-bounded-rsi-2026-12-01/",
+   "external_reproductions": 0,
+   "canonical_verdict": "NOT INDEPENDENTLY REPLICATED",
+   "limitations": "Square replication label is not independent replication."
+  },
+  {
+   "claim_id": "SQ02",
+   "experiment_id": "iop2-meta-research-2026-11-29",
+   "title": "SQ02 \u00b7 sealed coverage",
+   "public_metric": "0.36\u21921.00",
+   "public_replication_word": "VERIFIED",
+   "corrected_interpretation": "ARTIFACT_VERIFICATION_ONLY",
+   "evidence_url": "https://clawx.click/evidence/iop2-meta-research-2026-11-29/",
+   "external_reproductions": 0,
+   "canonical_verdict": "NOT INDEPENDENTLY REPLICATED",
+   "limitations": "Square replication label is not independent replication."
+  },
+  {
+   "claim_id": "SQ03",
+   "experiment_id": "meta-meta-recursive-improvement-2026-11-29",
+   "title": "SQ03 \u00b7 the process improved",
+   "public_metric": "+0.037\u20130.046",
+   "public_replication_word": "VERIFIED",
+   "corrected_interpretation": "ARTIFACT_VERIFICATION_ONLY",
+   "evidence_url": "https://clawx.click/evidence/meta-meta-recursive-improvement-2026-11-29/",
+   "external_reproductions": 0,
+   "canonical_verdict": "NOT INDEPENDENTLY REPLICATED",
+   "limitations": "Square replication label is not independent replication."
+  },
+  {
+   "claim_id": "SQ04",
+   "experiment_id": "org1-cognitive-organism-2026-11-29",
+   "title": "SQ04 \u00b7 one measurement, not six (not replicated)",
+   "public_metric": "1 vs 6",
+   "public_replication_word": "VERIFIED",
+   "corrected_interpretation": "ARTIFACT_VERIFICATION_ONLY",
+   "evidence_url": "https://clawx.click/evidence/org1-cognitive-organism-2026-11-29/",
+   "external_reproductions": 0,
+   "canonical_verdict": "NOT INDEPENDENTLY REPLICATED",
+   "limitations": "Square replication label is not independent replication."
+  },
+  {
+   "claim_id": "SQ05",
+   "experiment_id": "synth2-inheritance-budget-2026-11-29",
+   "title": "SQ05 \u00b7 warm start, at budget 2 only",
+   "public_metric": "+0.103",
+   "public_replication_word": "VERIFIED",
+   "corrected_interpretation": "ARTIFACT_VERIFICATION_ONLY",
+   "evidence_url": "https://clawx.click/evidence/synth2-inheritance-budget-2026-11-29/",
+   "external_reproductions": 0,
+   "canonical_verdict": "NOT INDEPENDENTLY REPLICATED",
+   "limitations": "Square replication label is not independent replication."
+  },
+  {
+   "claim_id": "SQ06",
+   "experiment_id": "ksr13-true-bounded-rsi-2026-12-01",
+   "title": "SQ06 \u00b7 synthesised operator vs equal search",
+   "public_metric": "Exec Causal Mem 0.624 vs NO_MEM 0.521",
+   "public_replication_word": "VERIFIED",
+   "corrected_interpretation": "ARTIFACT_VERIFICATION_ONLY",
+   "evidence_url": "https://clawx.click/evidence/ksr13-true-bounded-rsi-2026-12-01/",
+   "external_reproductions": 0,
+   "canonical_verdict": "NOT INDEPENDENTLY REPLICATED",
+   "limitations": "Square replication label is not independent replication."
+  },
+  {
+   "claim_id": "SQ07",
+   "experiment_id": "e93-vagi-evidence-2026-11-18",
+   "title": "SQ07 \u00b7 synthesis (\u2248tie at equal compute)",
+   "public_metric": "369 / 510",
+   "public_replication_word": "VERIFIED_UNSEALED",
+   "corrected_interpretation": "SEE_RECORD",
+   "evidence_url": "https://clawx.click/evidence/e93-vagi-evidence-2026-11-18/",
+   "external_reproductions": 0,
+   "canonical_verdict": "NOT INDEPENDENTLY REPLICATED",
+   "limitations": "Square replication label is not independent replication."
+  },
+  {
+   "claim_id": "SQ08",
+   "experiment_id": "ksr13-true-bounded-rsi-2026-12-01",
+   "title": "SQ08 \u00b7 composition, unseen",
+   "public_metric": "3-Lin Coll 0.720 vs Best 0.505",
+   "public_replication_word": "VERIFIED",
+   "corrected_interpretation": "ARTIFACT_VERIFICATION_ONLY",
+   "evidence_url": "https://clawx.click/evidence/ksr13-true-bounded-rsi-2026-12-01/",
+   "external_reproductions": 0,
+   "canonical_verdict": "NOT INDEPENDENTLY REPLICATED",
+   "limitations": "Square replication label is not independent replication."
+  },
+  {
+   "claim_id": "SQ09",
+   "experiment_id": "ksr13-true-bounded-rsi-2026-12-01",
+   "title": "SQ09 \u00b7 tier-8 RSI",
+   "public_metric": "Self-Hosted RSI 16.366\u00d7 (6/6 exact)",
+   "public_replication_word": "VERIFIED",
+   "corrected_interpretation": "ARTIFACT_VERIFICATION_ONLY",
+   "evidence_url": "https://clawx.click/evidence/ksr13-true-bounded-rsi-2026-12-01/",
+   "external_reproductions": 0,
+   "canonical_verdict": "NOT INDEPENDENTLY REPLICATED",
+   "limitations": "Square replication label is not independent replication."
+  },
+  {
+   "claim_id": "SQ10",
+   "experiment_id": "e129-rsi-2026-11-21",
+   "title": "SQ10 \u00b7 two generations, then a cap",
+   "public_metric": "8 \u2192 35",
+   "public_replication_word": "VERIFIED",
+   "corrected_interpretation": "ARTIFACT_VERIFICATION_ONLY",
+   "evidence_url": "https://clawx.click/evidence/e129-rsi-2026-11-21/",
+   "external_reproductions": 0,
+   "canonical_verdict": "NOT INDEPENDENTLY REPLICATED",
+   "limitations": "Square replication label is not independent replication."
+  },
+  {
+   "claim_id": "SQ11",
+   "experiment_id": "cgo-curriculum-organism-2026-11-28",
+   "title": "SQ11 \u00b7 the curriculum",
+   "public_metric": "5 \u2192 24",
+   "public_replication_word": "VERIFIED",
+   "corrected_interpretation": "ARTIFACT_VERIFICATION_ONLY",
+   "evidence_url": "https://clawx.click/evidence/cgo-curriculum-organism-2026-11-28/",
+   "external_reproductions": 0,
+   "canonical_verdict": "NOT INDEPENDENTLY REPLICATED",
+   "limitations": "Square replication label is not independent replication."
+  },
+  {
+   "claim_id": "SQ12",
+   "experiment_id": "acx-surface-invariant-2026-11-29",
+   "title": "SQ12 \u00b7 surface robustness",
+   "public_metric": "0.588 \u2192 0.874",
+   "public_replication_word": "VERIFIED",
+   "corrected_interpretation": "ARTIFACT_VERIFICATION_ONLY",
+   "evidence_url": "https://clawx.click/evidence/acx-surface-invariant-2026-11-29/",
+   "external_reproductions": 0,
+   "canonical_verdict": "NOT INDEPENDENTLY REPLICATED",
+   "limitations": "Square replication label is not independent replication."
+  },
+  {
+   "claim_id": "SQ13",
+   "experiment_id": "capa-capability-acquisition-2026-11-29",
+   "title": "SQ13 \u00b7 capability acquisition",
+   "public_metric": "24/24 vs 11/24",
+   "public_replication_word": "VERIFIED",
+   "corrected_interpretation": "ARTIFACT_VERIFICATION_ONLY",
+   "evidence_url": "https://clawx.click/evidence/capa-capability-acquisition-2026-11-29/",
+   "external_reproductions": 0,
+   "canonical_verdict": "NOT INDEPENDENTLY REPLICATED",
+   "limitations": "Square replication label is not independent replication."
+  },
+  {
+   "claim_id": "SQ14",
+   "experiment_id": "prs-pure-rsi-genesis-2026-11-29",
+   "title": "SQ14 \u00b7 level 1 real; level 2 not",
+   "public_metric": "24\u219249 / 28\u219252",
+   "public_replication_word": "VERIFIED",
+   "corrected_interpretation": "ARTIFACT_VERIFICATION_ONLY",
+   "evidence_url": "https://clawx.click/evidence/prs-pure-rsi-genesis-2026-11-29/",
+   "external_reproductions": 0,
+   "canonical_verdict": "NOT INDEPENDENTLY REPLICATED",
+   "limitations": "Square replication label is not independent replication."
+  },
+  {
+   "claim_id": "SQ15",
+   "experiment_id": "ksr13-true-bounded-rsi-2026-12-01",
+   "title": "SQ15 \u00b7 studies, 102 negative",
+   "public_metric": "767 OMEGA YES \u00b7 OMEGA-000001618",
+   "public_replication_word": "STALE_COUNT",
+   "corrected_interpretation": "SEE_RECORD",
+   "evidence_url": "https://clawx.click/evidence/ksr13-true-bounded-rsi-2026-12-01/",
+   "external_reproductions": 0,
+   "canonical_verdict": "NOT INDEPENDENTLY REPLICATED",
+   "limitations": "Square replication label is not independent replication."
+  }
+ ],
+ "missing_commit": {
+  "reference": "a33ac0a48b125eaa810ad86d9411a6718c3bc6f0",
+  "status": "MISSING/WITHDRAWN",
+  "checked": [
+   "local git cat-file",
+   "git fetch github",
+   "GitHub API commit endpoint"
+  ]
+ },
+ "independent_replication_count": 0,
+ "independent_live_engine_count": 0,
+ "new_records_note": "Two 2026-12-11 records appended: KSR92R-REL-2026-12-11 and KSR81R-SO-2026-12-11. Neither is an independent replication."
+}

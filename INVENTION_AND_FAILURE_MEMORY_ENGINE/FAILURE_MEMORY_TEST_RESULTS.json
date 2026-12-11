@@ -1,0 +1,18 @@
+{
+ "schema": "cain42.failure_memory.tests.v2",
+ "engine": "claude_session/failure_memory.py",
+ "tests": 7,
+ "passed": 7,
+ "failed": 0,
+ "properties": [
+  "provisional memory is not a lesson",
+  "self-verification refused",
+  "other identity verifies",
+  "bad evidence refused",
+  "evidence drift demotes",
+  "tamper detected",
+  "duplicate and supersede"
+ ],
+ "command": "python3 -m pytest -q",
+ "result": "7 passed"
+}

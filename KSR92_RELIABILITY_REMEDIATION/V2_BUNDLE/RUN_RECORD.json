@@ -1,0 +1,38 @@
+{
+ "experiment_id": "KSR92R-REL-2026-12-11",
+ "started_at": "2026-12-11T19:02:42Z",
+ "finished_at": "2026-12-11T19:05:40Z",
+ "seeds": [
+  5000,
+  5001,
+  5002,
+  5003,
+  5004,
+  5005,
+  5006,
+  5007,
+  5008,
+  5009,
+  5010,
+  5011,
+  5012,
+  5013,
+  5014,
+  5015,
+  5016,
+  5017,
+  5018,
+  5019
+ ],
+ "arms": [
+  "FULL_BASELINE",
+  "FULL_CALIBRATED",
+  "TASK_SPECIFIC_FIT"
+ ],
+ "raw_sha256": "603aabda5b03b493aafdd938b0bc8a9bdaf765cc4aab14a515fb50034540d732",
+ "raw_lineages_sha256": "f6e32b913f2056d71564279beaa437a960257a5ead9b693f79fd292bc97f2dc1",
+ "statistics_sha256": "c44deee092fd55ed46d85cc1bed9424baffca0a32ca48df55a4fbbfdb8df0194",
+ "times_source": "started_at = RAW_RESULTS.json mtime minus recorded wall_seconds; self-reported",
+ "model_calls": 0,
+ "api_usd": 0
+}

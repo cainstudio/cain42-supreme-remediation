@@ -1,0 +1,15 @@
+{
+ "schema": "cain42.cross_domain_benchmark.v1",
+ "seed": 20261211,
+ "tasks_per_domain": 12,
+ "domains": [
+  "formal_math",
+  "algorithm_design",
+  "software_debugging",
+  "constraint_solving",
+  "causal_reasoning"
+ ],
+ "generators": "independent; no CAIN imports",
+ "cain_status": "NOT TESTED \u2014 the CAIN micro-IR engine is not a general solver for these domains",
+ "note": "A method that only works inside its original representation must not be called general transfer."
+}

@@ -1,0 +1,122 @@
+{
+ "schema": "cain42.reproduction_output.v1",
+ "payload_manifest": "/root/cain-studio-platform/CAIN42_SUPREME_REMEDIATION_2026-12-11/INDEPENDENT_REPRODUCTION_PACKAGE/PAYLOAD_MANIFEST.json",
+ "steps": [
+  {
+   "name": "KSR-81R verifier",
+   "cmd": "/usr/bin/python3 -I verify_ksr81r_offline.py .",
+   "returncode": 0,
+   "stdout_tail": [
+    "[PASS] v0_baseline_strictly_zero: v0_rate=0.0",
+    "[PASS] unique_primitives_standalone_exec: executed=27, failures=0",
+    "[PASS] final_report_matches_statistics: mismatches=[]",
+    "[PASS] honesty_and_external_gates_pending: ext_val=PENDING, ext_rep=PENDING, api=$0.0",
+    "[PASS] compute_accounting_present: full=26715, 2x=27444, 3x=37062",
+    "[PASS] final_report_prereg_hash_match: match=True",
+    "",
+    "SUMMARY: 15/15 checks passed -> VERIFIED"
+   ],
+   "stderr_tail": []
+  },
+  {
+   "name": "KSR-92R reanalysis",
+   "cmd": "/usr/bin/python3 run_reliability.py analyse",
+   "returncode": 0,
+   "stdout_tail": [
+    " \"not_a_threshold_relaxation\": true,",
+    " \"honest_note\": \"Both arms pass the fresh-seed <=1% gate; the original 1.43% failure is not reproduced on these seeds. The calibrated arm has fewer false IDs, but the increment is only established if the paired McNemar test is significant.\"",
+    "}",
+    "{",
+    " \"FULL_BASELINE\": 0.009286,",
+    " \"FULL_CALIBRATED\": 0.006429,",
+    " \"TASK_SPECIFIC_FIT\": 0.012857",
+    "}"
+   ],
+   "stderr_tail": []
+  },
+  {
+   "name": "second-order reanalysis",
+   "cmd": "/usr/bin/python3 run_second_order.py analyse",
+   "returncode": 0,
+   "stdout_tail": [
+    "SO-2 FULL_RECURSIVE_META - FROZEN_META_4X 0.018333 0.43776086 1",
+    "SO-3 FULL_RECURSIVE_META - HUMAN_DESIGNED_META_3X -0.086667 0.00053789 0.00430312",
+    "SO-4 FULL_RECURSIVE_META - SINGLE_GENERATION_10X 0.008333 0.72460255 1",
+    "SO-5 FULL_RECURSIVE_META - RESET_META_3X 0.05 0.07724951 0.38624755",
+    "SO-6 FULL_RECURSIVE_META - RANDOM_META_CHANGE_3X -0.003333 0.85169728 1",
+    "SO-7 FULL_RECURSIVE_META - NO_FAILURE_DIAGNOSIS_3X -0.055 0.04071661 0.24429966",
+    "SO-8 FULL_RECURSIVE_META - NO_FAILURE_MEMORY_3X -0.065 0.00625169 0.04376183",
+    "SO-9 FULL - FROZEN_META_3X 0.05 0.17131651 0.68526604"
+   ],
+   "stderr_tail": []
+  },
+  {
+   "name": "V2 provenance",
+   "cmd": "/usr/bin/python3 -I /tmp/opencode/cain-repro-0qj46h2v/payload/tools/verify_v2.py /tmp/opencode/cain-repro-0qj46h2v/payload/records/second_order_v2_bundle --trust-root /tmp/opencode/cain-repro-0qj46h2v/payload/trust_root/TRUST_ROOT.json --key-registry /tmp/opencode/cain-repro-0qj46h2v/payload/trust_root/KEY_REGISTRY.json --root-pubkey /tmp/opencode/cain-repro-0qj46h2v/payload/trust_root/ROOT_PUBKEY.txt --mode provenance --json-out /tmp/opencode/cain-repro-0qj46h2v/payload/v2_prov.json",
+   "returncode": 0,
+   "stdout_tail": [
+    "   \"ok\": true,",
+    "   \"detail\": \"2026-12-11T19:08:59Z < 2026-12-11T19:13:37Z\",",
+    "   \"required\": true",
+    "  }",
+    " },",
+    " \"reasons\": [],",
+    " \"notice\": \"ALLOW means the requested evidence class passed under the supplied external trust root. It is not scientific truth, and a scientific ALLOW additionally requires an independent replicator.\"",
+    "}"
+   ],
+   "stderr_tail": []
+  },
+  {
+   "name": "V2 scientific",
+   "cmd": "/usr/bin/python3 -I /tmp/opencode/cain-repro-0qj46h2v/payload/tools/verify_v2.py /tmp/opencode/cain-repro-0qj46h2v/payload/records/second_order_v2_bundle --trust-root /tmp/opencode/cain-repro-0qj46h2v/payload/trust_root/TRUST_ROOT.json --key-registry /tmp/opencode/cain-repro-0qj46h2v/payload/trust_root/KEY_REGISTRY.json --root-pubkey /tmp/opencode/cain-repro-0qj46h2v/payload/trust_root/ROOT_PUBKEY.txt --mode scientific --json-out /tmp/opencode/cain-repro-0qj46h2v/payload/v2_sci.json",
+   "returncode": 1,
+   "stdout_tail": [
+    "  }",
+    " },",
+    " \"reasons\": [",
+    "  \"recompute_sesoi_met: observed=0.046666667 sesoi=0.05\",",
+    "  \"independent_replication_present: REPLICATION.json missing\"",
+    " ],",
+    " \"notice\": \"ALLOW means the requested evidence class passed under the supplied external trust root. It is not scientific truth, and a scientific ALLOW additionally requires an independent replicator.\"",
+    "}"
+   ],
+   "stderr_tail": []
+  }
+ ],
+ "ksr92r": {
+  "baseline_false_id": 0.009286,
+  "calibrated_false_id": 0.006429,
+  "decision": {
+   "reliability_gate_calibrated": "PASS",
+   "reliability_gate_baseline_on_fresh": "PASS",
+   "original_failure_reproduced_on_fresh_seeds": false,
+   "calibration_increment_established": false,
+   "cost_non_inferiority": "PASS",
+   "overall": "CALIBRATED_PASSES_GATE_AND_BASELINE_ALSO_PASSES",
+   "sesoi_cost": 0.02,
+   "not_a_threshold_relaxation": true,
+   "honest_note": "Both arms pass the fresh-seed <=1% gate; the original 1.43% failure is not reproduced on these seeds. The calibrated arm has fewer false IDs, but the increment is only established if the paired McNemar test is significant."
+  }
+ },
+ "second_order": {
+  "contrast": "FULL_RECURSIVE_META - FROZEN_META_3X",
+  "n": 20,
+  "mean": 0.046667,
+  "sd": 0.109971,
+  "se": 0.02459,
+  "t": 1.8978,
+  "p_two_sided": 0.07302674,
+  "p_one_sided": 0.03651337,
+  "ci95": [
+   -0.004801,
+   0.098134
+  ],
+  "sesoi": 0.05,
+  "compute_ratio_control_over_full": 1.0112,
+  "compute_matched": true,
+  "verdict": "NO_SECOND_ORDER_GAIN"
+ },
+ "v2_provenance": "ALLOW",
+ "v2_scientific": "DENY",
+ "overall": "MATCH"
+}

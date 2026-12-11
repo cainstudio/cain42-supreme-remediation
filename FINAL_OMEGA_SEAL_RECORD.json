@@ -1,0 +1,33 @@
+{
+ "schema": "cain42.remediation.local_seal.v1",
+ "seal_label": "LOCAL-REMEDIATION-SEAL-2026-12-11",
+ "not_an_omega_seal": true,
+ "official_omega_seal": null,
+ "verdict": "ALLOWED",
+ "authorizes": false,
+ "authorizes_note": "artifact integrity only; does not authorize a scientific claim",
+ "payload": {
+  "package": "CAIN42_SUPREME_REMEDIATION_2026-12-11",
+  "merkle_root": "c701fdf1433c87331580af294428e7700319c1a4b5c1d88a18f6de2ca1d68904",
+  "file_count": 283,
+  "total_bytes": 12858197,
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "scope": "artifact integrity of this remediation package only",
+  "not_an_omega_seal": true,
+  "gate_outcomes": {
+   "A": "PASS",
+   "B": "PARTIAL",
+   "C": "PARTIAL",
+   "D": "PARTIAL",
+   "E": "PASS",
+   "F": "FAIL",
+   "G": "FAIL",
+   "H": "BLOCKED",
+   "I": "PASS",
+   "J": "PARTIAL"
+  }
+ },
+ "signature_b64": "GRSKfudOm28H/T2ZDcoLM76D4XrFqSqKSxng8VhJ5D6EQ7FdnwKaD06ecxXcXbGb+nJVFcxcnJossM2w6bKJAQ==",
+ "public_key_b64": "nEkPRVWcp8ow23ufSFeTc1QZApzG6LsMmFBdJ/RYg7k=",
+ "key_id": "remediation/2026-12-11"
+}

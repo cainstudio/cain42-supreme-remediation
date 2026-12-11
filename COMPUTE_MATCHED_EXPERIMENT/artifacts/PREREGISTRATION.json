@@ -1,0 +1,79 @@
+{
+ "schema": "cain42.soc1.preregistration.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "experiment_id": "SOC1-SECOND-ORDER-2026-12-11",
+ "frozen_at": "2026-12-11T19:15:17Z",
+ "question": "Does the recursive discovery process (FULL_RECURSIVE_DISCOVERY) outperform the strongest fair controls by at least the SESOI on held-out penalised cost?",
+ "prior_evidence": "KSR-92 (20 seeds): vs compute-matched -0.0004, vs frozen +0.0091 (Holm p 0.71), vs reset +0.0157. Expected outcome under the prior evidence: null.",
+ "engine_sha256": {
+  "cain/ksr92/engine.py": "aa8ffe8ccd5de3dfddbe847a9a919a7967f51f148f77766f49f70e6ec18d40c0",
+  "cain/ksr92/arms.py": "f1874e3515602d0164169d9b5eceb851628714235a9172fd4693e726659881f4",
+  "cain/ksr92/stats.py": "6b74849e419115f918f2d214f9886288c4511a19d574cb85655122837652c250",
+  "cain/ksr92/run.py": "250b6b1d6fb343446a2a2511011c07260d5d68c29afa5b44373f291436aa9637",
+  "cain/ksr82/core.py": "a03e877b8571bd6fc60c9e43555fedc82cbffb7c14019593c9ad0dbcaee87ce2"
+ },
+ "runner_sha256": "6c6590eed5968056a3a9665ee905ac2008e0a0b4c0d95f844491c06549d987ef",
+ "arms": [
+  "FULL_RECURSIVE_DISCOVERY",
+  "COMPUTE_MATCHED_NONRECURSIVE",
+  "FROZEN_DISCOVERY",
+  "RESET_DISCOVERY",
+  "HUMAN_SHARED_MODEL",
+  "RANDOM_SHARED_MODEL",
+  "TASK_SPECIFIC_FIT",
+  "NO_INVARIANCE_LEARNING",
+  "NO_LATENT_MAPPING"
+ ],
+ "seeds": "9000..9059 (60)",
+ "generations": 10,
+ "metric": "penalised held-out cost averaged over generations 7-9: norm_cost + 1.0 per false identification; lower is better; paired by seed; diff = control - FULL",
+ "sesoi": 0.02,
+ "alpha": 0.05,
+ "multiplicity": "Holm over the 3 primary tests; Holm separately over secondary",
+ "power": "KSR-92 sd of paired diffs 0.016-0.021; at n=60 the MDE80 is about 0.007-0.008, below the SESOI 0.02, so a null can be called INFORMATIVE_NULL rather than UNDERPOWERED",
+ "primary": [
+  {
+   "id": "P1_vs_compute_matched",
+   "control": "COMPUTE_MATCHED_NONRECURSIVE"
+  },
+  {
+   "id": "P2_vs_frozen",
+   "control": "FROZEN_DISCOVERY"
+  },
+  {
+   "id": "P3_vs_reset_single_generation",
+   "control": "RESET_DISCOVERY"
+  }
+ ],
+ "gate_F_rule": "SECOND-ORDER CONFIRMED only if all three primary tests are CONFIRMED (Holm p<0.05 and mean >= SESOI). Any other outcome is not a second-order claim.",
+ "level_4": "L4 = [FULL(early 0-2) - FULL(late 7-9)] - [COMPUTE_MATCHED(early) - COMPUTE_MATCHED(late)]; reported with paired t; confirmatory only if >= SESOI and p<0.05",
+ "secondary": [
+  {
+   "id": "S1_vs_human",
+   "control": "HUMAN_SHARED_MODEL"
+  },
+  {
+   "id": "S2_vs_random_shared",
+   "control": "RANDOM_SHARED_MODEL"
+  },
+  {
+   "id": "S3_vs_task_specific",
+   "control": "TASK_SPECIFIC_FIT"
+  },
+  {
+   "id": "S4_ablation_invariance",
+   "control": "NO_INVARIANCE_LEARNING"
+  },
+  {
+   "id": "S5_ablation_latent",
+   "control": "NO_LATENT_MAPPING"
+  }
+ ],
+ "single_generation_note": "RESET_DISCOVERY learns from one generation's data only and does not inherit: it is this engine's SINGLE_GENERATION cell. It is not identical to the missing KSR-81R cell, which remains missing.",
+ "compute_accounting": "Each lineage's train/eval ledgers are recorded. COMPUTE_MATCHED uses the same training tasks as FULL in one pooled step. FROZEN and RESET do not use equal training compute; this is reported, not hidden.",
+ "seed_commitment": null,
+ "stopping_rule": "exactly one run; no optional stopping; no arm added after results",
+ "exclusions": "none",
+ "api_budget_usd": 0,
+ "model_calls": 0
+}

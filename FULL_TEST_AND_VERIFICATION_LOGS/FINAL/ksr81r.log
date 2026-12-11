@@ -1,0 +1,17 @@
+[PASS] required_files_present: missing=[]
+[PASS] manifest_sha256_all_match: entries=66, bad=[]
+[PASS] merkle_root_exact_match: got=b1b436f131f69e78 exp=b1b436f131f69e78
+[PASS] prereg_sha256_lock: sha=55475a35a52827d3
+[PASS] disjoint_confirmatory_seeds: n_conf=40, overlap=0
+[PASS] raw_seeds_40_of_40: loaded=40/40
+[PASS] primary_14_recomputed_exact: prim_bad=[], holm_bad=[], pass_bad=[]
+[PASS] secondary_12_recomputed_exact: sec_bad=[]
+[PASS] all_16_arms_recomputed_exact: arm_bad=[]
+[PASS] v0_baseline_strictly_zero: v0_rate=0.0
+[PASS] unique_primitives_standalone_exec: executed=27, failures=0
+[PASS] final_report_matches_statistics: mismatches=[]
+[PASS] honesty_and_external_gates_pending: ext_val=PENDING, ext_rep=PENDING, api=$0.0
+[PASS] compute_accounting_present: full=26715, 2x=27444, 3x=37062
+[PASS] final_report_prereg_hash_match: match=True
+
+SUMMARY: 15/15 checks passed -> VERIFIED

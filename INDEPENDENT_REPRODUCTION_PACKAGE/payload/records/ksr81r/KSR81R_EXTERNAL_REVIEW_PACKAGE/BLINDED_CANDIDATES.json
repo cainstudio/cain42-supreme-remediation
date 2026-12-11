@@ -1,0 +1,2288 @@
+{
+  "schema": "cain42.ksr81r.blinded_review.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "external_review_status": "PENDING",
+  "frozen_v0_manifest": {
+    "domains": {
+      "algebraic": [
+        "v0_alg_abs",
+        "v0_alg_add_p",
+        "v0_alg_diff1",
+        "v0_alg_first",
+        "v0_alg_last",
+        "v0_alg_mod_p",
+        "v0_alg_mul_p"
+      ],
+      "graph": [
+        "v0_grp_deg",
+        "v0_grp_is_src",
+        "v0_grp_nbr_max1",
+        "v0_grp_nbr_min1",
+        "v0_grp_nbr_sum1",
+        "v0_grp_self_val",
+        "v0_grp_src_val"
+      ],
+      "sequential": [
+        "v0_seq_clamp_k",
+        "v0_seq_diff1",
+        "v0_seq_gt_k",
+        "v0_seq_last",
+        "v0_seq_local_max2",
+        "v0_seq_parity",
+        "v0_seq_shift_r1"
+      ],
+      "dynamic": [
+        "v0_dyn_clip",
+        "v0_dyn_delta1",
+        "v0_dyn_lag1",
+        "v0_dyn_last",
+        "v0_dyn_scale",
+        "v0_dyn_thresh"
+      ]
+    },
+    "total_v0_ops": 27,
+    "v0_sha256": "6627ea6d1ee2e41f390d1625650758d2854c5bbdf3adf0cc2046f79ae6779247"
+  },
+  "candidates": [
+    {
+      "candidate_id": "CAND-01",
+      "domain": "sequential",
+      "out_type": "list",
+      "implementation": {
+        "representation": "micro_ir_ast",
+        "ast": {
+          "kind": "SEQ_SCAN",
+          "init": "first_x",
+          "step_ast": {
+            "op": "max",
+            "args": [
+              "acc",
+              "x"
+            ]
+          },
+          "emit": "vec",
+          "family_tag": "accum",
+          "step_tag": "max"
+        }
+      },
+      "behavioral_traces_small_to_large": [
+        {
+          "input": [
+            [
+              6,
+              -3,
+              -6,
+              -2,
+              -6,
+              4
+            ],
+            4
+          ],
+          "output": [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ]
+        },
+        {
+          "input": [
+            [
+              -1,
+              8,
+              -2,
+              9,
+              3,
+              -4,
+              -1,
+              -7,
+              11,
+              5,
+              1
+            ],
+            4
+          ],
+          "output": [
+            -1,
+            8,
+            8,
+            9,
+            9,
+            9,
+            9,
+            9,
+            11,
+            11,
+            11
+          ]
+        },
+        {
+          "input": [
+            [
+              1,
+              7,
+              9,
+              0,
+              1,
+              -3,
+              10,
+              0,
+              0,
+              3,
+              -8,
+              8,
+              2,
+              3,
+              4
+            ],
+            2
+          ],
+          "output": [
+            1,
+            7,
+            9,
+            9,
+            9,
+            9,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-02",
+      "domain": "sequential",
+      "out_type": "int",
+      "implementation": {
+        "representation": "micro_ir_ast",
+        "ast": {
+          "kind": "SEQ_SCAN",
+          "init": "const_1",
+          "step_ast": {
+            "op": "if_pos_idx",
+            "args": [
+              {
+                "op": "if_cross_up",
+                "args": [
+                  "prev_x",
+                  "x",
+                  "p",
+                  {
+                    "op": "add",
+                    "args": [
+                      "acc",
+                      1
+                    ]
+                  },
+                  "acc"
+                ]
+              },
+              0
+            ]
+          },
+          "emit": "max_vec",
+          "family_tag": "cond_run",
+          "step_tag": "cross_up_p"
+        }
+      },
+      "behavioral_traces_small_to_large": [
+        {
+          "input": [
+            [
+              0,
+              -2,
+              -4,
+              8,
+              -4,
+              3,
+              12,
+              9
+            ],
+            4
+          ],
+          "output": 2
+        },
+        {
+          "input": [
+            [
+              -6,
+              10,
+              -7,
+              2,
+              -1,
+              -6,
+              3,
+              -2,
+              8,
+              7,
+              3,
+              -7,
+              5
+            ],
+            4
+          ],
+          "output": 3
+        },
+        {
+          "input": [
+            [
+              3,
+              6,
+              6,
+              6,
+              7,
+              10,
+              5,
+              5,
+              12,
+              0,
+              2,
+              -8,
+              5,
+              -8
+            ],
+            4
+          ],
+          "output": 2
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-03",
+      "domain": "graph",
+      "out_type": "list",
+      "implementation": {
+        "representation": "micro_ir_ast",
+        "ast": {
+          "kind": "FIXPOINT_ITER",
+          "init": "node_idx",
+          "agg": "nbr_min",
+          "relax": "min_self_agg",
+          "emit": "vec"
+        }
+      },
+      "behavioral_traces_small_to_large": [
+        {
+          "input": [
+            [
+              [
+                1
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                2
+              ],
+              [
+                5
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                2
+              ]
+            ],
+            [
+              7,
+              -2,
+              18,
+              18,
+              2,
+              21,
+              3
+            ],
+            4
+          ],
+          "output": [
+            0,
+            0,
+            2,
+            2,
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "input": [
+            [
+              [
+                1,
+                7
+              ],
+              [
+                0
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                8,
+                9
+              ],
+              [
+                8
+              ],
+              [
+                2,
+                10
+              ],
+              [
+                2,
+                9
+              ],
+              [
+                0,
+                10
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                5,
+                7
+              ]
+            ],
+            [
+              17,
+              2,
+              21,
+              7,
+              11,
+              14,
+              2,
+              1,
+              18,
+              -3,
+              10
+            ],
+            4
+          ],
+          "output": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "input": [
+            [
+              [
+                9
+              ],
+              [
+                4,
+                11
+              ],
+              [
+                5,
+                13
+              ],
+              [
+                7,
+                14
+              ],
+              [
+                1,
+                8
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                8,
+                13
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                4,
+                6
+              ],
+              [
+                0,
+                10
+              ],
+              [
+                9,
+                12
+              ],
+              [
+                1,
+                12
+              ],
+              [
+                10,
+                11
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                3
+              ]
+            ],
+            [
+              22,
+              14,
+              22,
+              6,
+              5,
+              8,
+              9,
+              14,
+              19,
+              2,
+              22,
+              4,
+              2,
+              22,
+              24
+            ],
+            0
+          ],
+          "output": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-04",
+      "domain": "graph",
+      "out_type": "list",
+      "implementation": {
+        "representation": "local_op_ast",
+        "ast": {
+          "kind": "LOCAL_STENCIL",
+          "op_ref": "anon_op_4"
+        }
+      },
+      "behavioral_traces_small_to_large": [
+        {
+          "input": [
+            [
+              [
+                5
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                1
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                0,
+                3
+              ]
+            ],
+            [
+              20,
+              -3,
+              23,
+              15,
+              15,
+              12
+            ],
+            2
+          ],
+          "output": [
+            20,
+            23,
+            23,
+            15,
+            15,
+            20
+          ]
+        },
+        {
+          "input": [
+            [
+              [
+                8,
+                9
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                7
+              ],
+              [
+                6
+              ],
+              [
+                2
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                3,
+                9
+              ],
+              [
+                0
+              ],
+              [
+                0,
+                7
+              ]
+            ],
+            [
+              22,
+              8,
+              2,
+              6,
+              0,
+              13,
+              8,
+              7,
+              -4,
+              20
+            ],
+            4
+          ],
+          "output": [
+            22,
+            8,
+            13,
+            7,
+            8,
+            13,
+            8,
+            20,
+            22,
+            22
+          ]
+        },
+        {
+          "input": [
+            [
+              [
+                8,
+                11
+              ],
+              [
+                2,
+                9
+              ],
+              [
+                1,
+                8
+              ],
+              [
+                5,
+                7
+              ],
+              [
+                6,
+                10
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                3,
+                10
+              ],
+              [
+                0,
+                2,
+                11
+              ],
+              [
+                1
+              ],
+              [
+                4,
+                7
+              ],
+              [
+                0,
+                8
+              ]
+            ],
+            [
+              25,
+              19,
+              10,
+              8,
+              -1,
+              11,
+              -4,
+              3,
+              0,
+              -5,
+              3,
+              8
+            ],
+            0
+          ],
+          "output": [
+            25,
+            19,
+            19,
+            11,
+            3,
+            11,
+            -1,
+            8,
+            25,
+            19,
+            3,
+            25
+          ]
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-05",
+      "domain": "sequential",
+      "out_type": "list",
+      "implementation": {
+        "representation": "local_op_ast",
+        "ast": {
+          "kind": "LOCAL_STENCIL",
+          "op_ref": "anon_op_5"
+        }
+      },
+      "behavioral_traces_small_to_large": [
+        {
+          "input": [
+            [
+              -5,
+              12,
+              5,
+              9,
+              2
+            ],
+            3
+          ],
+          "output": [
+            -5,
+            12,
+            12,
+            9,
+            9
+          ]
+        },
+        {
+          "input": [
+            [
+              11,
+              8,
+              7,
+              -2,
+              -3,
+              -2,
+              1,
+              -1,
+              -5,
+              1,
+              -6
+            ],
+            4
+          ],
+          "output": [
+            11,
+            11,
+            8,
+            7,
+            -2,
+            -2,
+            1,
+            1,
+            -1,
+            1,
+            1
+          ]
+        },
+        {
+          "input": [
+            [
+              2,
+              -6,
+              7,
+              -8,
+              9,
+              -7,
+              12,
+              0,
+              8,
+              -6,
+              -5,
+              12,
+              10,
+              -3
+            ],
+            3
+          ],
+          "output": [
+            2,
+            2,
+            7,
+            7,
+            9,
+            9,
+            12,
+            12,
+            8,
+            8,
+            -5,
+            12,
+            12,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-06",
+      "domain": "algebraic",
+      "out_type": "list",
+      "implementation": {
+        "representation": "micro_ir_ast",
+        "ast": {
+          "kind": "SEQ_SCAN",
+          "init": "const_0",
+          "step_ast": {
+            "op": "mod",
+            "args": [
+              {
+                "op": "add",
+                "args": [
+                  {
+                    "op": "mul",
+                    "args": [
+                      "acc",
+                      "p"
+                    ]
+                  },
+                  "x"
+                ]
+              },
+              997
+            ]
+          },
+          "emit": "vec",
+          "family_tag": "poly",
+          "step_tag": "horner_997"
+        }
+      },
+      "behavioral_traces_small_to_large": [
+        {
+          "input": [
+            [
+              11,
+              3,
+              2,
+              9,
+              3,
+              -3,
+              -8
+            ],
+            2
+          ],
+          "output": [
+            11,
+            25,
+            52,
+            113,
+            229,
+            455,
+            902
+          ]
+        },
+        {
+          "input": [
+            [
+              -2,
+              9,
+              12,
+              -4,
+              5,
+              12,
+              -1,
+              4,
+              1
+            ],
+            3
+          ],
+          "output": [
+            995,
+            3,
+            21,
+            59,
+            182,
+            558,
+            676,
+            38,
+            115
+          ]
+        },
+        {
+          "input": [
+            [
+              1,
+              12,
+              1,
+              -9,
+              6,
+              0,
+              5,
+              9,
+              1,
+              0,
+              -9,
+              -7,
+              -1
+            ],
+            5
+          ],
+          "output": [
+            1,
+            17,
+            86,
+            421,
+            117,
+            585,
+            936,
+            701,
+            515,
+            581,
+            902,
+            515,
+            580
+          ]
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-07",
+      "domain": "sequential",
+      "out_type": "int",
+      "implementation": {
+        "representation": "micro_ir_ast",
+        "ast": {
+          "kind": "SEQ_SCAN",
+          "init": "const_0",
+          "step_ast": {
+            "op": "if_pos_idx",
+            "args": [
+              {
+                "op": "if_ge",
+                "args": [
+                  "x",
+                  "prev_x",
+                  {
+                    "op": "add",
+                    "args": [
+                      "acc",
+                      1
+                    ]
+                  },
+                  1
+                ]
+              },
+              1
+            ]
+          },
+          "emit": "max_vec",
+          "family_tag": "cond_run",
+          "step_tag": "nondec_run"
+        }
+      },
+      "behavioral_traces_small_to_large": [
+        {
+          "input": [
+            [
+              -8,
+              -5,
+              -4,
+              9,
+              -2
+            ],
+            4
+          ],
+          "output": 4
+        },
+        {
+          "input": [
+            [
+              -4,
+              7,
+              -8,
+              4,
+              -7,
+              -7,
+              8,
+              -1,
+              3,
+              12,
+              -2,
+              11
+            ],
+            4
+          ],
+          "output": 3
+        },
+        {
+          "input": [
+            [
+              -7,
+              -4,
+              -8,
+              -7,
+              8,
+              1,
+              12,
+              7,
+              -5,
+              2,
+              4,
+              6,
+              9,
+              8,
+              -8,
+              9
+            ],
+            5
+          ],
+          "output": 5
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-08",
+      "domain": "graph",
+      "out_type": "list",
+      "implementation": {
+        "representation": "micro_ir_ast",
+        "ast": {
+          "kind": "FIXPOINT_ITER",
+          "init": "node_val",
+          "agg": "nbr_max",
+          "relax": "max_self_agg",
+          "emit": "vec"
+        }
+      },
+      "behavioral_traces_small_to_large": [
+        {
+          "input": [
+            [
+              [
+                2,
+                5
+              ],
+              [
+                4
+              ],
+              [
+                0,
+                6
+              ],
+              [
+                4
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                0
+              ],
+              [
+                2
+              ]
+            ],
+            [
+              12,
+              3,
+              21,
+              15,
+              15,
+              5,
+              0
+            ],
+            5
+          ],
+          "output": [
+            21,
+            15,
+            21,
+            15,
+            15,
+            21,
+            21
+          ]
+        },
+        {
+          "input": [
+            [
+              [
+                4,
+                8
+              ],
+              [
+                3,
+                8
+              ],
+              [
+                5
+              ],
+              [
+                1,
+                8,
+                9
+              ],
+              [
+                0
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                7
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                0,
+                1,
+                3
+              ],
+              [
+                3
+              ]
+            ],
+            [
+              -2,
+              7,
+              8,
+              6,
+              24,
+              20,
+              23,
+              -4,
+              19,
+              16
+            ],
+            9
+          ],
+          "output": [
+            24,
+            24,
+            23,
+            24,
+            24,
+            23,
+            23,
+            23,
+            24,
+            24
+          ]
+        },
+        {
+          "input": [
+            [
+              [
+                4,
+                8
+              ],
+              [
+                3,
+                10
+              ],
+              [
+                8,
+                13
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                7,
+                11
+              ],
+              [
+                9
+              ],
+              [
+                5,
+                12
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                6,
+                10
+              ],
+              [
+                1,
+                9
+              ],
+              [
+                5
+              ],
+              [
+                7,
+                13
+              ],
+              [
+                2,
+                12
+              ]
+            ],
+            [
+              16,
+              10,
+              9,
+              -4,
+              1,
+              19,
+              20,
+              3,
+              1,
+              14,
+              6,
+              -3,
+              -3,
+              25
+            ],
+            6
+          ],
+          "output": [
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            25
+          ]
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-09",
+      "domain": "graph",
+      "out_type": "int",
+      "implementation": {
+        "representation": "micro_ir_ast",
+        "ast": {
+          "kind": "FIXPOINT_ITER",
+          "init": "src_1_else_0",
+          "agg": "nbr_sum",
+          "relax": "max_self_agg",
+          "emit": "count_pos"
+        }
+      },
+      "behavioral_traces_small_to_large": [
+        {
+          "input": [
+            [
+              [
+                3,
+                4
+              ],
+              [
+                5
+              ],
+              [
+                3
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                1,
+                4
+              ]
+            ],
+            [
+              21,
+              6,
+              2,
+              21,
+              7,
+              15
+            ],
+            2
+          ],
+          "output": 6
+        },
+        {
+          "input": [
+            [
+              [
+                5
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                6,
+                7
+              ],
+              [
+                8
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                3,
+                8
+              ],
+              [
+                2,
+                4,
+                7
+              ]
+            ],
+            [
+              2,
+              18,
+              -5,
+              -5,
+              6,
+              9,
+              22,
+              10,
+              7
+            ],
+            4
+          ],
+          "output": 9
+        },
+        {
+          "input": [
+            [
+              [
+                2,
+                12
+              ],
+              [
+                9
+              ],
+              [
+                0,
+                6
+              ],
+              [
+                9,
+                11
+              ],
+              [
+                10,
+                11
+              ],
+              [
+                10
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                6,
+                8
+              ],
+              [
+                7
+              ],
+              [
+                1,
+                3,
+                11
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                3,
+                4,
+                9
+              ],
+              [
+                0
+              ]
+            ],
+            [
+              24,
+              17,
+              23,
+              3,
+              10,
+              3,
+              6,
+              9,
+              1,
+              12,
+              23,
+              1,
+              -2
+            ],
+            5
+          ],
+          "output": 7
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-10",
+      "domain": "algebraic",
+      "out_type": "list",
+      "implementation": {
+        "representation": "local_op_ast",
+        "ast": {
+          "kind": "LOCAL_STENCIL",
+          "op_ref": "anon_op_10"
+        }
+      },
+      "behavioral_traces_small_to_large": [
+        {
+          "input": [
+            [
+              3,
+              7,
+              12,
+              9
+            ],
+            2
+          ],
+          "output": [
+            5,
+            9,
+            14,
+            11
+          ]
+        },
+        {
+          "input": [
+            [
+              -4,
+              -7,
+              -7,
+              1,
+              -5,
+              9,
+              4,
+              0,
+              7
+            ],
+            3
+          ],
+          "output": [
+            -1,
+            -4,
+            -4,
+            4,
+            -2,
+            12,
+            7,
+            3,
+            10
+          ]
+        },
+        {
+          "input": [
+            [
+              -9,
+              2,
+              3,
+              -2,
+              5,
+              -8,
+              2,
+              -7,
+              5,
+              12,
+              12,
+              -8,
+              -8,
+              8,
+              -3
+            ],
+            7
+          ],
+          "output": [
+            -2,
+            9,
+            10,
+            5,
+            12,
+            -1,
+            9,
+            0,
+            12,
+            19,
+            19,
+            -1,
+            -1,
+            15,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-11",
+      "domain": "sequential",
+      "out_type": "list",
+      "implementation": {
+        "representation": "micro_ir_ast",
+        "ast": {
+          "kind": "SEQ_SCAN",
+          "init": "const_0",
+          "step_ast": {
+            "op": "xor",
+            "args": [
+              "acc",
+              "x"
+            ]
+          },
+          "emit": "vec",
+          "family_tag": "accum",
+          "step_tag": "xor"
+        }
+      },
+      "behavioral_traces_small_to_large": [
+        {
+          "input": [
+            [
+              10,
+              2,
+              12,
+              -7,
+              6,
+              12,
+              -4,
+              -7
+            ],
+            5
+          ],
+          "output": [
+            10,
+            8,
+            4,
+            -3,
+            -5,
+            -9,
+            11,
+            -14
+          ]
+        },
+        {
+          "input": [
+            [
+              11,
+              -3,
+              1,
+              5,
+              -4,
+              9,
+              5,
+              1,
+              9,
+              7,
+              2,
+              10,
+              10,
+              6
+            ],
+            5
+          ],
+          "output": [
+            11,
+            -10,
+            -9,
+            -14,
+            14,
+            7,
+            2,
+            3,
+            10,
+            13,
+            15,
+            5,
+            15,
+            9
+          ]
+        },
+        {
+          "input": [
+            [
+              7,
+              -7,
+              7,
+              9,
+              -6,
+              12,
+              -5,
+              1,
+              -5,
+              -1,
+              1,
+              6,
+              3,
+              12,
+              -4,
+              -6,
+              8
+            ],
+            2
+          ],
+          "output": [
+            7,
+            -2,
+            -7,
+            -16,
+            10,
+            6,
+            -3,
+            -4,
+            7,
+            -8,
+            -7,
+            -1,
+            -4,
+            -16,
+            12,
+            -10,
+            -2
+          ]
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-12",
+      "domain": "graph",
+      "out_type": "list",
+      "implementation": {
+        "representation": "micro_ir_ast",
+        "ast": {
+          "kind": "FIXPOINT_ITER",
+          "init": "src_1_else_0",
+          "agg": "nbr_max",
+          "relax": "max_self_agg",
+          "emit": "vec"
+        }
+      },
+      "behavioral_traces_small_to_large": [
+        {
+          "input": [
+            [
+              [
+                1,
+                2
+              ],
+              [
+                0
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                4
+              ],
+              [
+                2,
+                3
+              ]
+            ],
+            [
+              12,
+              8,
+              12,
+              18,
+              -3
+            ],
+            1
+          ],
+          "output": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "input": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                0,
+                9
+              ],
+              [
+                7,
+                8,
+                10
+              ],
+              [
+                0,
+                6
+              ],
+              [
+                6,
+                8
+              ],
+              [
+                10
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                2,
+                8
+              ],
+              [
+                2,
+                4,
+                7
+              ],
+              [
+                1
+              ],
+              [
+                2,
+                5
+              ]
+            ],
+            [
+              -2,
+              12,
+              -4,
+              -2,
+              17,
+              14,
+              23,
+              15,
+              12,
+              15,
+              11
+            ],
+            5
+          ],
+          "output": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "input": [
+            [
+              [
+                4,
+                6
+              ],
+              [
+                5,
+                8
+              ],
+              [
+                7,
+                9
+              ],
+              [
+                10,
+                12
+              ],
+              [
+                0,
+                9
+              ],
+              [
+                1,
+                8
+              ],
+              [
+                0,
+                11
+              ],
+              [
+                2,
+                10
+              ],
+              [
+                1,
+                5,
+                11
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                3,
+                7
+              ],
+              [
+                6,
+                8
+              ],
+              [
+                3
+              ]
+            ],
+            [
+              12,
+              15,
+              23,
+              -1,
+              19,
+              18,
+              3,
+              -2,
+              25,
+              -5,
+              14,
+              25,
+              -5
+            ],
+            12
+          ],
+          "output": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-13",
+      "domain": "algebraic",
+      "out_type": "int",
+      "implementation": {
+        "representation": "micro_ir_ast",
+        "ast": {
+          "kind": "SEQ_SCAN",
+          "init": "const_0",
+          "step_ast": {
+            "op": "add",
+            "args": [
+              "acc",
+              {
+                "op": "mul",
+                "args": [
+                  {
+                    "op": "add",
+                    "args": [
+                      "idx",
+                      1
+                    ]
+                  },
+                  "x"
+                ]
+              }
+            ]
+          },
+          "emit": "last",
+          "family_tag": "poly",
+          "step_tag": "weighted_idx"
+        }
+      },
+      "behavioral_traces_small_to_large": [
+        {
+          "input": [
+            [
+              12,
+              6,
+              4,
+              -9,
+              7,
+              -3,
+              8
+            ],
+            3
+          ],
+          "output": 73
+        },
+        {
+          "input": [
+            [
+              -3,
+              -4,
+              -6,
+              -6,
+              8,
+              -9,
+              7,
+              2,
+              0
+            ],
+            5
+          ],
+          "output": -2
+        },
+        {
+          "input": [
+            [
+              -4,
+              1,
+              -5,
+              -6,
+              2,
+              10,
+              1,
+              -4,
+              12,
+              8,
+              1,
+              6,
+              9,
+              -2
+            ],
+            7
+          ],
+          "output": 364
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-14",
+      "domain": "dynamic",
+      "out_type": "list",
+      "implementation": {
+        "representation": "local_op_ast",
+        "ast": {
+          "kind": "LOCAL_STENCIL",
+          "op_ref": "anon_op_14"
+        }
+      },
+      "behavioral_traces_small_to_large": [
+        {
+          "input": [
+            [
+              -47,
+              -51,
+              -32,
+              -45,
+              2,
+              -8,
+              1
+            ],
+            20
+          ],
+          "output": [
+            0,
+            -4,
+            19,
+            -13,
+            47,
+            -10,
+            9
+          ]
+        },
+        {
+          "input": [
+            [
+              5,
+              -4,
+              15,
+              15,
+              5,
+              8,
+              -4,
+              54,
+              59,
+              51,
+              63,
+              37,
+              57,
+              64,
+              55,
+              46,
+              64
+            ],
+            30
+          ],
+          "output": [
+            0,
+            -9,
+            19,
+            0,
+            -10,
+            3,
+            -12,
+            58,
+            5,
+            -8,
+            12,
+            -26,
+            20,
+            7,
+            -9,
+            -9,
+            18
+          ]
+        },
+        {
+          "input": [
+            [
+              10,
+              16,
+              -13,
+              7,
+              3,
+              -11,
+              1,
+              5,
+              71,
+              68,
+              75,
+              75,
+              71,
+              56,
+              73,
+              67,
+              81,
+              71
+            ],
+            40
+          ],
+          "output": [
+            0,
+            6,
+            -29,
+            20,
+            -4,
+            -14,
+            12,
+            4,
+            66,
+            -3,
+            7,
+            0,
+            -4,
+            -15,
+            17,
+            -6,
+            14,
+            -10
+          ]
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-15",
+      "domain": "algebraic",
+      "out_type": "int",
+      "implementation": {
+        "representation": "micro_ir_ast",
+        "ast": {
+          "kind": "SEQ_SCAN",
+          "init": "const_0",
+          "step_ast": {
+            "op": "if_pos_idx",
+            "args": [
+              {
+                "op": "add",
+                "args": [
+                  "acc",
+                  {
+                    "op": "mul",
+                    "args": [
+                      {
+                        "op": "sub",
+                        "args": [
+                          "x",
+                          "prev_x"
+                        ]
+                      },
+                      {
+                        "op": "sub",
+                        "args": [
+                          "x",
+                          "prev_x"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              "acc"
+            ]
+          },
+          "emit": "last",
+          "family_tag": "poly",
+          "step_tag": "sq_diff_sum"
+        }
+      },
+      "behavioral_traces_small_to_large": [
+        {
+          "input": [
+            [
+              2,
+              -8,
+              -1,
+              1,
+              -2
+            ],
+            5
+          ],
+          "output": 162
+        },
+        {
+          "input": [
+            [
+              4,
+              8,
+              4,
+              -3,
+              6,
+              3,
+              9,
+              12,
+              11,
+              5
+            ],
+            5
+          ],
+          "output": 253
+        },
+        {
+          "input": [
+            [
+              -4,
+              6,
+              11,
+              3,
+              -8,
+              -6,
+              -2,
+              -4,
+              6,
+              8,
+              -5,
+              1,
+              0
+            ],
+            7
+          ],
+          "output": 644
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-16",
+      "domain": "algebraic",
+      "out_type": "int",
+      "implementation": {
+        "representation": "micro_ir_ast",
+        "ast": {
+          "kind": "SEQ_SCAN",
+          "init": "const_1",
+          "step_ast": {
+            "op": "mod",
+            "args": [
+              {
+                "op": "mul",
+                "args": [
+                  "acc",
+                  {
+                    "op": "add",
+                    "args": [
+                      "x",
+                      "p"
+                    ]
+                  }
+                ]
+              },
+              97
+            ]
+          },
+          "emit": "last",
+          "family_tag": "poly",
+          "step_tag": "mod_prod_97"
+        }
+      },
+      "behavioral_traces_small_to_large": [
+        {
+          "input": [
+            [
+              9,
+              0,
+              -2,
+              12,
+              6
+            ],
+            4
+          ],
+          "output": 53
+        },
+        {
+          "input": [
+            [
+              -5,
+              -5,
+              3,
+              5,
+              7,
+              9,
+              -2,
+              -9,
+              -8,
+              -1,
+              11
+            ],
+            4
+          ],
+          "output": 31
+        },
+        {
+          "input": [
+            [
+              3,
+              -8,
+              0,
+              5,
+              6,
+              -6,
+              -4,
+              5,
+              -7,
+              -8,
+              0,
+              7,
+              -6
+            ],
+            5
+          ],
+          "output": 9
+        }
+      ]
+    }
+  ]
+}

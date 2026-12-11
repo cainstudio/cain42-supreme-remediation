@@ -1,0 +1,22 @@
+{
+ "schema": "cain42.reproduction_expected.v1",
+ "package": "CAIN42_SUPREME_REMEDIATION_2026-12-11/INDEPENDENT_REPRODUCTION_PACKAGE",
+ "commands": [
+  {
+   "command": "python3 run_reproduction.py",
+   "expected": {
+    "KSR81R": "15/15 checks passed",
+    "KSR92R_baseline_false_id": 0.009286,
+    "KSR92R_calibrated_false_id": 0.006429,
+    "second_order_verdict": "NO_SECOND_ORDER_GAIN",
+    "v2_provenance": "ALLOW",
+    "v2_scientific": "DENY",
+    "overall": "MATCH"
+   }
+  }
+ ],
+ "notes": [
+  "These are record-level reanalyses, not independent replication.",
+  "A FAIL is as publishable as a PASS."
+ ]
+}

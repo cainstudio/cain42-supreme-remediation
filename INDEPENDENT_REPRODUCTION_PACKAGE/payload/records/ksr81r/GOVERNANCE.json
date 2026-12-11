@@ -1,0 +1,11 @@
+{
+  "schema": "cain42.ksr81r.governance.v1",
+  "entity": "FIRME AI CORPORATION",
+  "team": "Vincent Noriega (founder) and his two co-founders",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "supersedes_preserved": "KSR-81 (OMEGA-000002015, preserved untouched)",
+  "external_novelty": "PENDING",
+  "external_reproduction": "PENDING",
+  "api_spend_usd": 0.0,
+  "api_ceiling_usd": 5.0
+}

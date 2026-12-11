@@ -1,0 +1,118 @@
+{
+ "schema": "cain42.ksr92r.reliability.summary.v1",
+ "experiment_id": "KSR92R-REL-2026-12-11",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "preregistration": {
+  "frozen_at": "2026-12-11T19:02:10Z",
+  "rfc3161_token": "artifacts/PREREGISTRATION.tsr",
+  "rfc3161_genTime": "2026-12-11T19:02:13Z",
+  "tsa": "Sectigo Public Time Stamping Signer R37 (verified with OpenSSL against the OS CA store)",
+  "later_duplicate_token": "artifacts/PREREGISTRATION_cert.tsr genTime 2026-12-11T19:06:16Z (after the run started; not relied on)",
+  "seed_salt": "drand round 6719490 (public at freeze time: the salt was not secret)"
+ },
+ "run": {
+  "wall_seconds": 178.6,
+  "seeds": "5000-5019 (fresh; KSR-92 used different seeds)",
+  "api_usd": 0,
+  "model_calls": 0
+ },
+ "arms": {
+  "FULL_BASELINE": {
+   "n": 1400,
+   "false_ids": 13,
+   "false_id_rate": 0.009286,
+   "wilson95_false_id": [
+    0.005435,
+    0.015822
+   ],
+   "table_fallbacks": 0,
+   "false_negative_table_rate": 0.0,
+   "mechanism_declarations": 1400,
+   "precision": 0.990714,
+   "recall": 0.990714,
+   "penalised_cost": 0.153681
+  },
+  "FULL_CALIBRATED": {
+   "n": 1400,
+   "false_ids": 9,
+   "false_id_rate": 0.006429,
+   "wilson95_false_id": [
+    0.003386,
+    0.012173
+   ],
+   "table_fallbacks": 0,
+   "false_negative_table_rate": 0.0,
+   "mechanism_declarations": 1400,
+   "precision": 0.993571,
+   "recall": 0.993571,
+   "penalised_cost": 0.158418
+  },
+  "TASK_SPECIFIC_FIT": {
+   "n": 1400,
+   "false_ids": 18,
+   "false_id_rate": 0.012857,
+   "wilson95_false_id": [
+    0.008148,
+    0.020232
+   ],
+   "table_fallbacks": 0,
+   "false_negative_table_rate": 0.0,
+   "mechanism_declarations": 1400,
+   "precision": 0.987143,
+   "recall": 0.987143,
+   "penalised_cost": 0.154325
+  }
+ },
+ "mcnemar_calibrated_vs_baseline": {
+  "baseline_false_calibrated_correct": 4,
+  "baseline_correct_calibrated_false": 0,
+  "exact_two_sided_p": 0.125
+ },
+ "cost": {
+  "n": 20,
+  "mean": 0.004737,
+  "sd": 0.007972,
+  "ci95": [
+   0.001006,
+   0.008468
+  ],
+  "p": 0.01555387,
+  "mde80": 0.004994,
+  "sesoi": 0.02,
+  "n_required_80": 2
+ },
+ "family_false_ids_fresh": {
+  "FULL_BASELINE": {
+   "LAT5": 11,
+   "CUB5": 2,
+   "other": 0
+  },
+  "FULL_CALIBRATED": {
+   "LAT5": 9,
+   "CUB5": 0,
+   "other": 0
+  },
+  "TASK_SPECIFIC_FIT": {
+   "BOOL2": 7,
+   "LAT5": 9,
+   "CUB5": 1,
+   "Q7L": 1
+  }
+ },
+ "root_cause": [
+  "False identifications are concentrated in one task family, LAT5 (FULL_BASELINE 11/200 = 5.5%; calibrated 9/200 = 4.5%; historical KSR-92 last-3 table also dominated by LAT5). All other families are at or near 0.",
+  "The stricter survival target removed the CUB5 false IDs but did not fix LAT5: LAT5 is a family-specific identifiability problem (candidates that survive every probe), not a global threshold problem.",
+  "The <=1% gate is a point-estimate gate on n=1400. Its power is low: P(pass | true 1.43%) = 0.10 and P(pass | true 1.0%) = 0.57. The historical 1.43% (20/1400) and the fresh baseline 0.93% (13/1400) are not statistically different (two-proportion z=1.23, p=0.22)."
+ ],
+ "gate_D": "PARTIAL",
+ "gate_D_reason": "The calibrated arm meets the original <=1% criterion on fresh preregistered seeds (0.64%, Wilson 95% upper 1.22%), with cost non-inferior. But the unchanged baseline also passes on these seeds (0.93%), the original failure did not reproduce, and the calibrated-vs-baseline difference is not significant (McNemar 4 vs 0, exact p=0.125). The remediation is not shown to be what fixed the problem, and the Wilson upper bound of every arm exceeds 1%.",
+ "controls_not_run": [
+  "human-designed baseline",
+  "strong statistical baseline",
+  "frozen predecessor",
+  "compute-matched nonrecursive",
+  "randomized control",
+  "ablations"
+ ],
+ "next_hypothesis": "Preregister a LAT5-targeted discriminating-probe or abstention mechanism, with the gate stated as a Wilson upper bound and n chosen for >=80% power to separate 1.43% from 0.5%."
+}

@@ -1,0 +1,141 @@
+{
+ "schema": "cain42.deliverables_index.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "package": "CAIN42_SUPREME_REMEDIATION_2026-12-11",
+ "deliverables": [
+  {
+   "n": 1,
+   "name": "Supreme remediation report",
+   "path": "SUPREME_REMEDIATION_REPORT.md",
+   "exists": true
+  },
+  {
+   "n": 2,
+   "name": "Canonical evidence registry",
+   "path": "CANONICAL_EVIDENCE_RECONCILIATION.json",
+   "exists": true
+  },
+  {
+   "n": 3,
+   "name": "Historical failure register",
+   "path": "HISTORICAL_FAILURE_REGISTER.json",
+   "exists": true
+  },
+  {
+   "n": 4,
+   "name": "Security root-cause analysis",
+   "path": "SECURITY_ROOT_CAUSE_ANALYSIS.md",
+   "exists": true
+  },
+  {
+   "n": 5,
+   "name": "Fail-closed verifier V2",
+   "path": "FAIL_CLOSED_VERIFIER_V2/verify_v2.py",
+   "exists": true
+  },
+  {
+   "n": 6,
+   "name": "Adversarial forgery suite",
+   "path": "ADVERSARIAL_FORGERY_TEST_SUITE/attack_suite.py",
+   "exists": true
+  },
+  {
+   "n": 7,
+   "name": "Cryptographic trust registry",
+   "path": "TRUST_ROOT_AND_KEY_REGISTRY/TRUST_ROOT.json",
+   "exists": true
+  },
+  {
+   "n": 8,
+   "name": "Reliability remediation",
+   "path": "KSR92_RELIABILITY_REMEDIATION/artifacts/RESULTS.json",
+   "exists": true
+  },
+  {
+   "n": 9,
+   "name": "RSI preregistration",
+   "path": "SECOND_ORDER_RSI/artifacts/PREREGISTRATION.json",
+   "exists": true
+  },
+  {
+   "n": 10,
+   "name": "Compute-matched experiments",
+   "path": "COMPUTE_MATCHED_EXPERIMENT/",
+   "exists": true
+  },
+  {
+   "n": 11,
+   "name": "Invention and failure-memory engine",
+   "path": "INVENTION_AND_FAILURE_MEMORY_ENGINE/",
+   "exists": true
+  },
+  {
+   "n": 12,
+   "name": "Cross-domain benchmark",
+   "path": "CROSS_DOMAIN_TRANSFER_BENCHMARK/",
+   "exists": true
+  },
+  {
+   "n": 13,
+   "name": "Independent reproduction package",
+   "path": "INDEPENDENT_REPRODUCTION_PACKAGE/",
+   "exists": true
+  },
+  {
+   "n": 14,
+   "name": "External review register",
+   "path": "EXTERNAL_REVIEW_REGISTER.json",
+   "exists": true
+  },
+  {
+   "n": 15,
+   "name": "Cross-surface consistency report",
+   "path": "CROSS_SURFACE_CONSISTENCY_REPORT.json",
+   "exists": true
+  },
+  {
+   "n": 16,
+   "name": "Complete verification logs",
+   "path": "FULL_TEST_AND_VERIFICATION_LOGS/",
+   "exists": true
+  },
+  {
+   "n": 17,
+   "name": "Deployment and rollback report",
+   "path": "DEPLOYMENT_AND_ROLLBACK_REPORT.md",
+   "exists": true
+  },
+  {
+   "n": 18,
+   "name": "SHA-256 fingerprints",
+   "path": "SHA256SUMS.txt",
+   "exists": true
+  },
+  {
+   "n": 19,
+   "name": "Merkle manifest",
+   "path": "MERKLE_MANIFEST.json",
+   "exists": true
+  },
+  {
+   "n": 20,
+   "name": "Final OMEGA seal record (local remediation seal)",
+   "path": "FINAL_OMEGA_SEAL_RECORD.json",
+   "exists": true
+  },
+  {
+   "n": 21,
+   "name": "Public scientific disclosure",
+   "path": "PUBLIC_SCIENTIFIC_DISCLOSURE.md",
+   "exists": true
+  },
+  {
+   "n": 22,
+   "name": "Executive report",
+   "path": "FINAL_EXECUTIVE_REPORT.md",
+   "exists": true
+  }
+ ],
+ "count_present": 22,
+ "count_total": 22
+}

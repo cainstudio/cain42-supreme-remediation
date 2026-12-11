@@ -1,0 +1,24 @@
+{
+ "schema": "cain42.trust_root.v2",
+ "issued_at": "2026-12-11T19:12:53Z",
+ "expires_at": "2027-12-11T00:00:00Z",
+ "allowed_experiments": [
+  "KSR92R-REL-2026-12-11"
+ ],
+ "key_registry_sha256": "1a3be7fff6ea93510875483731ce8477f1c13b0c99bc8bcb0b000b60ad929380",
+ "root_key_id": "cain42/root/2026-12",
+ "root_sha256_fingerprint": "afbc3a5fe16fb65e1cfce58c669bb0efde65ad2a986b6b896ee005280e4127e2",
+ "external_pinning": false,
+ "external_pinning_note": "No unaffiliated party has published this root fingerprint. A reviewer should record the fingerprint they observe from at least two channels.",
+ "rfc3161": {
+  "enabled": true,
+  "require_external_tsa": true,
+  "chain_file": "TSA_CHAIN.pem",
+  "chain_sha256": "d04316d522f64fe2b41570823d49e0d21adeb824dc7459420fe4a94e8da885c0",
+  "allowed_tsa_names": [
+   "Sectigo Public Time Stamping Signer"
+  ],
+  "anchor": "operating-system CA store (USERTrust RSA root), not supplied by CAIN"
+ },
+ "root_signature_b64": "8IB0zTzUJyrn22LGuKJcondHJatYF6c41drZOJALAdcIHnNfTRz07R2c1rgBBHhmVyw7jYVigH5siwAuxru1Cg=="
+}

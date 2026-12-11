@@ -1,0 +1,11 @@
+{
+ "bundle": "SECOND_ORDER_RSI/V2_BUNDLE",
+ "bundle_merkle_root": "78b629b31f505a8dd01eefb52cb4eb71229ad0383ca426b29055f49621daa4e3",
+ "trust_root": "SECOND_ORDER_RSI/V2_TRUST_ROOT",
+ "provenance_mode": "ALLOW",
+ "artifact_mode": "DENY (no downgrade)",
+ "scientific_mode": "DENY (effect below SESOI and no independent replication)",
+ "prereg_rfc3161_genTime": "2026-12-11T19:08:59Z",
+ "run_rfc3161_genTime": "2026-12-11T19:13:37Z",
+ "note": "Real RFC3161 tokens from Sectigo; verified offline against the OS CA store. Same-team experiment, not independent replication."
+}

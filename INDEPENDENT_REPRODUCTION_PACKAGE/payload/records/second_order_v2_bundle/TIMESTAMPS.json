@@ -1,0 +1,24 @@
+{
+ "tokens": [
+  {
+   "kind": "prereg",
+   "format": "rfc3161",
+   "token_file": "payload/timestamps/prereg.tsr",
+   "payload_file": "PREREGISTRATION.json",
+   "payload_sha256": "a55e5a77aadba89def65d2fc1e8fc873452817ddcade5e087e64499a8ec77a5d",
+   "time": "2026-12-11T19:08:59Z",
+   "experiment_id": "KSR81R-SO-2026-12-11",
+   "tsa": "Sectigo"
+  },
+  {
+   "kind": "run",
+   "format": "rfc3161",
+   "token_file": "payload/timestamps/run.tsr",
+   "payload_file": "RUN_RECORD.json",
+   "payload_sha256": "3ae25ad328ec5a16f73cfe3112085f4ac8003bbfc89562d22173202ff25a194a",
+   "time": "2026-12-11T19:13:37Z",
+   "experiment_id": "KSR81R-SO-2026-12-11",
+   "tsa": "Sectigo"
+  }
+ ]
+}

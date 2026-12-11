@@ -1,0 +1,219 @@
+{
+ "schema": "cain42.ksr81r.second_order.results.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "experiment_id": "KSR81R-SO-2026-12-11",
+ "n_seeds": 20,
+ "primary": {
+  "contrast": "FULL_RECURSIVE_META - FROZEN_META_3X",
+  "n": 20,
+  "mean": 0.046667,
+  "sd": 0.109971,
+  "se": 0.02459,
+  "t": 1.8978,
+  "p_two_sided": 0.07302674,
+  "p_one_sided": 0.03651337,
+  "ci95": [
+   -0.004801,
+   0.098134
+  ],
+  "sesoi": 0.05,
+  "compute_ratio_control_over_full": 1.0112,
+  "compute_matched": true,
+  "verdict": "NO_SECOND_ORDER_GAIN"
+ },
+ "secondary": [
+  {
+   "n": 20,
+   "mean": 0.018333,
+   "sd": 0.103435,
+   "se": 0.023129,
+   "t": 0.7927,
+   "p_two_sided": 0.43776086,
+   "p_one_sided": 0.21888043,
+   "ci95": [
+    -0.030075,
+    0.066742
+   ],
+   "id": "SO-2",
+   "contrast": "FULL_RECURSIVE_META - FROZEN_META_4X",
+   "metric": "final_all_solve_rate",
+   "p_holm": 1
+  },
+  {
+   "n": 20,
+   "mean": -0.086667,
+   "sd": 0.093283,
+   "se": 0.020859,
+   "t": -4.1549,
+   "p_two_sided": 0.00053789,
+   "p_one_sided": 0.99973106,
+   "ci95": [
+    -0.130324,
+    -0.043009
+   ],
+   "id": "SO-3",
+   "contrast": "FULL_RECURSIVE_META - HUMAN_DESIGNED_META_3X",
+   "metric": "final_all_solve_rate",
+   "p_holm": 0.00430312
+  },
+  {
+   "n": 20,
+   "mean": 0.008333,
+   "sd": 0.104224,
+   "se": 0.023305,
+   "t": 0.3576,
+   "p_two_sided": 0.72460255,
+   "p_one_sided": 0.36230127,
+   "ci95": [
+    -0.040444,
+    0.057111
+   ],
+   "id": "SO-4",
+   "contrast": "FULL_RECURSIVE_META - SINGLE_GENERATION_10X",
+   "metric": "final_all_solve_rate",
+   "p_holm": 1
+  },
+  {
+   "n": 20,
+   "mean": 0.05,
+   "sd": 0.119697,
+   "se": 0.026765,
+   "t": 1.8681,
+   "p_two_sided": 0.07724951,
+   "p_one_sided": 0.03862475,
+   "ci95": [
+    -0.006019,
+    0.106019
+   ],
+   "id": "SO-5",
+   "contrast": "FULL_RECURSIVE_META - RESET_META_3X",
+   "metric": "final_all_solve_rate",
+   "p_holm": 0.38624755
+  },
+  {
+   "n": 20,
+   "mean": -0.003333,
+   "sd": 0.078658,
+   "se": 0.017589,
+   "t": -0.1895,
+   "p_two_sided": 0.85169728,
+   "p_one_sided": 0.57415136,
+   "ci95": [
+    -0.040146,
+    0.033479
+   ],
+   "id": "SO-6",
+   "contrast": "FULL_RECURSIVE_META - RANDOM_META_CHANGE_3X",
+   "metric": "final_all_solve_rate",
+   "p_holm": 1
+  },
+  {
+   "n": 20,
+   "mean": -0.055,
+   "sd": 0.112012,
+   "se": 0.025047,
+   "t": -2.1959,
+   "p_two_sided": 0.04071661,
+   "p_one_sided": 0.97964169,
+   "ci95": [
+    -0.107423,
+    -0.002577
+   ],
+   "id": "SO-7",
+   "contrast": "FULL_RECURSIVE_META - NO_FAILURE_DIAGNOSIS_3X",
+   "metric": "final_all_solve_rate",
+   "p_holm": 0.24429966
+  },
+  {
+   "n": 20,
+   "mean": -0.065,
+   "sd": 0.094575,
+   "se": 0.021148,
+   "t": -3.0736,
+   "p_two_sided": 0.00625169,
+   "p_one_sided": 0.99687416,
+   "ci95": [
+    -0.109262,
+    -0.020738
+   ],
+   "id": "SO-8",
+   "contrast": "FULL_RECURSIVE_META - NO_FAILURE_MEMORY_3X",
+   "metric": "final_all_solve_rate",
+   "p_holm": 0.04376183
+  },
+  {
+   "n": 20,
+   "mean": 0.05,
+   "sd": 0.15728,
+   "se": 0.035169,
+   "t": 1.4217,
+   "p_two_sided": 0.17131651,
+   "p_one_sided": 0.08565825,
+   "ci95": [
+    -0.023608,
+    0.123608
+   ],
+   "id": "SO-9",
+   "contrast": "FULL - FROZEN_META_3X",
+   "metric": "transfer_dynamic_rate",
+   "p_holm": 0.68526604
+  }
+ ],
+ "arms": {
+  "FULL_RECURSIVE_META": {
+   "final_all_solve_rate": 0.743333,
+   "transfer_dynamic_rate": 0.58,
+   "eval_ops_total": 26903.2
+  },
+  "FROZEN_META": {
+   "final_all_solve_rate": 0.491667,
+   "transfer_dynamic_rate": 0.34,
+   "eval_ops_total": 13351.5
+  },
+  "FROZEN_META_3X": {
+   "final_all_solve_rate": 0.696667,
+   "transfer_dynamic_rate": 0.53,
+   "eval_ops_total": 27204.4
+  },
+  "FROZEN_META_4X": {
+   "final_all_solve_rate": 0.725,
+   "transfer_dynamic_rate": 0.58,
+   "eval_ops_total": 32646.9
+  },
+  "HUMAN_DESIGNED_META_3X": {
+   "final_all_solve_rate": 0.83,
+   "transfer_dynamic_rate": 0.73,
+   "eval_ops_total": 9785.9
+  },
+  "SINGLE_GENERATION_10X": {
+   "final_all_solve_rate": 0.735,
+   "transfer_dynamic_rate": 0.715,
+   "eval_ops_total": 15233.7
+  },
+  "RESET_META_3X": {
+   "final_all_solve_rate": 0.693333,
+   "transfer_dynamic_rate": 0.57,
+   "eval_ops_total": 71415.6
+  },
+  "RANDOM_META_CHANGE_3X": {
+   "final_all_solve_rate": 0.746667,
+   "transfer_dynamic_rate": 0.56,
+   "eval_ops_total": 23356.2
+  },
+  "NO_FAILURE_DIAGNOSIS_3X": {
+   "final_all_solve_rate": 0.798333,
+   "transfer_dynamic_rate": 0.67,
+   "eval_ops_total": 58559.7
+  },
+  "NO_FAILURE_MEMORY_3X": {
+   "final_all_solve_rate": 0.808333,
+   "transfer_dynamic_rate": 0.705,
+   "eval_ops_total": 49248.8
+  }
+ },
+ "compute": {
+  "rule": "primary control must have mean total eval_ops within 0.90x-1.10x of FULL; all controls receive at least the same per-task budget as FULL; actual ops are reported",
+  "ratio": 1.0112,
+  "matched": true
+ }
+}

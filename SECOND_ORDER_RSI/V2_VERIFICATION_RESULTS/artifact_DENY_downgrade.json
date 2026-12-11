@@ -1,0 +1,307 @@
+{
+ "schema": "cain42.fail_closed_verifier.v2.result",
+ "domain": "cain42.evidence.v2",
+ "mode": "artifact",
+ "verdict": "DENY",
+ "stages": {
+  "trust_root_loaded": {
+   "ok": true,
+   "detail": "2 keys",
+   "required": true
+  },
+  "no_symlinks": {
+   "ok": true,
+   "detail": "[]",
+   "required": true
+  },
+  "required:MANIFEST.json": {
+   "ok": true,
+   "detail": "MANIFEST.json",
+   "required": true
+  },
+  "required:MERKLE_ROOT.txt": {
+   "ok": true,
+   "detail": "MERKLE_ROOT.txt",
+   "required": true
+  },
+  "required:INDEX.json": {
+   "ok": true,
+   "detail": "INDEX.json",
+   "required": true
+  },
+  "required:SIGNATURES.json": {
+   "ok": true,
+   "detail": "SIGNATURES.json",
+   "required": true
+  },
+  "required:PREREGISTRATION.json": {
+   "ok": true,
+   "detail": "PREREGISTRATION.json",
+   "required": true
+  },
+  "required:RUN_RECORD.json": {
+   "ok": true,
+   "detail": "RUN_RECORD.json",
+   "required": true
+  },
+  "required:OMEGA_SEAL.json": {
+   "ok": true,
+   "detail": "OMEGA_SEAL.json",
+   "required": true
+  },
+  "manifest_wellformed": {
+   "ok": true,
+   "detail": "files[]",
+   "required": true
+  },
+  "manifest_no_duplicates": {
+   "ok": true,
+   "detail": "7",
+   "required": true
+  },
+  "manifest_no_traversal": {
+   "ok": true,
+   "detail": "['PREREGISTRATION.json', 'RECOMPUTE.json', 'RUN_RECORD.json', 'payload/paired_scores.json', 'payload/statistics.json', 'payload/timestamps/prereg.tsr', 'payload/timestamps/run.tsr']",
+   "required": true
+  },
+  "listed_files_present": {
+   "ok": true,
+   "detail": "[]",
+   "required": true
+  },
+  "listed_hashes_match": {
+   "ok": true,
+   "detail": "[]",
+   "required": true
+  },
+  "no_unlisted_payload": {
+   "ok": true,
+   "detail": "[]",
+   "required": true
+  },
+  "no_unexpected_top_level": {
+   "ok": true,
+   "detail": "[]",
+   "required": true
+  },
+  "merkle_root_canonical": {
+   "ok": true,
+   "detail": "MERKLE_ROOT.txt must be exactly the lowercase hex root, optionally one newline",
+   "required": true
+  },
+  "merkle_root_matches": {
+   "ok": true,
+   "detail": "computed=78b629b31f505a8dd01eefb52cb4eb71229ad0383ca426b29055f49621daa4e3 claimed=78b629b31f505a8dd01eefb52cb4eb71229ad0383ca426b29055f49621daa4e3",
+   "required": true
+  },
+  "envelope_object:SIGNATURES.json": {
+   "ok": true,
+   "detail": "dict",
+   "required": true
+  },
+  "envelope_fields:SIGNATURES.json": {
+   "ok": true,
+   "detail": "[]",
+   "required": true
+  },
+  "envelope_object:TIMESTAMPS.json": {
+   "ok": true,
+   "detail": "dict",
+   "required": true
+  },
+  "envelope_fields:TIMESTAMPS.json": {
+   "ok": true,
+   "detail": "[]",
+   "required": true
+  },
+  "envelope_object:OMEGA_SEAL.json": {
+   "ok": true,
+   "detail": "dict",
+   "required": true
+  },
+  "envelope_fields:OMEGA_SEAL.json": {
+   "ok": true,
+   "detail": "[]",
+   "required": true
+  },
+  "index_merkle_matches": {
+   "ok": true,
+   "detail": "index=78b629b31f505a8dd01eefb52cb4eb71229ad0383ca426b29055f49621daa4e3",
+   "required": true
+  },
+  "index_manifest_sha256": {
+   "ok": true,
+   "detail": "index must bind the manifest bytes",
+   "required": true
+  },
+  "index_files_exact": {
+   "ok": true,
+   "detail": "index files vs manifest",
+   "required": true
+  },
+  "no_mode_downgrade": {
+   "ok": false,
+   "detail": "requested=artifact required=provenance",
+   "required": true
+  },
+  "experiment_allowed": {
+   "ok": true,
+   "detail": "'KSR81R-SO-2026-12-11'",
+   "required": true
+  },
+  "signatures_schema": {
+   "ok": true,
+   "detail": "'cain42.signatures.v2'",
+   "required": true
+  },
+  "signature_fields_exact": {
+   "ok": true,
+   "detail": "each signature must have exactly key_id, role, payload, signature_b64",
+   "required": true
+  },
+  "signature_present": {
+   "ok": true,
+   "detail": "1 signature(s)",
+   "required": true
+  },
+  "key_known:publisher/second-order": {
+   "ok": true,
+   "detail": "key must be in the external registry",
+   "required": true
+  },
+  "key_usable:publisher/second-order": {
+   "ok": true,
+   "detail": "",
+   "required": true
+  },
+  "signature_valid:publisher/second-order": {
+   "ok": true,
+   "detail": "signature valid",
+   "required": true
+  },
+  "publisher_signature": {
+   "ok": true,
+   "detail": "at least one valid publisher signature",
+   "required": true
+  },
+  "seal_root_matches": {
+   "ok": true,
+   "detail": "seal root",
+   "required": true
+  },
+  "seal_verdict_allowed": {
+   "ok": true,
+   "detail": "verdict=ALLOWED authorizes=True",
+   "required": true
+  },
+  "seal_signer_known": {
+   "ok": true,
+   "detail": "'seal/second-order'",
+   "required": true
+  },
+  "seal_signature_valid": {
+   "ok": true,
+   "detail": "signature valid",
+   "required": true
+  },
+  "seal_signer_authorised": {
+   "ok": true,
+   "detail": "['seal_signer']",
+   "required": true
+  },
+  "prereg_experiment_matches": {
+   "ok": true,
+   "detail": "prereg id",
+   "required": true
+  },
+  "run_experiment_matches": {
+   "ok": true,
+   "detail": "run id",
+   "required": true
+  },
+  "prereg_time_present": {
+   "ok": true,
+   "detail": "2026-12-11T19:08:59Z",
+   "required": true
+  },
+  "run_time_present": {
+   "ok": true,
+   "detail": "2026-12-11T19:09:05Z..2026-12-11T19:13:37Z",
+   "required": true
+  },
+  "prereg_before_run": {
+   "ok": true,
+   "detail": "2026-12-11T19:08:59Z < 2026-12-11T19:09:05Z",
+   "required": true
+  },
+  "run_raw_hash_bound": {
+   "ok": true,
+   "detail": "raw hash",
+   "required": true
+  },
+  "run_stats_hash_bound": {
+   "ok": true,
+   "detail": "stats hash",
+   "required": true
+  },
+  "timestamp_prereg_present": {
+   "ok": true,
+   "detail": "['prereg', 'run']",
+   "required": true
+  },
+  "timestamp_run_present": {
+   "ok": true,
+   "detail": "['prereg', 'run']",
+   "required": true
+  },
+  "rfc3161_valid:prereg": {
+   "ok": true,
+   "detail": "RFC 3161 OK genTime=2026-12-11T19:08:59Z",
+   "required": true
+  },
+  "rfc3161_tsa_allowed:prereg": {
+   "ok": true,
+   "detail": "trust root enables RFC 3161",
+   "required": true
+  },
+  "rfc3161_time_declared:prereg": {
+   "ok": true,
+   "detail": "2026-12-11T19:08:59Z vs 2026-12-11T19:08:59Z",
+   "required": true
+  },
+  "rfc3161_valid:run": {
+   "ok": true,
+   "detail": "RFC 3161 OK genTime=2026-12-11T19:13:37Z",
+   "required": true
+  },
+  "rfc3161_tsa_allowed:run": {
+   "ok": true,
+   "detail": "trust root enables RFC 3161",
+   "required": true
+  },
+  "rfc3161_time_declared:run": {
+   "ok": true,
+   "detail": "2026-12-11T19:13:37Z vs 2026-12-11T19:13:37Z",
+   "required": true
+  },
+  "timestamp_prereg_binds_prereg": {
+   "ok": true,
+   "detail": "prereg timestamp payload",
+   "required": true
+  },
+  "timestamp_run_binds_run": {
+   "ok": true,
+   "detail": "run timestamp payload",
+   "required": true
+  },
+  "timestamp_order": {
+   "ok": true,
+   "detail": "2026-12-11T19:08:59Z < 2026-12-11T19:13:37Z",
+   "required": true
+  }
+ },
+ "reasons": [
+  "no_mode_downgrade: requested=artifact required=provenance"
+ ],
+ "notice": "ALLOW means the requested evidence class passed under the supplied external trust root. It is not scientific truth, and a scientific ALLOW additionally requires an independent replicator."
+}

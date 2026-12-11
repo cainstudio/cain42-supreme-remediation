@@ -1,0 +1,167 @@
+{
+ "schema": "cain42.ksr81r.second_order.preregistration.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "experiment_id": "KSR81R-SO-2026-12-11",
+ "frozen_at": "2026-12-11T19:08:59Z",
+ "question": "Does the recursive meta-improver beat the strongest fair control, a frozen improver that keeps its library and receives matched compute, by the preregistered SESOI on fresh seeds?",
+ "prior_evidence": [
+  "KSR-81R (P7/P8/P13 controls reset library)",
+  "KSR-143R phase 2b (40 fresh seeds, +0.0433 at 1.001x compute, below SESOI)"
+ ],
+ "primary": {
+  "id": "SO-1",
+  "contrast": "FULL_RECURSIVE_META - FROZEN_META_3X",
+  "metric": "final_all_solve_rate",
+  "test": "paired t, one-sided",
+  "sesoi": 0.05,
+  "alpha": 0.05,
+  "direction": "FULL > control"
+ },
+ "secondary": [
+  {
+   "id": "SO-2",
+   "contrast": "FULL_RECURSIVE_META - FROZEN_META_4X",
+   "test": "paired t, two-sided"
+  },
+  {
+   "id": "SO-3",
+   "contrast": "FULL_RECURSIVE_META - HUMAN_DESIGNED_META_3X",
+   "test": "paired t, two-sided"
+  },
+  {
+   "id": "SO-4",
+   "contrast": "FULL_RECURSIVE_META - SINGLE_GENERATION_10X",
+   "test": "paired t, two-sided"
+  },
+  {
+   "id": "SO-5",
+   "contrast": "FULL_RECURSIVE_META - RESET_META_3X",
+   "test": "paired t, two-sided"
+  },
+  {
+   "id": "SO-6",
+   "contrast": "FULL_RECURSIVE_META - RANDOM_META_CHANGE_3X",
+   "test": "paired t, two-sided"
+  },
+  {
+   "id": "SO-7",
+   "contrast": "FULL_RECURSIVE_META - NO_FAILURE_DIAGNOSIS_3X",
+   "test": "paired t, two-sided"
+  },
+  {
+   "id": "SO-8",
+   "contrast": "FULL_RECURSIVE_META - NO_FAILURE_MEMORY_3X",
+   "test": "paired t, two-sided"
+  },
+  {
+   "id": "SO-9",
+   "metric": "transfer_dynamic_rate",
+   "contrast": "FULL - FROZEN_META_3X",
+   "test": "paired t, two-sided"
+  }
+ ],
+ "arms": {
+  "FULL_RECURSIVE_META": {
+   "engine_arm": "FULL_RECURSIVE_META",
+   "budget_multiplier": 1,
+   "generations": 10
+  },
+  "FROZEN_META": {
+   "engine_arm": "FROZEN_META",
+   "budget_multiplier": 1,
+   "generations": 10
+  },
+  "FROZEN_META_3X": {
+   "engine_arm": "FROZEN_META",
+   "budget_multiplier": 3,
+   "generations": 10
+  },
+  "FROZEN_META_4X": {
+   "engine_arm": "FROZEN_META",
+   "budget_multiplier": 4,
+   "generations": 10
+  },
+  "HUMAN_DESIGNED_META_3X": {
+   "engine_arm": "HUMAN_DESIGNED_META",
+   "budget_multiplier": 3,
+   "generations": 10
+  },
+  "SINGLE_GENERATION_10X": {
+   "engine_arm": "FULL_RECURSIVE_META",
+   "budget_multiplier": 10,
+   "generations": 1
+  },
+  "RESET_META_3X": {
+   "engine_arm": "RESET_META",
+   "budget_multiplier": 3,
+   "generations": 10
+  },
+  "RANDOM_META_CHANGE_3X": {
+   "engine_arm": "RANDOM_META_CHANGE",
+   "budget_multiplier": 3,
+   "generations": 10
+  },
+  "NO_FAILURE_DIAGNOSIS_3X": {
+   "engine_arm": "NO_FAILURE_DIAGNOSIS",
+   "budget_multiplier": 3,
+   "generations": 10
+  },
+  "NO_FAILURE_MEMORY_3X": {
+   "engine_arm": "NO_FAILURE_MEMORY",
+   "budget_multiplier": 3,
+   "generations": 10
+  }
+ },
+ "seeds": [
+  143990,
+  116864,
+  105472,
+  167406,
+  140735,
+  113888,
+  147789,
+  136665,
+  161470,
+  148970,
+  114630,
+  118329,
+  121635,
+  166492,
+  185075,
+  158244,
+  169450,
+  158191,
+  122221,
+  151934
+ ],
+ "seed_derivation": "SHA256(drand_randomness || counter)[:4] mod 90000 + 100000; first 20 unique",
+ "drand": {
+  "round": 6719503,
+  "randomness": "2886a1339844e67db1507d0f67010094787f1b097b258bbe21cec2c55904b869",
+  "signature": "8f021e52ac9f31dbfbbf8df0253abdab07222dce0310e524d8922790ffb6d90fc626cac011f1bd4001dda16cd83040c30449a44897e2ada2016562f6b5cdec31e3b700305543045a07992a14a24ab8085964f717adf754a7803e8b250b68c87b",
+  "previous_signature": "8c225b045349c621c417219be95da1d9d3b27e7b8f719a6ce320cd3dd60bd5889ee61388f1349ce1c81c939dd233071117f95874c7dbe899c4052a0bfadc36af80c0b14fa028500053822a9ca58ab54dfd9cc35d9d8b9b1f8216a17fb212e850"
+ },
+ "n_seeds": 20,
+ "generations": 10,
+ "power": {
+  "assumed_sd_diff": 0.07,
+  "n": 20,
+  "mde80_approx": 0.0439
+ },
+ "compute_rule": "primary control must have mean total eval_ops within 0.90x-1.10x of FULL; all controls receive at least the same per-task budget as FULL; actual ops are reported",
+ "stopping_rule": "exactly one run; no optional stopping; no arm added after results",
+ "exclusion_rule": "none; every seed and arm is analysed",
+ "null_rule": "if mean diff < SESOI or one-sided p >= alpha -> NO_SECOND_ORDER_GAIN",
+ "multiplicity": "one primary; secondaries are exploratory and Holm-corrected as a separate family",
+ "transfer_rule": "dynamic-domain rate reported as secondary, not a substitute for the primary",
+ "engine_sha256": {
+  "cain/ksr81r/engine.py": "662e47251bbc8988cb04d7056ba22ec414633a2c00fac4874d532efd5a6c3113",
+  "cain/ksr81r/meta.py": "a4c2b4ef3b64c07977ed68863ad66526555f256a3c66c4839eeb5499af644522",
+  "cain/ksr81r/diagnosis.py": "5062323edd20850a1ce50f4162ac4b8e0a77da5d4416f6fc65ecbb8686477179",
+  "cain/ksr81r/micro_ir.py": "f370e65275bd5c8516fc0c433ef584a4ed846ed2954c132857c8fecdc2e3efa0",
+  "cain/ksr81r/domains.py": "043b0ac2ff78c022bb8c986414aa1d4ec28503b56e84a4f5d4cb88abe8f71d35"
+ },
+ "salt": "drand:2886a1339844e67db1507d0f67010094787f1b097b258bbe21cec2c55904b869",
+ "model_calls": 0,
+ "api_budget_usd": 0
+}
