@@ -83,3 +83,10 @@ The correct public sentence is:
 
 **No authorization → no execution. No evidence → no claim. No fair control → no
 RSI claim. No independent replication → no independent validation.**
+
+## Publication status
+
+- GitHub: https://github.com/cainstudio/cain42-supreme-remediation (initial commit `bf1e0d7d…`)
+- Hugging Face: https://huggingface.co/spaces/vicentenoriega/CAIN-42/tree/main/supreme-remediation (initial commit `801071f2…`)
+- Live: https://cainstudio.online/supreme-remediation-2026-12-11.html · https://mcpgate.online/supreme-remediation-2026-12-11.html · https://clawx.click/supreme-remediation-2026-12-11.html (HTTP 200)
+- Observatory and Cockpit banners: HTTP 200, present.

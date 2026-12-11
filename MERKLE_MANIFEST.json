@@ -2,9 +2,9 @@
  "schema": "cain42.remediation.merkle_manifest.v1",
  "package": "CAIN42_SUPREME_REMEDIATION_2026-12-11",
  "merkle_scheme": "domain-separated binary: leaf=SHA256(0x00||canonical(entry)), node=SHA256(0x01||L||R), odd duplicated",
- "file_count": 283,
- "total_bytes": 12858197,
- "merkle_root": "c701fdf1433c87331580af294428e7700319c1a4b5c1d88a18f6de2ca1d68904",
+ "file_count": 284,
+ "total_bytes": 12861670,
+ "merkle_root": "ac7836c0335b054942d03b0fa0454179b887d4ea7b88828c10ce8e5d29753cce",
  "excluded": [
   "FINAL_OMEGA_SEAL_RECORD.json",
   "FULL_TEST_AND_VERIFICATION_LOGS/FINAL/package_integrity.log",
@@ -195,8 +195,8 @@
   },
   {
    "path": "FINAL_EXECUTIVE_REPORT.md",
-   "sha256": "281253ed3d259164924743e71d7e962745922745fb45d22eb0e2e93f0fff0622",
-   "bytes": 3976
+   "sha256": "8457eed9618bdbb20953e31f80778e205b88a0a6be2450604aacb23206ef485c",
+   "bytes": 4484
   },
   {
    "path": "FIX_SURFACES.py",
@@ -1219,9 +1219,14 @@
    "bytes": 7127
   },
   {
+   "path": "PUBLICATION_LOG.json",
+   "sha256": "2165531497ce949d593d9f0b17bbd98fb194e283da680c5bb27c161dbe82e84c",
+   "bytes": 1949
+  },
+  {
    "path": "PUBLIC_SCIENTIFIC_DISCLOSURE.md",
-   "sha256": "a5b4deee674f619c8e9e029f2e0bf1ce855a55ef162a1439940d929f524be785",
-   "bytes": 8201
+   "sha256": "9b3cc3de32d0e08f7ede1306841ad0474d70d53a78cb8ceed6825b3906bbfdc4",
+   "bytes": 8709
   },
   {
    "path": "README.md",
@@ -1390,8 +1395,8 @@
   },
   {
    "path": "SUPREME_REMEDIATION_REPORT.md",
-   "sha256": "6d3e074a3fee0692bd3240554f5a4390d779893a26b76f13fbf0362a704bf829",
-   "bytes": 20072
+   "sha256": "b512588f84b09cfd3763596c7db64594c2a5513b7ddcdf92512e4baaf8c36d7c",
+   "bytes": 20580
   },
   {
    "path": "TRUST_ROOT_AND_KEY_REGISTRY/KEY_REGISTRY.json",

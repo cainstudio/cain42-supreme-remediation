@@ -1,0 +1,61 @@
+{
+ "schema": "cain42.supreme.publication_log.v1",
+ "generated_at": "2026-12-11T19:50:00Z",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "policy": "A surface is marked successful only when the operation returned success.",
+ "surfaces": {
+  "github": {
+   "url": "https://github.com/cainstudio/cain42-supreme-remediation",
+   "status": "SUCCESS",
+   "initial_commit": "bf1e0d7dd5063f68ac289b7bc609479987b20d61",
+   "note": "22-deliverable package pushed; this log is in a later commit."
+  },
+  "huggingface": {
+   "url": "https://huggingface.co/spaces/vicentenoriega/CAIN-42/tree/main/supreme-remediation",
+   "status": "SUCCESS",
+   "initial_commit": "801071f2d930fc8b4253f53a2df0b9d55ceeeecd",
+   "note": "upload_folder succeeded; raw file HTTP 200."
+  },
+  "cainstudio": {
+   "url": "https://cainstudio.online/supreme-remediation-2026-12-11.html",
+   "status": "SUCCESS",
+   "http": 200
+  },
+  "mcpgate": {
+   "url": "https://mcpgate.online/supreme-remediation-2026-12-11.html",
+   "status": "SUCCESS",
+   "http": 200
+  },
+  "clawx": {
+   "url": "https://clawx.click/supreme-remediation-2026-12-11.html",
+   "status": "SUCCESS",
+   "http": 200
+  },
+  "observatory": {
+   "url": "https://clawx.click/rsi-observatory.html",
+   "status": "SUCCESS",
+   "http": 200,
+   "banner": "c42-supreme-remediation-banner"
+  },
+  "cockpit": {
+   "url": "https://clawx.click/rsi-cockpit.html",
+   "status": "SUCCESS",
+   "http": 200,
+   "banner": "c42-supreme-remediation-banner"
+  },
+  "rsi_squares": {
+   "status": "SUCCESS_LOCAL",
+   "detail": "13 labels corrected to ARTIFACT_VERIFIED; generator source patched"
+  },
+  "publication_state": {
+   "status": "UPDATED",
+   "detail": "CAIN42_PUBLICATION_STATE.json corrected; previous values preserved"
+  }
+ },
+ "not_claimed": [
+  "independent review",
+  "independent replication",
+  "external security review",
+  "pre-run timestamp for historical records"
+ ]
+}
